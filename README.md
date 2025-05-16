@@ -1,3 +1,14 @@
+Hello,
+
+This is Evan typing this btw. So I had a random idea one day to see how far AI has truly gotten, so I decided it would be a fun idea to create a website using only AI and very minimal prior knowledge of how front-end development works. 
+This website was entirely created using AI. I used the Cursor IDE with the new Student Plan, so basically the paid version, and also used the paid version of Chat GPT for some minor things.
+I was incredibly suprised by just how far I was able to get with the prompts I inputted, and I created this website with very minimal manual work.
+There are some things that I did have to manually edit, but it was mainly just formatting or adding the flavors to the flavors page. 
+Basically, this website was built with like 90% AI.
+Kinda crazy, but I hope you enjoy exploring what I have created and have fun poking around the website and learning about Mountain Dew!
+
+Thank you!
+
 # Mountain Dew Fan Website
 
 A modern, responsive website for Mountain Dew built with Next.js, TypeScript, and Tailwind CSS.
