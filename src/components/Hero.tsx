@@ -25,13 +25,9 @@ const Hero = () => {
               <span className="text-green-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
                 Mountain Dew
               </span>
-              <br />
-              <span className="text-3xl sm:text-4xl lg:text-4xl text-blue-300">
-                Original Flavor
-              </span>
             </h1>
             <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl mx-auto lg:mx-0">
-              Experience the electrifying taste of the original Mountain Dew. A
+              Experience the electrifying taste of Mountain Dew. A
               citrus-flavored carbonated soft drink that's been quenching
               thirsts and fueling adventures since 1940.
             </p>
