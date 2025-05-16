@@ -6,14 +6,14 @@ import Link from "next/link";
 
 const Hero = () => {
   return (
-    <div className="relative min-h-screen bg-gradient-to-b from-black via-black to-teal-900 overflow-hidden">
+    <div className="relative flex-grow bg-gradient-to-b from-black via-black to-teal-900 overflow-hidden">
       {/* Background decorative elements */}
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-green-500/10 via-transparent to-transparent" />
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-16">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center justify-items-center">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center justify-items-center">
           {/* Text Content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
@@ -21,7 +21,7 @@ const Hero = () => {
             transition={{ duration: 0.8 }}
             className="text-center lg:text-left max-w-xl mx-auto lg:mx-0"
           >
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-4">
               <span className="text-green-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
                 Mountain Dew
               </span>

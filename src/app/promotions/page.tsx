@@ -35,16 +35,16 @@ const PromotionsPage = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-black via-black to-teal-900">
+    <div className="flex-grow bg-gradient-to-b from-black via-black to-teal-900">
       <StaticMountainBackground />
 
       <div className="relative z-10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-center mb-16"
+            className="text-center mb-8"
           >
             <h1 className="text-4xl sm:text-5xl font-bold text-white mb-4">
               <span className="text-green-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)]">
