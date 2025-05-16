@@ -7,6 +7,8 @@ There are some things that I did have to manually edit, but it was mainly just f
 Basically, this website was built with like 90% AI.
 Kinda crazy, but I hope you enjoy exploring what I have created and have fun poking around the website and learning about Mountain Dew!
 
+There are also some secrets to find on the website, happy hunting!
+
 Thank you!
 
 # Mountain Dew Fan Website
