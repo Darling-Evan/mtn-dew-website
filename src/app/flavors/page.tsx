@@ -200,6 +200,14 @@ const flavors = [
     didYouKnow:
       "Infinite Swirl is a Pineapple Berry (Pineapple Strawberry) flavor of Mountain Dew. It is blue in color, with a flavor profile comparable to the pinkish-orange Strawberry Pineapple flavored Typhoon. It was released in 2024 as a limited-time flavor, and is still available as a permanent flavor at Speedway and 7/11 Gas Stations. Fire.",
   },
+  {
+    name: "Typhoon",
+    description: "The Tropical Punch flavored Mountain Dew. (pretty good)",
+    image: "/typhoon.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Typhoon was a Tropical Punch (Strawberry Pineapple) flavor of Mountain Dew. It was pinkish-orange in color, with a flavor profile comparable to the blue-colored 7-Eleven/Speedway/Stripes exclusive Pineapple Strawberry flavored Infinite Swirl. It is currently unavailable. Sadge.",
+  },
 ];
 
 export default function FlavorsPage() {
