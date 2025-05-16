@@ -52,15 +52,23 @@ const Hero = () => {
             className="relative h-[1000px] w-full"
           >
             <div className="absolute inset-0 flex items-center justify-center">
-              <div className="relative w-64 h-[700px] transform hover:scale-105 transition-transform duration-300">
-                <Image
-                  src="/mountain-dew-bottle.png"
-                  alt="Mountain Dew Original Bottle"
-                  fill
-                  className="object-contain drop-shadow-[0_0_15px_rgba(34,197,94,0.3)]"
-                  priority
-                />
-              </div>
+              <Link href="/flavors" className="cursor-pointer">
+                <motion.div
+                  className="relative w-64 h-[700px]"
+                  whileHover={{ scale: 1.1 }}
+                  whileTap={{ scale: 0.95 }}
+                  transition={{ duration: 0.2 }}
+                >
+                  <Image
+                    src="/mountain-dew-bottle.png"
+                    alt="Mountain Dew Original Bottle"
+                    fill
+                    className="object-contain drop-shadow-[0_0_15px_rgba(34,197,94,0.3)]"
+                    priority
+                  />
+                  <div className="absolute -inset-8 bg-green-400/0 hover:bg-green-400/10 transition-colors duration-300 rounded-full" />
+                </motion.div>
+              </Link>
             </div>
           </motion.div>
         </div>
