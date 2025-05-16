@@ -9,6 +9,12 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
   const isFlavorsPage = pathname === "/flavors";
+  const isPitchBlackPage = pathname === "/flavors/pitch-black";
+
+  // Don't render the navbar on the Pitch Black page
+  if (isPitchBlackPage) {
+    return null;
+  }
 
   const navItems = [
     { name: "Home", href: "/" },

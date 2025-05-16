@@ -1,8 +1,17 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const Footer = () => {
+  const pathname = usePathname();
+  const isPitchBlackPage = pathname === "/flavors/pitch-black";
+
+  // Don't render the footer on the Pitch Black page
+  if (isPitchBlackPage) {
+    return null;
+  }
+
   return (
     <footer className="bg-black/80 backdrop-blur-sm border-t border-green-400/20 mt-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">

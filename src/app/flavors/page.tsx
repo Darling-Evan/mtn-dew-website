@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { useState, useMemo } from "react";
 import MountainBackground from "@/components/MountainBackground";
+import Link from "next/link";
 
 const flavors = [
   {
@@ -158,6 +159,47 @@ const flavors = [
     didYouKnow:
       "Mountain Dew White Out was first released as a finalist in the DEWmocracy II promotion in 2010. It was officially re-released in stores on October 4, 2010. A limited production White Out Slurpee (Mtn Dew White Out Freeze) was also available at 7-Eleven stores beginning in January 2011. This flavor is still somehow out there, but incredibly rare to find. Will prob never return.",
   },
+  {
+    name: "Real Sugar / Throwback",
+    description: "The Real Sugar flavored Mountain Dew. Sad it is gone. (good)",
+    image: "/mtndew_throwback.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Mountain Dew Real Sugar, previously known as Mountain Dew Throwback, was initially released in mid-2009 as a limited-time flavor. It was produced using natural sugar instead of high-fructose corn syrup. The flavor has had several limited-time re-releases and eventually became a permanent addition to the Mountain Dew lineup, but was discontinued in 2023. It was also known as Real Sugar.",
+  },
+  {
+    name: "Spark & Spark - Zero Sugar",
+    description: "The Raspberry Lemonade flavored Mountain Dew. (was ok)",
+    image: "/spark.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Due to high demand from its second limited-time release, Spark, alongside a new Zero Sugar variant, was released as a permanent nonexclusive flavor nationwide in January 2022 in the United States. It was available in various sizes, such as 20-ounce bottles, 16-ounce/16.9-ounce 6-packs, and fountain form. It has been discontinued in 2025. Sadge.",
+  },
+  {
+    name: "Major Melon & Major Melon - Zero Sugar",
+    description: "The Watermelon flavored Mountain Dew. (good)",
+    image: "/mtndew_major_melon.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Major Melon (also known in Honduras as 'Pink Drip') was a Mountain Dew flavor released as a permanent flavor in the United States on January 4th, 2021. In February 2024, Major Melon and Spark, with their Zero Sugar variants, became regional permanent flavors until January 2025, when it went out of market and was discontinued. It is still available as a permanent flavor internationally.",
+  },
+  {
+    name: "Frostbite",
+    description:
+      "The Cool Melon flavored Mountain Dew. (ok like a light blue gatorade)",
+    image: "/frostbite.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Frost Bite was a Franchise Exclusive Mountain Dew flavor available from March 2020 to May 2025 only at Walmart stores. Frost Bite was described as 'a burst of icy refreshment and cool melon' flavor of Mountain Dew. It was cobalt blue in color, with a flavor profile comparable to the Fall 2017 flavor Game Fuel (Arctic Burst).",
+  },
+  {
+    name: "Infinite Swirl",
+    description: "The Pineapple Strawberry flavored Mountain Dew. (good)",
+    image: "/infiniteswirl.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Infinite Swirl is a Pineapple Berry (Pineapple Strawberry) flavor of Mountain Dew. It is blue in color, with a flavor profile comparable to the pinkish-orange Strawberry Pineapple flavored Typhoon. It was released in 2024 as a limited-time flavor, and is still available as a permanent flavor at Speedway and 7/11 Gas Stations. Fire.",
+  },
 ];
 
 export default function FlavorsPage() {
@@ -203,55 +245,57 @@ export default function FlavorsPage() {
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 p-8">
                   {/* Image Section */}
-                  <div
-                    className="relative h-[400px] w-full cursor-pointer perspective-1000"
-                    onClick={() => toggleFlip(flavor.name)}
-                  >
-                    <motion.div
-                      animate={{
-                        rotateY: flippedStates[flavor.name] ? 180 : 0,
-                      }}
-                      transition={{ duration: 0.4, ease: "easeInOut" }}
-                      className="relative w-full h-full preserve-3d"
+                  <div className="relative">
+                    <div
+                      className="relative h-[400px] w-full cursor-pointer perspective-1000"
+                      onClick={() => toggleFlip(flavor.name)}
                     >
-                      {/* Front of card */}
                       <motion.div
-                        className="absolute w-full h-full backface-hidden"
-                        style={{ backfaceVisibility: "hidden" }}
-                      >
-                        <Image
-                          src={flavor.image}
-                          alt={flavor.name}
-                          fill
-                          className="object-contain"
-                          priority={index < 2}
-                          loading={index < 2 ? "eager" : "lazy"}
-                          sizes="(max-width: 768px) 100vw, 50vw"
-                          quality={75}
-                        />
-                      </motion.div>
-
-                      {/* Back of card */}
-                      <motion.div
-                        className="absolute w-full h-full backface-hidden bg-gradient-to-b from-green-900 to-cyan-900 rounded-xl p-6 flex items-center justify-center"
-                        style={{
-                          backfaceVisibility: "hidden",
-                          transform: "rotateY(180deg)",
+                        animate={{
+                          rotateY: flippedStates[flavor.name] ? 180 : 0,
                         }}
+                        transition={{ duration: 0.4, ease: "easeInOut" }}
+                        className="relative w-full h-full preserve-3d"
                       >
-                        <div className="text-center text-white">
-                          <h3 className="text-2xl font-bold mb-4 text-green-400">
-                            Did You Know?
-                          </h3>
-                          <p
-                            className="text-lg"
-                            dangerouslySetInnerHTML={{
-                              __html: flavor.didYouKnow,
-                            }}
+                        {/* Front of card */}
+                        <motion.div
+                          className="absolute w-full h-full backface-hidden"
+                          style={{ backfaceVisibility: "hidden" }}
+                        >
+                          <Image
+                            src={flavor.image}
+                            alt={flavor.name}
+                            fill
+                            className="object-contain"
+                            priority={index < 2}
+                            loading={index < 2 ? "eager" : "lazy"}
+                            sizes="(max-width: 768px) 100vw, 50vw"
+                            quality={75}
                           />
-                        </div>
+                        </motion.div>
+
+                        {/* Back of card */}
+                        <motion.div
+                          className="absolute w-full h-full backface-hidden bg-gradient-to-b from-green-900 to-cyan-900 rounded-xl p-6 flex items-center justify-center"
+                          style={{
+                            backfaceVisibility: "hidden",
+                            transform: "rotateY(180deg)",
+                          }}
+                        >
+                          <div className="text-center text-white">
+                            <h3 className="text-2xl font-bold mb-4 text-green-400">
+                              Did You Know?
+                            </h3>
+                            <p
+                              className="text-lg"
+                              dangerouslySetInnerHTML={{
+                                __html: flavor.didYouKnow,
+                              }}
+                            />
+                          </div>
+                        </motion.div>
                       </motion.div>
-                    </motion.div>
+                    </div>
                   </div>
 
                   {/* Content Section */}
@@ -259,7 +303,16 @@ export default function FlavorsPage() {
                     <h2
                       className={`text-3xl font-bold mb-4 ${flavor.textColor}`}
                     >
-                      {flavor.name}
+                      {flavor.name === "Pitch Black" ? (
+                        <Link
+                          href="/flavors/pitch-black"
+                          className="hover:text-purple-400 transition-colors duration-300"
+                        >
+                          {flavor.name}
+                        </Link>
+                      ) : (
+                        flavor.name
+                      )}
                     </h2>
                     <p className="text-gray-300 text-lg">
                       {flavor.description}
