@@ -111,11 +111,11 @@ const PromotionsPage = () => {
             className="mt-16 text-center"
           >
             <h2 className="text-2xl font-bold text-white mb-4">
-              Want to stay updated?
+              <strong>(COMING SOON)</strong> Want to stay updated?
             </h2>
             <p className="text-gray-300 mb-6">
               Subscribe to our newsletter for exclusive offers and new flavor
-              announcements. (coming soon)
+              announcements.
             </p>
             <div className="max-w-md mx-auto flex gap-4">
               <input
