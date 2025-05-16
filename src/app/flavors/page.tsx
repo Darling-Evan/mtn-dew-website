@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import MountainBackground from "@/components/MountainBackground";
 
 const flavors = [
@@ -86,12 +86,15 @@ export default function FlavorsPage() {
     {}
   );
 
-  const toggleFlip = (flavorName: string) => {
-    setFlippedStates((prev) => ({
-      ...prev,
-      [flavorName]: !prev[flavorName],
-    }));
-  };
+  const toggleFlip = useMemo(
+    () => (flavorName: string) => {
+      setFlippedStates((prev) => ({
+        ...prev,
+        [flavorName]: !prev[flavorName],
+      }));
+    },
+    []
+  );
 
   return (
     <div className="min-h-screen relative">
@@ -109,19 +112,13 @@ export default function FlavorsPage() {
               <motion.div
                 key={flavor.name}
                 initial={
-                  flavor.name === "Original Flavor"
-                    ? { opacity: 1, y: 0 }
-                    : { opacity: 0, y: 20 }
+                  index === 0 ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
                 }
-                whileInView={
-                  flavor.name === "Original Flavor"
-                    ? undefined
-                    : { opacity: 1, y: 0 }
-                }
-                viewport={{ once: true, margin: "-200px" }}
+                whileInView={index === 0 ? undefined : { opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
                 transition={{
                   duration: 0.3,
-                  delay: flavor.name === "Original Flavor" ? 0 : index * 0.05,
+                  delay: index === 0 ? 0 : index * 0.05,
                 }}
                 className="bg-black/40 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-green-400/20"
               >
@@ -148,10 +145,10 @@ export default function FlavorsPage() {
                           alt={flavor.name}
                           fill
                           className="object-contain"
-                          priority={index < 3}
-                          loading={index < 3 ? "eager" : "lazy"}
+                          priority={index < 2}
+                          loading={index < 2 ? "eager" : "lazy"}
                           sizes="(max-width: 768px) 100vw, 50vw"
-                          quality={85}
+                          quality={75}
                         />
                       </motion.div>
 
