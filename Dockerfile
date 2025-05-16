@@ -1,6 +1,7 @@
 # Stage 1: Dependencies
-FROM node:18-alpine AS deps
+FROM node:20-alpine AS deps
 WORKDIR /app
+RUN apk update && apk upgrade
 
 # Copy package files
 COPY package.json package-lock.json ./
@@ -9,8 +10,9 @@ COPY package.json package-lock.json ./
 RUN npm ci
 
 # Stage 2: Builder
-FROM node:18-alpine AS builder
+FROM node:20-alpine AS builder
 WORKDIR /app
+RUN apk update && apk upgrade
 
 # Copy dependencies from deps stage
 COPY --from=deps /app/node_modules ./node_modules
@@ -20,8 +22,9 @@ COPY . .
 RUN npm run build
 
 # Stage 3: Runner
-FROM node:18-alpine AS runner
+FROM node:20-alpine AS runner
 WORKDIR /app
+RUN apk update && apk upgrade
 
 # Set environment to production
 ENV NODE_ENV=production
