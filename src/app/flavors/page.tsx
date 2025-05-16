@@ -118,10 +118,10 @@ export default function FlavorsPage() {
                     ? undefined
                     : { opacity: 1, y: 0 }
                 }
-                viewport={{ once: true, margin: "-300px" }}
+                viewport={{ once: true, margin: "-200px" }}
                 transition={{
-                  duration: 0.4,
-                  delay: flavor.name === "Original Flavor" ? 0 : index * 0.1,
+                  duration: 0.3,
+                  delay: flavor.name === "Original Flavor" ? 0 : index * 0.05,
                 }}
                 className="bg-black/40 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-green-400/20"
               >
@@ -135,7 +135,7 @@ export default function FlavorsPage() {
                       animate={{
                         rotateY: flippedStates[flavor.name] ? 180 : 0,
                       }}
-                      transition={{ duration: 0.6, ease: "easeInOut" }}
+                      transition={{ duration: 0.4, ease: "easeInOut" }}
                       className="relative w-full h-full preserve-3d"
                     >
                       {/* Front of card */}
@@ -148,6 +148,10 @@ export default function FlavorsPage() {
                           alt={flavor.name}
                           fill
                           className="object-contain"
+                          priority={index < 3}
+                          loading={index < 3 ? "eager" : "lazy"}
+                          sizes="(max-width: 768px) 100vw, 50vw"
+                          quality={85}
                         />
                       </motion.div>
 
