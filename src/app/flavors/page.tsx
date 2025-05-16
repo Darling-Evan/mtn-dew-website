@@ -122,6 +122,42 @@ const flavors = [
     didYouKnow:
       "Mtn Dew Overdrive, an exclusive flavor available at Casey's convenience stores, was released on June 14, 2022. It's a long-term addition to the Mtn Dew lineup, not a limited-time flavor. The citrus punch flavor has hints of mango, raspberry, and lime.",
   },
+  {
+    name: "Maui Burst",
+    description:
+      "The Hawaiian Pineapple flavored Mountain Dew. (good, can be hard to find doe)",
+    image: "/mtndew_maui_burst.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Mountain Dew Maui Burst was first released as a limited-time flavor at Dollar General stores in the US on October 16, 2019. Due to popular demand, it was made a permanent offering by Dollar General on February 1, 2020.",
+  },
+  {
+    name: "Summer Freeze & Summer Freeze Zero Sugar",
+    description:
+      "The Bomb Pop flavored Mountain Dew. Really great for a summer beverage. (pretty good)",
+    image: "/mtndew_summer_freeze_2.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Mountain Dew's Summer Freeze flavor, including the zero sugar version, is scheduled to return to shelves in June 2025. This marks a return after its previous release in the United States in 2023. It was a limited time release date for the summer of 2023, and is best when near frozen. Tastes like a bomb pop.",
+  },
+  {
+    name: "Dew USA",
+    description:
+      "The Dew USA flavor. Voltage, Code Red, and White Out combined! (heavenly)",
+    image: "/mtndew_dew_usa.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "The Mtn Dew flavor 'DEW-S-A' was released in the U.S. for a limited time in 2021, specifically from April 19th to June 14th. It was available in 12-packs, 16.9-ounce, and 20-ounce bottles. In 2025, the Summer Freeze flavor, with its Zero Sugar variant, will return in June, taking the place of 'DEW-S-A'. I hope one day this flavor returns...",
+  },
+  {
+    name: "White Out",
+    description:
+      "The White Out flavored Mountain Dew, described as a Smooth Citrus Flavor. (ok)",
+    image: "/mtndew_white_out.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Mountain Dew White Out was first released as a finalist in the DEWmocracy II promotion in 2010. It was officially re-released in stores on October 4, 2010. A limited production White Out Slurpee (Mtn Dew White Out Freeze) was also available at 7-Eleven stores beginning in January 2011. This flavor is still somehow out there, but incredibly rare to find. Will prob never return.",
+  },
 ];
 
 export default function FlavorsPage() {
