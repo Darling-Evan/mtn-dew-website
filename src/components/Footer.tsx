@@ -10,40 +10,50 @@ const Footer = () => {
           {/* Quick Links */}
           <div>
             <h3 className="text-green-400 font-bold mb-4">Quick Links</h3>
-            <ul className="space-y-2">
-              <li>
-                <Link
-                  href="/"
-                  className="text-gray-300 hover:text-green-400 transition-colors"
-                >
-                  Home
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/flavors"
-                  className="text-gray-300 hover:text-green-400 transition-colors"
-                >
-                  Flavors
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/about"
-                  className="text-gray-300 hover:text-green-400 transition-colors"
-                >
-                  About
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/contact"
-                  className="text-gray-300 hover:text-green-400 transition-colors"
-                >
-                  Contact
-                </Link>
-              </li>
-            </ul>
+            <div className="space-y-4">
+              <ul className="space-y-4">
+                <li>
+                  <Link
+                    href="/"
+                    className="text-base text-gray-300 hover:text-green-400"
+                  >
+                    Home
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/flavors"
+                    className="text-base text-gray-300 hover:text-green-400"
+                  >
+                    Flavors
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/promotions"
+                    className="text-base text-gray-300 hover:text-green-400"
+                  >
+                    Promotions
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/about"
+                    className="text-base text-gray-300 hover:text-green-400"
+                  >
+                    About
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/contact"
+                    className="text-base text-gray-300 hover:text-green-400"
+                  >
+                    Contact
+                  </Link>
+                </li>
+              </ul>
+            </div>
           </div>
 
           {/* Contact Info */}

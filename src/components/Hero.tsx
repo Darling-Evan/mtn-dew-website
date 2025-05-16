@@ -31,17 +31,30 @@ const Hero = () => {
               citrus-flavored carbonated soft drink that's been quenching
               thirsts and fueling adventures since 1940.
             </p>
-            <Link href="/flavors">
-              <motion.button
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="bg-green-400 text-black font-bold py-3 px-8 rounded-full 
-                         hover:bg-green-300 transition-colors duration-300 
-                         shadow-lg shadow-green-400/20"
-              >
-                Experience the Flavors
-              </motion.button>
-            </Link>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+              <Link href="/flavors">
+                <motion.button
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
+                  className="bg-green-400 text-black font-bold py-3 px-8 rounded-full 
+                           hover:bg-green-300 transition-colors duration-300 
+                           shadow-lg shadow-green-400/20"
+                >
+                  Experience the Flavors
+                </motion.button>
+              </Link>
+              <Link href="/promotions">
+                <motion.button
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
+                  className="bg-transparent border-2 border-green-400 text-green-400 font-bold py-3 px-8 rounded-full 
+                           hover:bg-green-400/10 transition-colors duration-300 
+                           shadow-lg shadow-green-400/20"
+                >
+                  Latest Promotions
+                </motion.button>
+              </Link>
+            </div>
           </motion.div>
 
           {/* Product Image */}
