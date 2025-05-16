@@ -6,16 +6,16 @@ import StaticMountainBackground from "@/components/StaticMountainBackground";
 
 export default function AboutPage() {
   return (
-    <div className="relative flex-grow">
+    <div className="min-h-screen relative">
       <StaticMountainBackground />
-      <div className="relative pt-16">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div className="relative pt-24">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           {/* Website Creation Story */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="mb-8 bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl"
+            className="mb-16 bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl"
           >
             <h1 className="text-4xl sm:text-5xl font-bold mb-8 text-center">
               <span className="text-green-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">

@@ -20,7 +20,7 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="flex-grow bg-gradient-to-b from-black via-black to-teal-900">
+    <div className="min-h-screen bg-gradient-to-b from-black via-black to-teal-900 pt-24">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
