@@ -31,6 +31,11 @@ const rotatingAnimation = {
 export default function PitchBlackPage() {
   return (
     <div className="min-h-screen bg-black relative overflow-hidden">
+      {/* Secret webpage indicator */}
+      <div className="absolute top-4 right-4 z-20 text-green-400 text-sm font-mono">
+        secret webpage (1/5)
+      </div>
+
       {/* Galaxy background with stars */}
       <div className="absolute inset-0 bg-gradient-to-b from-purple-900 via-black to-teal-900">
         {/* Floating Pitch Black bottles */}
