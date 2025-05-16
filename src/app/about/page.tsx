@@ -55,6 +55,13 @@ export default function AboutPage() {
                 development, helping to bridge the gap between creative vision
                 and technical implementation.
               </p>
+
+              <p>
+                Oh yeah btw, this entire website was basically created by AI. I
+                barely did a thing lol. Other than upload pictures and whatnot
+                and make it look a bit nicer than what AI gave me. But yea.
+                Wild.
+              </p>
             </div>
           </motion.div>
 
