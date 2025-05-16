@@ -16,11 +16,11 @@ const MountainBackground = () => {
   }, []);
 
   // Calculate scale based on scroll position
-  // Start at 1.5 and decrease as you scroll
-  const scale = 1.5 - scrollY * 0.00009;
+  // Start at 2.0 and decrease as you scroll, but never go below 1.5
+  const scale = Math.max(2.0 - scrollY * 0.00005, 1.5);
 
   return (
-    <div className="fixed inset-0 -z-10">
+    <div className="fixed inset-0 -z-10 overflow-hidden">
       {/* Base gradient background */}
       <div className="absolute inset-0 bg-gradient-to-b from-black via-black to-teal-900" />
 

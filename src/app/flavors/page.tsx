@@ -71,6 +71,15 @@ const flavors = [
       "Mountain Dew Code Red, the cherry-flavored variant, was officially introduced in May 2001. It was the first major flavor extension of the original citrus-flavored Mountain Dew. PepsiCo had filed a trademark name for 'MTN DEW CODE RED' in September 2000. A promotional online game on Mountain Dew's website in March 2001, 'Mission: Code Red,' further teased the upcoming release. The introduction of Code Red boosted Mountain Dew's overall sales by 6% in its first year.",
   },
   {
+    name: "Code Red - Zero Sugar",
+    description:
+      "The zero sugar Code Red flavor. (one of da best zero sugar flavors ever)",
+    image: "/MtDew_CodeRedZero.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Code Red Zero Sugar was introduced in 2022 as a zero-sugar alternative to the original Code Red. It still features the same bold flavor but without the sugar, instead using aspartame and sucralose as sweeteners. Still fire lit no cap.",
+  },
+  {
     name: "Livewire",
     description:
       "The Orange flavored Mountain Dew. Can also glow in the dark with how much orange dye is in it. (rare)",
@@ -78,6 +87,39 @@ const flavors = [
     textColor: "text-green-400",
     didYouKnow:
       "2003 Mountain Dew LiveWire was first introduced as a limited-edition flavor for the summer of 2003. Broadly targeted to teenagers and young adults, it was available in the United States from Memorial Day to Labor Day. According to PepsiCo, LiveWire boosted overall sales of Mountain Dew by 10 percent in 2003. It became a permanent flavor in 2005.",
+  },
+  {
+    name: "Pitch Black",
+    description: "The blackberry flavored Mountain Dew. (heavenly)",
+    image: "/mtndew_pitch_black.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Mountain Dew Pitch Black, a fan-favorite flavor, has been released and re-released several times. Its initial release was in October 2004, around Halloween, as a limited-edition offering. It then returned in the summer of 2011 as part of a 'Back by Popular Demand' program. In 2016, it became available exclusively via fountain at 7-Eleven-owned Speedway convenience stores. Recently, it made a brief return for a limited-time release in January 2023. Currently, since October 2024, Pitch Black is a Franchise Exclusive flavor, only available at 7-Eleven, Speedway, and Stripes gas stations. It has stopped production, and is no longer available. Sadge.",
+  },
+  {
+    name: "Purple Thunder",
+    description: "The Berry Plum flavored Mountain Dew. (good)",
+    image: "/mtndew_purple_thunder.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Mountain Dew Purple Thunder was first released at Circle K/Holiday gas stations in the United States on May 2nd, 2022. It was made available in 20-ounce bottles, their Polar Pop soda fountain format, and as a limited-time Froster Freeze format for the summers of 2023 and 2024. It was later released in 2024 as a permanent flavor, with a zero sugar variant.",
+  },
+  {
+    name: "Purple Thunder - Zero Sugar",
+    description: "The zero sugar Purple Thunder variant. (good)",
+    image: "/mtndew_purple_thunder_zero.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Mountain Dew Purple Thunder Zero Sugar was released on April 22, 2024, for a limited time. It was available in 20-ounce bottles and 12-pack cans at U.S. Circle K/Holiday gas stations and the Kroger Family of stores. The initial leak from Team Supernova suggested a May release, but the actual date was later confirmed as April 22nd. It was later released in 2024 as a permanent flavor, with a zero sugar variant.",
+  },
+  {
+    name: "Overdrive",
+    description:
+      "The citrus punch flavor has hints of mango, raspberry, and lime. Found at any Casey's gas station. Goes good with Pizza lowkey. (ok)",
+    image: "/overdrive.png",
+    textColor: "text-green-400",
+    didYouKnow:
+      "Mtn Dew Overdrive, an exclusive flavor available at Casey's convenience stores, was released on June 14, 2022. It's a long-term addition to the Mtn Dew lineup, not a limited-time flavor. The citrus punch flavor has hints of mango, raspberry, and lime.",
   },
 ];
 
