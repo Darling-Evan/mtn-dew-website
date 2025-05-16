@@ -10,11 +10,12 @@ const Navbar = () => {
   const pathname = usePathname();
   const isFlavorsPage = pathname === "/flavors";
 
-  const menuItems = [
-    { name: "Home", path: "/" },
-    { name: "Flavors", path: "/flavors" },
-    { name: "About", path: "/about" },
-    { name: "Contact", path: "/contact" },
+  const navItems = [
+    { name: "Home", href: "/" },
+    { name: "Flavors", href: "/flavors" },
+    { name: "Promotions", href: "/promotions" },
+    { name: "About", href: "/about" },
+    { name: "Contact", href: "/contact" },
   ];
 
   return (
@@ -37,10 +38,10 @@ const Navbar = () => {
           {/* Desktop Menu */}
           <div className="hidden md:block">
             <div className="ml-10 flex items-baseline space-x-4">
-              {menuItems.map((item) => (
+              {navItems.map((item) => (
                 <Link
                   key={item.name}
-                  href={item.path}
+                  href={item.href}
                   className="text-gray-300 hover:text-green-400 px-3 py-2 rounded-md text-sm font-medium transition-colors"
                 >
                   {item.name}
@@ -103,10 +104,10 @@ const Navbar = () => {
                 isFlavorsPage ? "bg-black/95" : "bg-black/95"
               }`}
             >
-              {menuItems.map((item) => (
+              {navItems.map((item) => (
                 <Link
                   key={item.name}
-                  href={item.path}
+                  href={item.href}
                   className="text-gray-300 hover:text-green-400 block px-3 py-2 rounded-md text-base font-medium transition-colors"
                   onClick={() => setIsOpen(false)}
                 >
