@@ -90,7 +90,8 @@ const flavors = [
   },
   {
     name: "Pitch Black",
-    description: "The blackberry flavored Mountain Dew. (heavenly)",
+    description:
+      "The Dark Citrus Punch Mountain Dew flavor (grape). (heavenly - best flavor of all time)",
     image: "/mtndew_pitch_black.png",
     textColor: "text-green-400",
     didYouKnow:
