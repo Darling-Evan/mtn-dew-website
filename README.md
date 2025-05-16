@@ -1,36 +1,114 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mountain Dew Fan Website
 
-## Getting Started
+A modern, interactive website showcasing Mountain Dew flavors, built with Next.js and enhanced with AI assistance. This project demonstrates the power of combining human creativity with AI tools to create engaging web experiences.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### Interactive Flavor Showcase
+
+- Dynamic flavor cards with smooth animations
+- Interactive 3D card flipping to reveal "Did You Know?" facts
+- Progressive loading of flavors as you scroll
+- Responsive design that works on all devices
+
+### Immersive UI Elements
+
+- Animated mountain background with parallax zoom effect
+- Glowing text effects and smooth transitions
+- Semi-transparent overlays for better readability
+- Interactive bottle image on the home page
+
+### Navigation
+
+- Responsive navbar with smooth transitions
+- Transparent navbar on specific pages
+- Footer with quick links and contact information
+- Smooth page transitions
+
+## Technical Stack
+
+- **Framework**: Next.js 14 with App Router
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Images**: Next.js Image Optimization
+- **Development**: TypeScript for type safety
+
+## Project Structure
+
+```
+src/
+├── app/                    # Next.js app router pages
+│   ├── about/             # About page
+│   ├── contact/           # Contact page
+│   ├── flavors/           # Flavors showcase
+│   └── page.tsx           # Home page
+├── components/            # Reusable components
+│   ├── Footer.tsx         # Site footer
+│   ├── Hero.tsx           # Home page hero section
+│   ├── MountainBackground.tsx  # Animated background
+│   ├── Navbar.tsx         # Navigation bar
+│   └── StaticMountainBackground.tsx  # Static background
+└── public/               # Static assets
+    └── images/          # Image files
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Key Components
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### MountainBackground
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Implements a parallax zoom effect based on scroll position
+- Uses CSS transforms for smooth performance
+- Includes gradient overlays for text readability
 
-## Learn More
+### Flavor Cards
 
-To learn more about Next.js, take a look at the following resources:
+- Built with Framer Motion for smooth animations
+- Implements 3D card flipping using CSS transforms
+- Progressive loading with viewport detection
+- Responsive grid layout
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Navbar
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Transparent on specific pages
+- Smooth background transitions
+- Mobile-responsive with hamburger menu
+- Active page indicators
 
-## Deploy on Vercel
+## Development
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Performance Optimizations
+
+- Image optimization using Next.js Image component
+- Lazy loading for off-screen content
+- Priority loading for above-the-fold images
+- Smooth animations with hardware acceleration
+- Efficient state management for interactive elements
+
+## Future Enhancements
+
+- Add more Mountain Dew flavors
+- Implement flavor filtering and search
+- Add user reviews and ratings
+- Create a flavor comparison feature
+- Add more interactive elements
+
+## Credits
+
+- Created with AI assistance using Cursor IDE and GPT-4
+- Images and content are for demonstration purposes only
+- Not affiliated with PepsiCo or Mountain Dew
+
+## License
+
+This project is created for educational and demonstration purposes only. All Mountain Dew related trademarks and copyrights belong to PepsiCo.
