@@ -20,7 +20,7 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="min-h-screen bg-black pt-24">
+    <div className="min-h-screen bg-gradient-to-b from-black via-black to-teal-900 pt-24">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -39,7 +39,7 @@ export default function ContactPage() {
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="bg-gradient-to-r from-gray-900 to-gray-800 rounded-2xl p-8 shadow-xl"
+              className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-green-400/20"
             >
               <h2 className="text-2xl font-bold mb-6 text-green-400">
                 Send a Message
@@ -56,7 +56,7 @@ export default function ContactPage() {
                     onChange={(e) =>
                       setFormData({ ...formData, name: e.target.value })
                     }
-                    className="w-full px-4 py-2 rounded-lg bg-gray-800 text-white border border-gray-700 focus:border-green-400 focus:outline-none"
+                    className="w-full px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-green-400 focus:outline-none"
                     required
                   />
                 </div>
@@ -71,7 +71,7 @@ export default function ContactPage() {
                     onChange={(e) =>
                       setFormData({ ...formData, email: e.target.value })
                     }
-                    className="w-full px-4 py-2 rounded-lg bg-gray-800 text-white border border-gray-700 focus:border-green-400 focus:outline-none"
+                    className="w-full px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-green-400 focus:outline-none"
                     required
                   />
                 </div>
@@ -86,7 +86,7 @@ export default function ContactPage() {
                       setFormData({ ...formData, message: e.target.value })
                     }
                     rows={4}
-                    className="w-full px-4 py-2 rounded-lg bg-gray-800 text-white border border-gray-700 focus:border-green-400 focus:outline-none"
+                    className="w-full px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-green-400 focus:outline-none"
                     required
                   />
                 </div>
@@ -109,7 +109,7 @@ export default function ContactPage() {
               transition={{ duration: 0.8, delay: 0.4 }}
               className="space-y-8"
             >
-              <div className="bg-gradient-to-r from-gray-900 to-gray-800 rounded-2xl p-8 shadow-xl">
+              <div className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-green-400/20">
                 <h2 className="text-2xl font-bold mb-6 text-green-400">
                   Connect With Me
                 </h2>
@@ -133,7 +133,7 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              <div className="bg-gradient-to-r from-gray-900 to-gray-800 rounded-2xl p-8 shadow-xl">
+              <div className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-green-400/20">
                 <h2 className="text-2xl font-bold mb-6 text-green-400">
                   About This Project
                 </h2>

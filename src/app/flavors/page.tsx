@@ -199,7 +199,7 @@ export default function FlavorsPage() {
               transition={{ duration: 0.5 }}
               className="text-green-400/70 text-center"
             >
-              mountain dew
+              mountain dew - more flavors to come!
             </motion.div>
           </div>
         </div>
