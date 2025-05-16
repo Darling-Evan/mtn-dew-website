@@ -28,7 +28,7 @@ export default function AboutPage() {
                 This Mountain Dew flavors website was created entirely through a
                 collaboration between human creativity and artificial
                 intelligence. Using advanced AI tools like Cursor IDE and GPT-4,
-                I've built a modern, responsive website that showcases the
+                I&apos;ve built a modern, responsive website that showcases the
                 iconic beverage in a new light.
               </p>
 
@@ -88,7 +88,7 @@ export default function AboutPage() {
               <p>
                 I believe in the power of technology to create engaging digital
                 experiences, and this website is a testament to that belief. By
-                leveraging AI tools, we can push the boundaries of what's
+                leveraging AI tools, we can push the boundaries of what&apos;s
                 possible in web development while maintaining a focus on user
                 experience and design.
               </p>

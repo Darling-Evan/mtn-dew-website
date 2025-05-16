@@ -16,7 +16,7 @@ export default function ContactPage() {
     console.log("Form submitted:", formData);
     // Reset form
     setFormData({ name: "", email: "", message: "" });
-    alert("Thank you for your message! I'll get back to you soon.");
+    alert("Thank you for your message! I&apos;ll get back to you soon.");
   };
 
   return (
@@ -115,7 +115,7 @@ export default function ContactPage() {
                 </h2>
                 <div className="space-y-6">
                   <p className="text-gray-300">
-                    I'm always excited to connect with fellow developers,
+                    I&apos;m always excited to connect with fellow developers,
                     Mountain Dew enthusiasts, and anyone interested in
                     AI-assisted development. Feel free to reach out through the
                     contact form or connect with me on social media.

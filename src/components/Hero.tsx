@@ -28,7 +28,7 @@ const Hero = () => {
             </h1>
             <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl mx-auto lg:mx-0">
               Experience the electrifying taste of Mountain Dew. A
-              citrus-flavored carbonated soft drink that's been quenching
+              citrus-flavored carbonated soft drink that&apos;s been quenching
               thirsts and fueling adventures since 1940.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">

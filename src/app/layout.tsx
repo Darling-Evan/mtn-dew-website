@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Mountain Dew Flavors",
+  title: "Mountain Dew Website",
   description: "Explore the world of Mountain Dew flavors",
 };
 

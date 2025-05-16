@@ -79,6 +79,14 @@ src/
    ```
 4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
+For docker:
+
+5. docker-compose build
+
+6. docker-compose up -d
+
+7. docker-compose down
+
 ## Performance Optimizations
 
 - Image optimization using Next.js Image component
