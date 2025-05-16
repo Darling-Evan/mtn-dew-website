@@ -1,17 +1,25 @@
 # Mountain Dew Fan Website
 
-A modern, interactive website showcasing Mountain Dew flavors, built with Next.js and enhanced with AI assistance.
+A modern, responsive website for Mountain Dew built with Next.js, TypeScript, and Tailwind CSS.
 
 ## Features
 
-### Interactive Flavor Showcase
+- 🎨 Modern UI with Tailwind CSS
+- ⚡ Fast performance with Next.js
+- 🎭 Smooth animations with Framer Motion
+- 📱 Fully responsive design
+- 🎯 TypeScript for better development experience
 
 - Dynamic flavor cards with 3D flip animations
 - Smooth scroll-based fade effects for flavor cards
 - Detailed flavor information with ingredients and descriptions
 - Responsive grid layout for optimal viewing on all devices
 
-### Immersive UI Elements
+- **Framework:** Next.js 15.3.2
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **Development:** Turbopack for faster development
 
 - Animated mountain background with parallax scrolling
 - Interactive bottle image in hero section with hover effects
@@ -70,45 +78,43 @@ src/
 
 1. Clone the repository
 2. Install dependencies:
-   ```bash
-   npm install
-   ```
+
+```bash
+npm install
+```
+
 3. Run the development server:
-   ```bash
-   npm run dev
-   ```
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-For docker:
+```bash
+npm run dev
+```
 
-5. docker-compose build
+The application will be available at `http://localhost:8080`.
 
-6. docker-compose up -d
+## Project Structure
 
-7. docker-compose down
+```
+mtn-dew-website/
+├── src/
+│   ├── app/              # Next.js app directory
+│   ├── components/       # React components
+│   └── styles/          # Global styles
+├── public/              # Static assets
+└── package.json         # Project dependencies
+```
 
-## Performance Optimizations
+## Development
 
-- Image optimization using Next.js Image component
-- Lazy loading for images and components
-- Efficient animations using Framer Motion
-- Responsive design for all screen sizes
-- Optimized SVG icons
+- The development server runs on port 8080
+- Hot reloading is enabled by default
+- Turbopack is used for faster development builds
 
-## Future Enhancements
+## Building for Production
 
-- [ ] Add user authentication
-- [ ] Implement a blog section
-- [ ] Add more interactive features
-- [ ] Integrate with a backend for dynamic content
-- [ ] Add more social media integrations
-- [ ] Implement a search functionality
-
-## Credits
-
-- Created by Evan Darling
-- Built with Next.js and AI assistance
-- Design inspired by Mountain Dew's brand identity
+```bash
+npm run build
+npm start
+```
 
 ## License
 
