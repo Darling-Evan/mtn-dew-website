@@ -3,9 +3,12 @@
 import { useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
+import { usePathname } from "next/navigation";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const pathname = usePathname();
+  const isFlavorsPage = pathname === "/flavors";
 
   const menuItems = [
     { name: "Home", path: "/" },
@@ -15,7 +18,13 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed w-full bg-black/90 backdrop-blur-sm z-50">
+    <nav
+      className={`${
+        isFlavorsPage ? "absolute" : "fixed"
+      } w-full z-50 transition-colors duration-300 ${
+        isFlavorsPage ? "bg-transparent" : "bg-black/90 backdrop-blur-sm"
+      }`}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -89,7 +98,11 @@ const Navbar = () => {
             exit={{ opacity: 0, height: 0 }}
             className="md:hidden"
           >
-            <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-black/95">
+            <div
+              className={`px-2 pt-2 pb-3 space-y-1 sm:px-3 ${
+                isFlavorsPage ? "bg-black/95" : "bg-black/95"
+              }`}
+            >
               {menuItems.map((item) => (
                 <Link
                   key={item.name}

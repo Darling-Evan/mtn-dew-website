@@ -3,6 +3,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import { useState } from "react";
+import MountainBackground from "@/components/MountainBackground";
 
 const flavors = [
   {
@@ -93,80 +94,114 @@ export default function FlavorsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-black pt-24">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <h1 className="text-4xl sm:text-5xl font-bold mb-12 text-center">
-          <span className="text-green-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
-            The flavors of Mountain Dew
-          </span>
-        </h1>
+    <div className="min-h-screen relative">
+      <MountainBackground />
+      <div className="relative pt-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <h1 className="text-4xl sm:text-5xl font-bold mb-12 text-center">
+            <span className="text-green-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
+              The flavors of Mountain Dew
+            </span>
+          </h1>
 
-        <div className="grid grid-cols-1 gap-12">
-          {flavors.map((flavor, index) => (
-            <motion.div
-              key={flavor.name}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: index * 0.2 }}
-              className="bg-gradient-to-r from-gray-900 to-gray-800 rounded-2xl overflow-hidden shadow-xl"
-            >
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 p-8">
-                {/* Image Section */}
-                <div
-                  className="relative h-[400px] w-full cursor-pointer perspective-1000"
-                  onClick={() => toggleFlip(flavor.name)}
-                >
-                  <motion.div
-                    animate={{ rotateY: flippedStates[flavor.name] ? 180 : 0 }}
-                    transition={{ duration: 0.6, ease: "easeInOut" }}
-                    className="relative w-full h-full preserve-3d"
+          <div className="grid grid-cols-1 gap-12">
+            {flavors.map((flavor, index) => (
+              <motion.div
+                key={flavor.name}
+                initial={
+                  flavor.name === "Original Flavor"
+                    ? { opacity: 1, y: 0 }
+                    : { opacity: 0, y: 20 }
+                }
+                whileInView={
+                  flavor.name === "Original Flavor"
+                    ? undefined
+                    : { opacity: 1, y: 0 }
+                }
+                viewport={{ once: true, margin: "-300px" }}
+                transition={{
+                  duration: 0.4,
+                  delay: flavor.name === "Original Flavor" ? 0 : index * 0.1,
+                }}
+                className="bg-black/40 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-green-400/20"
+              >
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 p-8">
+                  {/* Image Section */}
+                  <div
+                    className="relative h-[400px] w-full cursor-pointer perspective-1000"
+                    onClick={() => toggleFlip(flavor.name)}
                   >
-                    {/* Front of card */}
                     <motion.div
-                      className="absolute w-full h-full backface-hidden"
-                      style={{ backfaceVisibility: "hidden" }}
-                    >
-                      <Image
-                        src={flavor.image}
-                        alt={flavor.name}
-                        fill
-                        className="object-contain"
-                      />
-                    </motion.div>
-
-                    {/* Back of card */}
-                    <motion.div
-                      className="absolute w-full h-full backface-hidden bg-gradient-to-b from-green-900 to-cyan-900 rounded-xl p-6 flex items-center justify-center"
-                      style={{
-                        backfaceVisibility: "hidden",
-                        transform: "rotateY(180deg)",
+                      animate={{
+                        rotateY: flippedStates[flavor.name] ? 180 : 0,
                       }}
+                      transition={{ duration: 0.6, ease: "easeInOut" }}
+                      className="relative w-full h-full preserve-3d"
                     >
-                      <div className="text-center text-white">
-                        <h3 className="text-2xl font-bold mb-4 text-green-400">
-                          Did You Know?
-                        </h3>
-                        <p
-                          className="text-lg"
-                          dangerouslySetInnerHTML={{
-                            __html: flavor.didYouKnow,
-                          }}
+                      {/* Front of card */}
+                      <motion.div
+                        className="absolute w-full h-full backface-hidden"
+                        style={{ backfaceVisibility: "hidden" }}
+                      >
+                        <Image
+                          src={flavor.image}
+                          alt={flavor.name}
+                          fill
+                          className="object-contain"
                         />
-                      </div>
-                    </motion.div>
-                  </motion.div>
-                </div>
+                      </motion.div>
 
-                {/* Content Section */}
-                <div className="flex flex-col justify-center">
-                  <h2 className={`text-3xl font-bold mb-4 ${flavor.textColor}`}>
-                    {flavor.name}
-                  </h2>
-                  <p className="text-gray-300 text-lg">{flavor.description}</p>
+                      {/* Back of card */}
+                      <motion.div
+                        className="absolute w-full h-full backface-hidden bg-gradient-to-b from-green-900 to-cyan-900 rounded-xl p-6 flex items-center justify-center"
+                        style={{
+                          backfaceVisibility: "hidden",
+                          transform: "rotateY(180deg)",
+                        }}
+                      >
+                        <div className="text-center text-white">
+                          <h3 className="text-2xl font-bold mb-4 text-green-400">
+                            Did You Know?
+                          </h3>
+                          <p
+                            className="text-lg"
+                            dangerouslySetInnerHTML={{
+                              __html: flavor.didYouKnow,
+                            }}
+                          />
+                        </div>
+                      </motion.div>
+                    </motion.div>
+                  </div>
+
+                  {/* Content Section */}
+                  <div className="flex flex-col justify-center">
+                    <h2
+                      className={`text-3xl font-bold mb-4 ${flavor.textColor}`}
+                    >
+                      {flavor.name}
+                    </h2>
+                    <p className="text-gray-300 text-lg">
+                      {flavor.description}
+                    </p>
+                  </div>
                 </div>
-              </div>
+              </motion.div>
+            ))}
+          </div>
+
+          {/* Bottom spacing and hint */}
+          <div className="h-[50vh] flex items-center justify-center">
+            <motion.div
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              className="text-green-400/70 text-center"
+            >
+              mountain dew
             </motion.div>
-          ))}
+          </div>
         </div>
       </div>
     </div>
