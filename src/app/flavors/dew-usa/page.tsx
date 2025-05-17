@@ -16,17 +16,17 @@ const floatingAnimation = {
   },
 };
 
-const rotatingAnimation = {
-  initial: { rotate: 0 },
-  animate: {
-    rotate: 360,
-    transition: {
-      duration: 20,
-      repeat: Infinity,
-      ease: "linear",
-    },
-  },
-};
+// const rotatingAnimation = {
+//   initial: { rotate: 0 },
+//   animate: {
+//     rotate: 360,
+//     transition: {
+//       duration: 20,
+//       repeat: Infinity,
+//       ease: "linear",
+//     },
+//   },
+// };
 
 export default function DewUSAPage() {
   return (

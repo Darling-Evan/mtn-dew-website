@@ -16,17 +16,14 @@ const floatingAnimation = {
   },
 };
 
-const rotatingAnimation = {
-  initial: { rotate: 0 },
-  animate: {
-    rotate: 360,
-    transition: {
-      duration: 20,
-      repeat: Infinity,
-      ease: "linear",
-    },
-  },
-};
+// const rotatingAnimation = {
+//   rotate: [0, 360],
+//   transition: {
+//     duration: 20,
+//     repeat: Infinity,
+//     ease: "linear",
+//   },
+// };
 
 export default function PitchBlackPage() {
   return (
@@ -188,7 +185,7 @@ export default function PitchBlackPage() {
                   The Legend
                 </h2>
                 <p className="text-purple-100 text-lg">
-                  Pitch Black is not just a flavor - it's a legend in the
+                  Pitch Black is not just a flavor - it&apos;s a legend in the
                   Mountain Dew universe. This dark citrus punch variant has
                   captured the hearts of Dew fans worldwide with its mysterious
                   and bold taste.

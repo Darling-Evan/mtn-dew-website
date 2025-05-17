@@ -16,17 +16,14 @@ const floatingAnimation = {
   },
 };
 
-const rotatingAnimation = {
-  initial: { rotate: 0 },
-  animate: {
-    rotate: 360,
-    transition: {
-      duration: 20,
-      repeat: Infinity,
-      ease: "linear",
-    },
-  },
-};
+// const rotatingAnimation = {
+//   rotate: [0, 360],
+//   transition: {
+//     duration: 20,
+//     repeat: Infinity,
+//     ease: "linear",
+//   },
+// };
 
 export default function BajaBlastPage() {
   return (
@@ -145,7 +142,7 @@ export default function BajaBlastPage() {
                   at Taco Bell restaurants. This tropical citrus-flavored soda
                   quickly became a fan favorite, known for its unique blend of
                   lime, orange, and tangerine flavors that perfectly
-                  complemented Taco Bell's menu.
+                  complemented Taco Bell&apos;s menu.
                 </p>
               </motion.div>
 
@@ -161,9 +158,9 @@ export default function BajaBlastPage() {
                 <p className="text-teal-100 text-lg">
                   The partnership between Mountain Dew and Taco Bell was a match
                   made in heaven. The refreshing taste of Baja Blast became
-                  synonymous with Taco Bell's brand, and it's now considered one
-                  of the most successful exclusive flavor partnerships in fast
-                  food history.
+                  synonymous with Taco Bell&apos;s brand, and it&apos;s now
+                  considered one of the most successful exclusive flavor
+                  partnerships in fast food history.
                 </p>
               </motion.div>
             </div>
