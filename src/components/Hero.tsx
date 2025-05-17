@@ -6,7 +6,7 @@ import Link from "next/link";
 
 const Hero = () => {
   return (
-    <div className="relative min-h-screen bg-gradient-to-b from-black via-black to-lime-600 overflow-hidden">
+    <div className="relative min-h-screen bg-gradient-to-b from-black via-black to-lime-700 overflow-hidden">
       {/* Background decorative elements */}
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-green-500/10 via-transparent to-transparent" />
