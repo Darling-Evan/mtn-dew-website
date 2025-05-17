@@ -325,6 +325,13 @@ export default function FlavorsPage() {
                         >
                           {flavor.name}
                         </Link>
+                      ) : flavor.name === "Dew USA" ? (
+                        <Link
+                          href="/flavors/dew-usa"
+                          className="text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-green-400 hover:from-red-500 hover:via-white hover:to-blue-500 transition-all duration-500"
+                        >
+                          {flavor.name}
+                        </Link>
                       ) : (
                         flavor.name
                       )}

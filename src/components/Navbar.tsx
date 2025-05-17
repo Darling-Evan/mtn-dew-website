@@ -11,9 +11,10 @@ const Navbar = () => {
   const isFlavorsPage = pathname === "/flavors";
   const isPitchBlackPage = pathname === "/flavors/pitch-black";
   const isBajaBlastPage = pathname === "/flavors/baja-blast";
+  const isDewUSAPage = pathname === "/flavors/dew-usa";
 
   // Don't render the navbar on the Pitch Black page
-  if (isPitchBlackPage || isBajaBlastPage) {
+  if (isPitchBlackPage || isBajaBlastPage || isDewUSAPage) {
     return null;
   }
 
