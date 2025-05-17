@@ -285,7 +285,7 @@ export default function FlavorsPage() {
 
                         {/* Back of card */}
                         <motion.div
-                          className="absolute w-full h-full backface-hidden bg-gradient-to-b from-lime-900 to-cyan-900 rounded-xl p-6 flex items-center justify-center"
+                          className="absolute w-full h-full backface-hidden bg-gradient-to-b from-lime-800 via-emerald-800 to-cyan-800 rounded-xl p-6 flex items-center justify-center"
                           style={{
                             backfaceVisibility: "hidden",
                             transform: "rotateY(180deg)",
@@ -296,7 +296,7 @@ export default function FlavorsPage() {
                               Did You Know?
                             </h3>
                             <p
-                              className="text-lg"
+                              className="text-lg text-white"
                               dangerouslySetInnerHTML={{
                                 __html: flavor.didYouKnow,
                               }}
