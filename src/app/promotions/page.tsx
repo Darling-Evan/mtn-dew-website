@@ -47,7 +47,7 @@ const PromotionsPage = () => {
             className="text-center mb-16"
           >
             <h1 className="text-4xl sm:text-5xl font-bold text-white mb-4">
-              <span className="text-green-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)]">
+              <span className="text-lime-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)]">
                 Current Promotions
               </span>
             </h1>
@@ -64,7 +64,7 @@ const PromotionsPage = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.2 }}
-                className="bg-black/50 backdrop-blur-sm rounded-xl overflow-hidden border border-green-400/20 hover:border-green-400/40 transition-colors duration-300"
+                className="bg-black/50 backdrop-blur-sm rounded-xl overflow-hidden border border-lime-400/20 hover:border-lime-400/40 transition-colors duration-300"
               >
                 <div className="relative h-48 w-full">
                   <Image
@@ -76,7 +76,7 @@ const PromotionsPage = () => {
                 </div>
                 <div className="p-6">
                   <h3
-                    className="text-xl font-bold text-green-400 mb-2"
+                    className="text-xl font-bold text-lime-400 mb-2"
                     dangerouslySetInnerHTML={{ __html: promo.title }}
                   />
                   <p className="text-gray-300 mb-4">{promo.description}</p>
@@ -92,7 +92,7 @@ const PromotionsPage = () => {
                       rel="noopener noreferrer"
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
-                      className={`bg-green-400 text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-green-300 transition-colors duration-300 cursor-pointer ${
+                      className={`bg-lime-400 text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-lime-300 transition-colors duration-300 cursor-pointer ${
                         !promo.validUntil ? "ml-auto" : ""
                       }`}
                     >
@@ -121,12 +121,12 @@ const PromotionsPage = () => {
               <input
                 type="email"
                 placeholder="Enter your email"
-                className="flex-1 px-4 py-2 rounded-full bg-black/50 border border-green-400/20 text-white placeholder-gray-400 focus:outline-none focus:border-green-400"
+                className="flex-1 px-4 py-2 rounded-full bg-black/50 border border-lime-400/20 text-white placeholder-gray-400 focus:outline-none focus:border-lime-400"
               />
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="bg-green-400 text-black px-6 py-2 rounded-full font-semibold hover:bg-green-300 transition-colors duration-300"
+                className="bg-lime-400 text-black px-6 py-2 rounded-full font-semibold hover:bg-lime-300 transition-colors duration-300"
               >
                 Subscribe
               </motion.button>

@@ -6,7 +6,7 @@ import Link from "next/link";
 
 const Hero = () => {
   return (
-    <div className="relative min-h-screen bg-gradient-to-b from-black via-black to-teal-900 overflow-hidden">
+    <div className="relative min-h-screen bg-gradient-to-b from-black via-black to-lime-600 overflow-hidden">
       {/* Background decorative elements */}
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-green-500/10 via-transparent to-transparent" />
@@ -22,11 +22,11 @@ const Hero = () => {
             className="text-center lg:text-left max-w-xl mx-auto lg:mx-0"
           >
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-              <span className="text-green-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
+              <span className="text-lime-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
                 Mountain Dew
               </span>
             </h1>
-            <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl mx-auto lg:mx-0">
+            <p className="text-lg sm:text-xl text-gray-200 mb-8 max-w-2xl mx-auto lg:mx-0">
               Experience the electrifying taste of Mountain Dew. A
               citrus-flavored carbonated soft drink that&apos;s been quenching
               thirsts and fueling adventures since 1940. Also, I hid secrets
@@ -37,9 +37,9 @@ const Hero = () => {
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="bg-green-400 text-black font-bold py-3 px-8 rounded-full 
-                           hover:bg-green-300 transition-colors duration-300 
-                           shadow-lg shadow-green-400/20"
+                  className="bg-lime-400 text-black font-bold py-3 px-8 rounded-full 
+                           hover:bg-lime-300 transition-colors duration-300 
+                           shadow-lg shadow-lime-400/20"
                 >
                   Experience the Flavors
                 </motion.button>
@@ -48,9 +48,9 @@ const Hero = () => {
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="bg-transparent border-2 border-green-400 text-green-400 font-bold py-3 px-8 rounded-full 
-                           hover:bg-green-400/10 transition-colors duration-300 
-                           shadow-lg shadow-green-400/20"
+                  className="bg-transparent border-2 border-lime-400 text-lime-400 font-bold py-3 px-8 rounded-full 
+                           hover:bg-lime-400/10 transition-colors duration-300 
+                           shadow-lg shadow-lime-400/20"
                 >
                   Latest Promotions
                 </motion.button>
@@ -80,7 +80,7 @@ const Hero = () => {
                     className="object-contain drop-shadow-[0_0_15px_rgba(34,197,94,0.3)]"
                     priority
                   />
-                  <div className="absolute -inset-8 bg-green-400/0 hover:bg-green-400/10 transition-colors duration-300 rounded-full" />
+                  <div className="absolute -inset-8 bg-lime-400/0 hover:bg-lime-400/10 transition-colors duration-300 rounded-full" />
                 </motion.div>
               </Link>
             </div>
