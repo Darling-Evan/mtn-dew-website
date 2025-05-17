@@ -145,29 +145,29 @@ export default function PitchBlackPage() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 min-h-screen flex flex-col items-center justify-center p-8">
+      <div className="relative min-h-screen flex items-center justify-center p-4">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
-          className="max-w-4xl w-full bg-black/50 backdrop-blur-lg rounded-2xl p-8 border border-purple-500/30"
+          className="max-w-6xl w-full bg-black/50 backdrop-blur-lg rounded-2xl p-12 border border-purple-500/30"
         >
-          <div className="text-center mb-12">
+          <div className="text-center mb-16">
             <motion.h1
-              className="text-5xl font-bold mb-4 text-purple-400 drop-shadow-[0_0_15px_rgba(192,132,252,0.8)] drop-shadow-[0_0_30px_rgba(192,132,252,0.6)]"
+              className="text-6xl font-bold mb-6 text-purple-400 drop-shadow-[0_0_15px_rgba(192,132,252,0.8)] drop-shadow-[0_0_30px_rgba(192,132,252,0.6)]"
               variants={floatingAnimation}
               initial="initial"
               animate="animate"
             >
               Pitch Black
             </motion.h1>
-            <p className="text-xl text-green-400/80">
+            <p className="text-2xl text-green-400/80">
               The Dark Side of Mountain Dew
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div className="relative h-[400px]">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div className="relative h-[600px]">
               <Image
                 src="/images/flavors/mtndew_pitchblack_goated.png"
                 alt="Pitch Black Mountain Dew"
@@ -177,17 +177,17 @@ export default function PitchBlackPage() {
               />
             </div>
 
-            <div className="space-y-6">
+            <div className="space-y-8">
               <motion.div
                 initial={{ opacity: 0, x: 50 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.5 }}
-                className="bg-purple-900/30 p-6 rounded-xl"
+                className="bg-purple-900/30 p-8 rounded-xl"
               >
-                <h2 className="text-2xl font-bold text-purple-400/80 mb-4">
+                <h2 className="text-3xl font-bold text-purple-400/80 mb-6">
                   The Legend
                 </h2>
-                <p className="text-purple-100">
+                <p className="text-purple-100 text-lg">
                   Pitch Black is not just a flavor - it's a legend in the
                   Mountain Dew universe. This dark citrus punch variant has
                   captured the hearts of Dew fans worldwide with its mysterious
@@ -199,12 +199,12 @@ export default function PitchBlackPage() {
                 initial={{ opacity: 0, x: 50 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.7 }}
-                className="bg-purple-900/30 p-6 rounded-xl"
+                className="bg-purple-900/30 p-8 rounded-xl"
               >
-                <h2 className="text-2xl font-bold text-purple-400/80 mb-4">
+                <h2 className="text-3xl font-bold text-purple-400/80 mb-6">
                   The Journey
                 </h2>
-                <p className="text-purple-100">
+                <p className="text-purple-100 text-lg">
                   From its initial release in 2004 to its various comebacks,
                   Pitch Black has had a rollercoaster journey. Each return has
                   been met with overwhelming excitement from the Dew community.
@@ -218,11 +218,11 @@ export default function PitchBlackPage() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 1 }}
-            className="mt-12 text-center"
+            className="mt-16 text-center"
           >
             <Link
               href="/flavors"
-              className="inline-block px-8 py-3 bg-purple-800 hover:bg-purple-700 text-purple-100 rounded-full transition-all duration-300 hover:scale-110 hover:shadow-[0_0_20px_rgba(192,132,252,0.5)]"
+              className="inline-block px-10 py-4 bg-purple-800 hover:bg-purple-700 text-purple-100 text-lg rounded-full transition-all duration-300 hover:scale-110 hover:shadow-[0_0_20px_rgba(192,132,252,0.5)]"
             >
               Return to Flavors
             </Link>

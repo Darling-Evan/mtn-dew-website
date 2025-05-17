@@ -318,6 +318,13 @@ export default function FlavorsPage() {
                         >
                           {flavor.name}
                         </Link>
+                      ) : flavor.name === "Baja Blast" ? (
+                        <Link
+                          href="/flavors/baja-blast"
+                          className="hover:text-teal-400 transition-colors duration-300"
+                        >
+                          {flavor.name}
+                        </Link>
                       ) : (
                         flavor.name
                       )}
