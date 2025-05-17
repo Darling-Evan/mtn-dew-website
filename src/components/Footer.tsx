@@ -15,18 +15,18 @@ const Footer = () => {
   }
 
   return (
-    <footer className="bg-black/80 backdrop-blur-sm border-t border-green-400/20 mt-auto">
+    <footer className="bg-black/80 backdrop-blur-sm border-t border-lime-400/20 mt-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Quick Links */}
           <div>
-            <h3 className="text-green-400 font-bold mb-4">Quick Links</h3>
+            <h3 className="text-lime-400 font-bold mb-4">Quick Links</h3>
             <div className="space-y-4">
               <ul className="space-y-4">
                 <li>
                   <Link
                     href="/"
-                    className="text-base text-gray-300 hover:text-green-400"
+                    className="text-base text-gray-300 hover:text-lime-400"
                   >
                     Home
                   </Link>
@@ -34,7 +34,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/flavors"
-                    className="text-base text-gray-300 hover:text-green-400"
+                    className="text-base text-gray-300 hover:text-lime-400"
                   >
                     Flavors
                   </Link>
@@ -42,7 +42,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/promotions"
-                    className="text-base text-gray-300 hover:text-green-400"
+                    className="text-base text-gray-300 hover:text-lime-400"
                   >
                     Promotions
                   </Link>
@@ -50,7 +50,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/about"
-                    className="text-base text-gray-300 hover:text-green-400"
+                    className="text-base text-gray-300 hover:text-lime-400"
                   >
                     About
                   </Link>
@@ -58,7 +58,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/contact"
-                    className="text-base text-gray-300 hover:text-green-400"
+                    className="text-base text-gray-300 hover:text-lime-400"
                   >
                     Contact
                   </Link>
@@ -69,7 +69,7 @@ const Footer = () => {
 
           {/* Contact Info */}
           <div>
-            <h3 className="text-green-400 font-bold mb-4">Contact</h3>
+            <h3 className="text-lime-400 font-bold mb-4">Contact</h3>
             <ul className="space-y-2 text-gray-300">
               <li>Email: snaggysum1@gmail.com</li>
               <li>Location: Minnesota, USA</li>
@@ -90,7 +90,7 @@ const Footer = () => {
                   href="https://www.instagram.com/evan_darling77/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-green-400 transition-colors"
+                  className="hover:text-lime-400 transition-colors"
                 >
                   @evan_darling77
                 </a>
@@ -112,7 +112,7 @@ const Footer = () => {
                   href="https://www.linkedin.com/in/evan-darling-b2a704266/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-green-400 transition-colors"
+                  className="hover:text-lime-400 transition-colors"
                 >
                   Evan Darling
                 </a>
@@ -122,7 +122,7 @@ const Footer = () => {
 
           {/* Copyright */}
           <div>
-            <h3 className="text-green-400 font-bold mb-4">About</h3>
+            <h3 className="text-lime-400 font-bold mb-4">About</h3>
             <p className="text-gray-300">
               A fan-made website showcasing Mountain Dew flavors, created with
               Next.js and AI assistance.
