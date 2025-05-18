@@ -18,7 +18,7 @@ export default function AboutPage() {
             className="mb-8 sm:mb-16 bg-black/60 backdrop-blur-sm rounded-2xl p-4 sm:p-8 shadow-xl"
           >
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 text-center">
-              <span className="text-lime-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
+              <span className="text-[#56BC47] drop-shadow-[0_0_15px_rgba(86,188,71,0.8)] drop-shadow-[0_0_30px_rgba(86,188,71,0.6)]">
                 The Story Behind This Website
               </span>
             </h1>
@@ -70,9 +70,9 @@ export default function AboutPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="bg-black/60 backdrop-blur-sm rounded-2xl p-4 sm:p-8 shadow-xl border border-lime-400/20"
+            className="bg-black/60 backdrop-blur-sm rounded-2xl p-4 sm:p-8 shadow-xl border border-[#56BC47]/20"
           >
-            <h2 className="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6 text-lime-400">
+            <h2 className="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6 text-[#56BC47]">
               About the Creator
             </h2>
 
@@ -96,9 +96,9 @@ export default function AboutPage() {
               <div className="mt-6 sm:mt-8">
                 <Link
                   href="/contact"
-                  className="inline-block bg-lime-400 text-black font-bold py-2 sm:py-3 px-6 sm:px-8 rounded-full 
-                           hover:bg-lime-300 transition-all duration-300 
-                           shadow-lg shadow-lime-400/20
+                  className="inline-block bg-[#56BC47] text-black font-bold py-2 sm:py-3 px-6 sm:px-8 rounded-full 
+                           hover:bg-[#56BC47]/90 transition-all duration-300 
+                           shadow-lg shadow-[#56BC47]/20
                            hover:scale-105 transform text-sm sm:text-base"
                 >
                   Get in Touch
