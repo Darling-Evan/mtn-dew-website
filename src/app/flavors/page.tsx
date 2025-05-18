@@ -69,7 +69,7 @@ const flavors = [
     image: "./mtndew-code-red.png",
     textColor: "text-red-400",
     didYouKnow:
-      "Mountain Dew Code Red, the cherry-flavored variant, was officially introduced in May 2001. It was the first major flavor extension of the original citrus-flavored Mountain Dew. PepsiCo had filed a trademark name for 'MTN DEW CODE RED' in September 2000. A promotional online game on Mountain Dew's website in March 2001, 'Mission: Code Red,' further teased the upcoming release. The introduction of Code Red boosted Mountain Dew's overall sales by 6% in its first year.",
+      "Mountain Dew Code Red, the cherry-flavored variant, was officially introduced in May 2001. It was the first flavor expansion of the original citrus-flavored Mountain Dew. A promotional online game on Mountain Dew's website in March 2001, 'Mission: Code Red,' further teased the upcoming release.",
   },
   {
     name: "Code Red - Zero Sugar",
@@ -96,7 +96,7 @@ const flavors = [
     image: "./mtndew_pitch_black.png",
     textColor: "text-purple-400",
     didYouKnow:
-      "Mountain Dew Pitch Black, a fan-favorite flavor, has been released and re-released several times. Its initial release was in October 2004, around Halloween, as a limited-edition offering. It then returned in the summer of 2011 as part of a 'Back by Popular Demand' program. In 2016, it became available exclusively via fountain at 7-Eleven-owned Speedway convenience stores. Recently, it made a brief return for a limited-time release in January 2023. Currently, since October 2024, Pitch Black is a Franchise Exclusive flavor, only available at 7-Eleven, Speedway, and Stripes gas stations. It has stopped production, and is no longer available. Sadge.",
+      "Mountain Dew Pitch Black, a fan-favorite flavor, has been released and re-released several times. Its initial release was in October 2004, around Halloween, as a limited-edition offering. It then returned in the summer of 2011 as part of a 'Back by Popular Demand' program. It returned in 2024, but is now no longer available.",
   },
   {
     name: "Purple Thunder",
@@ -112,7 +112,7 @@ const flavors = [
     image: "./mtndew_purple_thunder_zero.png",
     textColor: "text-fuchsia-400",
     didYouKnow:
-      "Mountain Dew Purple Thunder Zero Sugar was released on April 22, 2024, for a limited time. It was available in 20-ounce bottles and 12-pack cans at U.S. Circle K/Holiday gas stations and the Kroger Family Of stores. The initial leak from Team Supernova suggested a May release, but the actual date was later confirmed as April 22nd. It was later released in 2024 as a permanent flavor, with a zero sugar variant.",
+      "Mountain Dew Purple Thunder Zero Sugar was released on April 22, 2024. It is available in 20-ounce bottles and 12-pack cans at U.S. Circle K/Holiday gas stations and the Kroger Family Of stores.",
   },
   {
     name: "Overdrive",
@@ -285,7 +285,7 @@ export default function FlavorsPage() {
 
                         {/* Back of card */}
                         <motion.div
-                          className="absolute w-full h-full backface-hidden bg-black/90 p-6 sm:p-8 rounded-xl"
+                          className="absolute w-full h-full backface-hidden bg-black/40 p-6 sm:p-8 rounded-xl"
                           style={{
                             backfaceVisibility: "hidden",
                             transform: "rotateY(180deg)",
@@ -294,7 +294,7 @@ export default function FlavorsPage() {
                           <h3 className="text-xl sm:text-2xl font-bold text-lime-400 mb-4">
                             Did You Know?
                           </h3>
-                          <p className="text-gray-300 text-base sm:text-lg">
+                          <p className="text-white text-base sm:text-lg">
                             {flavor.didYouKnow}
                           </p>
                         </motion.div>

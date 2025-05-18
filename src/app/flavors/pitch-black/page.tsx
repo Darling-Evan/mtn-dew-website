@@ -202,10 +202,11 @@ export default function PitchBlackPage() {
                   Current Status
                 </h2>
                 <p className="text-white-400 text-base sm:text-lg leading-relaxed">
-                  From its initial release in 2004 to its various comebacks,
-                  Pitch Black has had a rollercoaster journey. Each return has
-                  been met with overwhelming excitement from the Dew community.
-                  We can only hope it makes its return in the near future.
+                  Recently, it made a brief return for a limited-time release in
+                  January 2023. Currently, since October 2024, Pitch Black is a
+                  Franchise Exclusive flavor, only available at 7-Eleven,
+                  Speedway, and Stripes gas stations. It has stopped production
+                  though, and is no longer available. Sadge.
                 </p>
               </motion.div>
             </div>
