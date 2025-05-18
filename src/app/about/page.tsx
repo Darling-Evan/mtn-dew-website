@@ -8,22 +8,22 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen relative">
       <StaticMountainBackground />
-      <div className="relative pt-24">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div className="relative pt-16 sm:pt-24">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
           {/* Website Creation Story */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="mb-16 bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl"
+            className="mb-8 sm:mb-16 bg-black/60 backdrop-blur-sm rounded-2xl p-4 sm:p-8 shadow-xl"
           >
-            <h1 className="text-4xl sm:text-5xl font-bold mb-8 text-center">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 text-center">
               <span className="text-lime-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
                 The Story Behind This Website
               </span>
             </h1>
 
-            <div className="space-y-6 text-gray-300 text-lg">
+            <div className="space-y-4 sm:space-y-6 text-sm sm:text-base text-gray-300">
               <p>
                 This Mountain Dew flavors website was created entirely through a
                 collaboration between human creativity and artificial
@@ -42,7 +42,7 @@ export default function AboutPage() {
 
               <p>Key features of the website include:</p>
 
-              <ul className="list-disc list-inside space-y-2 ml-4">
+              <ul className="list-disc list-inside space-y-2 ml-2 sm:ml-4">
                 <li>A responsive navigation system</li>
                 <li>Animated hero section with glowing text effects</li>
                 <li>Interactive flavor showcase with smooth transitions</li>
@@ -70,13 +70,13 @@ export default function AboutPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-lime-400/20"
+            className="bg-black/60 backdrop-blur-sm rounded-2xl p-4 sm:p-8 shadow-xl border border-lime-400/20"
           >
-            <h2 className="text-3xl font-bold mb-6 text-lime-400">
+            <h2 className="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6 text-lime-400">
               About the Creator
             </h2>
 
-            <div className="space-y-4 text-gray-300">
+            <div className="space-y-4 text-sm sm:text-base text-gray-300">
               <p>
                 As a passionate developer and Mountain Dew enthusiast, I wanted
                 to create something unique that combines my love for the
@@ -93,13 +93,13 @@ export default function AboutPage() {
                 experience and design.
               </p>
 
-              <div className="mt-8">
+              <div className="mt-6 sm:mt-8">
                 <Link
                   href="/contact"
-                  className="inline-block bg-lime-400 text-black font-bold py-3 px-8 rounded-full 
+                  className="inline-block bg-lime-400 text-black font-bold py-2 sm:py-3 px-6 sm:px-8 rounded-full 
                            hover:bg-lime-300 transition-all duration-300 
                            shadow-lg shadow-lime-400/20
-                           hover:scale-105 transform"
+                           hover:scale-105 transform text-sm sm:text-base"
                 >
                   Get in Touch
                 </Link>

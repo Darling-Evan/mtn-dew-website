@@ -252,11 +252,11 @@ export default function FlavorsPage() {
                 }}
                 className="bg-black/40 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-lime-400/20"
               >
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 p-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 p-4 sm:p-8">
                   {/* Image Section */}
                   <div className="relative">
                     <div
-                      className="relative h-[400px] w-full cursor-pointer perspective-1000"
+                      className="relative h-[300px] sm:h-[400px] w-full cursor-pointer perspective-1000"
                       onClick={() => toggleFlip(flavor.name)}
                     >
                       <motion.div
@@ -285,23 +285,18 @@ export default function FlavorsPage() {
 
                         {/* Back of card */}
                         <motion.div
-                          className="absolute w-full h-full backface-hidden bg-gradient-to-b from-lime-800 via-emerald-800 to-cyan-800 rounded-xl p-6 flex items-center justify-center"
+                          className="absolute w-full h-full backface-hidden bg-black/90 p-6 sm:p-8 rounded-xl"
                           style={{
                             backfaceVisibility: "hidden",
                             transform: "rotateY(180deg)",
                           }}
                         >
-                          <div className="text-center text-white">
-                            <h3 className="text-2xl font-bold mb-4 text-lime-400">
-                              Did You Know?
-                            </h3>
-                            <p
-                              className="text-lg text-white"
-                              dangerouslySetInnerHTML={{
-                                __html: flavor.didYouKnow,
-                              }}
-                            />
-                          </div>
+                          <h3 className="text-xl sm:text-2xl font-bold text-lime-400 mb-4">
+                            Did You Know?
+                          </h3>
+                          <p className="text-gray-300 text-base sm:text-lg">
+                            {flavor.didYouKnow}
+                          </p>
                         </motion.div>
                       </motion.div>
                     </div>
@@ -310,7 +305,7 @@ export default function FlavorsPage() {
                   {/* Content Section */}
                   <div className="flex flex-col justify-center">
                     <h2
-                      className={`text-3xl font-bold mb-4 ${flavor.textColor}`}
+                      className={`text-2xl sm:text-3xl font-bold mb-3 sm:mb-4 ${flavor.textColor}`}
                     >
                       {flavor.name === "Pitch Black" ? (
                         <Link
@@ -337,7 +332,7 @@ export default function FlavorsPage() {
                         flavor.name
                       )}
                     </h2>
-                    <p className="text-gray-300 text-lg">
+                    <p className="text-gray-300 text-base sm:text-lg">
                       {flavor.description}
                     </p>
                   </div>

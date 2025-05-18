@@ -147,24 +147,24 @@ export default function PitchBlackPage() {
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
-          className="max-w-6xl w-full bg-black/50 backdrop-blur-lg rounded-2xl p-12 border border-purple-500/30"
+          className="max-w-6xl w-full bg-black/50 backdrop-blur-lg rounded-2xl p-6 sm:p-12 border border-purple-500/30"
         >
-          <div className="text-center mb-16">
+          <div className="text-center mb-8 sm:mb-16">
             <motion.h1
-              className="text-6xl font-bold mb-6 text-purple-400 drop-shadow-[0_0_15px_rgba(192,132,252,0.8)] drop-shadow-[0_0_30px_rgba(192,132,252,0.6)]"
+              className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6 text-purple-400 drop-shadow-[0_0_15px_rgba(192,132,252,0.8)] drop-shadow-[0_0_30px_rgba(192,132,252,0.6)]"
               variants={floatingAnimation}
               initial="initial"
               animate="animate"
             >
               Pitch Black
             </motion.h1>
-            <p className="text-2xl text-green-400/80">
+            <p className="text-xl sm:text-2xl text-green-400/80">
               The Dark Side of Mountain Dew
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-            <div className="relative h-[600px]">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12">
+            <div className="relative h-[400px] sm:h-[500px] md:h-[600px]">
               <Image
                 src="../mtndew_pitchblack_goated.png"
                 alt="Pitch Black Mountain Dew"
@@ -174,17 +174,17 @@ export default function PitchBlackPage() {
               />
             </div>
 
-            <div className="space-y-8">
+            <div className="space-y-6 sm:space-y-8">
               <motion.div
-                initial={{ opacity: 0, x: 50 }}
+                initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 0.5 }}
-                className="bg-purple-900/30 p-8 rounded-xl"
+                transition={{ delay: 0.3 }}
+                className="bg-purple-900/40 p-6 sm:p-8 rounded-xl backdrop-blur-sm"
               >
-                <h2 className="text-3xl font-bold text-purple-400/80 mb-6">
+                <h2 className="text-2xl sm:text-3xl font-bold text-purple-400 mb-4 sm:mb-6">
                   The Legend
                 </h2>
-                <p className="text-purple-100 text-lg">
+                <p className="text-white-400 text-base sm:text-lg leading-relaxed">
                   Pitch Black is not just a flavor - it&apos;s a legend in the
                   Mountain Dew universe. This dark citrus punch variant has
                   captured the hearts of Dew fans worldwide with its mysterious
@@ -193,15 +193,15 @@ export default function PitchBlackPage() {
               </motion.div>
 
               <motion.div
-                initial={{ opacity: 0, x: 50 }}
+                initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 0.7 }}
-                className="bg-purple-900/30 p-8 rounded-xl"
+                transition={{ delay: 0.4 }}
+                className="bg-purple-900/40 p-6 sm:p-8 rounded-xl backdrop-blur-sm"
               >
-                <h2 className="text-3xl font-bold text-purple-400/80 mb-6">
-                  The Journey
+                <h2 className="text-2xl sm:text-3xl font-bold text-purple-400 mb-4 sm:mb-6">
+                  Current Status
                 </h2>
-                <p className="text-purple-100 text-lg">
+                <p className="text-white-400 text-base sm:text-lg leading-relaxed">
                   From its initial release in 2004 to its various comebacks,
                   Pitch Black has had a rollercoaster journey. Each return has
                   been met with overwhelming excitement from the Dew community.
@@ -214,12 +214,12 @@ export default function PitchBlackPage() {
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ delay: 1 }}
-            className="mt-16 text-center"
+            transition={{ delay: 0.5 }}
+            className="mt-12 sm:mt-16 text-center"
           >
             <Link
               href="/flavors"
-              className="inline-block px-10 py-4 bg-purple-800 hover:bg-purple-700 text-purple-100 text-lg rounded-full transition-all duration-300 hover:scale-110 hover:shadow-[0_0_20px_rgba(192,132,252,0.5)]"
+              className="inline-block px-6 sm:px-10 py-3 sm:py-4 text-purple-400 font-bold text-base sm:text-lg rounded-full transition-all duration-500 bg-gradient-to-r from-purple-500 via-purple-400 to-purple-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(192,132,252,0.5)]"
             >
               Return to Flavors
             </Link>

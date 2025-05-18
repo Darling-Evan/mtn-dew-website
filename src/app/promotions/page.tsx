@@ -39,25 +39,25 @@ const PromotionsPage = () => {
       <StaticMountainBackground />
 
       <div className="relative z-10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-24">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-center mb-16"
+            className="text-center mb-8 sm:mb-16"
           >
-            <h1 className="text-4xl sm:text-5xl font-bold text-white mb-4">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4">
               <span className="text-lime-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)]">
                 Current Promotions
               </span>
             </h1>
-            <p className="text-lg text-gray-300 max-w-2xl mx-auto">
+            <p className="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto">
               Stay updated with the latest Mountain Dew promotions, new flavors,
               and exclusive offers.
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 gap-6 sm:gap-8">
             {currentPromotions.map((promo, index) => (
               <motion.div
                 key={promo.id}
@@ -66,7 +66,7 @@ const PromotionsPage = () => {
                 transition={{ duration: 0.5, delay: index * 0.2 }}
                 className="bg-black/50 backdrop-blur-sm rounded-xl overflow-hidden border border-lime-400/20 hover:border-lime-400/40 transition-colors duration-300"
               >
-                <div className="relative h-48 w-full">
+                <div className="relative h-40 sm:h-48 w-full">
                   <Image
                     src={promo.image}
                     alt={promo.title}
@@ -74,15 +74,17 @@ const PromotionsPage = () => {
                     className="object-contain p-4"
                   />
                 </div>
-                <div className="p-6">
+                <div className="p-4 sm:p-6">
                   <h3
-                    className="text-xl font-bold text-lime-400 mb-2"
+                    className="text-lg sm:text-xl font-bold text-lime-400 mb-2"
                     dangerouslySetInnerHTML={{ __html: promo.title }}
                   />
-                  <p className="text-gray-300 mb-4">{promo.description}</p>
-                  <div className="flex justify-between items-center">
+                  <p className="text-sm sm:text-base text-gray-300 mb-4">
+                    {promo.description}
+                  </p>
+                  <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0">
                     {promo.validUntil && (
-                      <span className="text-sm text-gray-400">
+                      <span className="text-xs sm:text-sm text-gray-400">
                         Valid through: {promo.validUntil}
                       </span>
                     )}
@@ -92,8 +94,8 @@ const PromotionsPage = () => {
                       rel="noopener noreferrer"
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
-                      className={`bg-lime-400 text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-lime-300 transition-colors duration-300 cursor-pointer ${
-                        !promo.validUntil ? "ml-auto" : ""
+                      className={`bg-lime-400 text-black px-4 py-2 rounded-full text-xs sm:text-sm font-semibold hover:bg-lime-300 transition-colors duration-300 cursor-pointer ${
+                        !promo.validUntil ? "w-full sm:w-auto" : ""
                       }`}
                     >
                       Learn More
@@ -108,25 +110,25 @@ const PromotionsPage = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="mt-16 text-center"
+            className="mt-12 sm:mt-16 text-center"
           >
-            <h2 className="text-2xl font-bold text-white mb-4">
+            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3 sm:mb-4">
               <strong>(COMING SOON)</strong> Want to stay updated?
             </h2>
-            <p className="text-gray-300 mb-6">
+            <p className="text-sm sm:text-base text-gray-300 mb-4 sm:mb-6">
               Subscribe to our newsletter for exclusive offers and new flavor
               announcements.
             </p>
-            <div className="max-w-md mx-auto flex gap-4">
+            <div className="max-w-md mx-auto flex flex-col sm:flex-row gap-3 sm:gap-4">
               <input
                 type="email"
                 placeholder="Enter your email"
-                className="flex-1 px-4 py-2 rounded-full bg-black/50 border border-lime-400/20 text-white placeholder-gray-400 focus:outline-none focus:border-lime-400"
+                className="flex-1 px-4 py-2 rounded-full bg-black/50 border border-lime-400/20 text-white placeholder-gray-400 focus:outline-none focus:border-lime-400 text-sm sm:text-base"
               />
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="bg-lime-400 text-black px-6 py-2 rounded-full font-semibold hover:bg-lime-300 transition-colors duration-300"
+                className="bg-lime-400 text-black px-6 py-2 rounded-full font-semibold hover:bg-lime-300 transition-colors duration-300 text-sm sm:text-base"
               >
                 Subscribe
               </motion.button>

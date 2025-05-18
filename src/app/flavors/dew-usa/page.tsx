@@ -101,16 +101,16 @@ export default function DewUSAPage() {
           transition={{ duration: 0.5 }}
           className="max-w-6xl w-full bg-black/50 backdrop-blur-lg rounded-2xl p-12 border border-red-500/30"
         >
-          <div className="text-center mb-16">
+          <div className="text-center mb-8 sm:mb-16">
             <motion.h1
-              className="text-6xl font-bold mb-6 drop-shadow-[0_0_15px_rgba(248,113,113,0.8)] drop-shadow-[0_0_30px_rgba(248,113,113,0.6)]"
+              className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6 drop-shadow-[0_0_15px_rgba(248,113,113,0.8)] drop-shadow-[0_0_30px_rgba(248,113,113,0.6)]"
               variants={floatingAnimation}
               initial="initial"
               animate="animate"
             >
               <span className="text-red-600">Dew</span>{" "}
               <span
-                className="inline-block w-8 h-8 mx-2 align-middle"
+                className="inline-block w-6 h-6 sm:w-8 sm:h-8 mx-2 align-middle"
                 style={{
                   background: "white",
                   clipPath:
@@ -119,13 +119,13 @@ export default function DewUSAPage() {
               ></span>{" "}
               <span className="text-blue-600">USA</span>
             </motion.h1>
-            <p className="text-2xl text-fuchsia-700 font-semibold">
+            <p className="text-xl sm:text-2xl text-fuchsia-700 font-semibold px-4">
               The Patriotic Blend of Voltage, Code Red, and White Out
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-            <div className="relative h-[600px]">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12">
+            <div className="relative h-[400px] sm:h-[500px] md:h-[600px]">
               <Image
                 src="../dewusa.png"
                 alt="Dew USA"
@@ -135,17 +135,17 @@ export default function DewUSAPage() {
               />
             </div>
 
-            <div className="space-y-8">
+            <div className="space-y-6 sm:space-y-8">
               <motion.div
                 initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.3 }}
-                className="bg-red-900/40 p-8 rounded-xl backdrop-blur-sm"
+                className="bg-red-900/40 p-6 sm:p-8 rounded-xl backdrop-blur-sm"
               >
-                <h2 className="text-3xl font-bold text-red-400 mb-6">
+                <h2 className="text-2xl sm:text-3xl font-bold text-red-400 mb-4 sm:mb-6">
                   The American Classic
                 </h2>
-                <p className="text-white-400 text-lg leading-relaxed">
+                <p className="text-white-400 text-base sm:text-lg leading-relaxed">
                   Dew USA is a special blend that combines the best of three
                   iconic flavors: Voltage, Code Red, and White Out. This
                   patriotic combination creates a unique taste that celebrates
@@ -157,12 +157,12 @@ export default function DewUSAPage() {
                 initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.4 }}
-                className="bg-sky-900/40 p-8 rounded-xl backdrop-blur-sm"
+                className="bg-sky-900/40 p-6 sm:p-8 rounded-xl backdrop-blur-sm"
               >
-                <h2 className="text-3xl font-bold text-sky-400 mb-6">
+                <h2 className="text-2xl sm:text-3xl font-bold text-sky-400 mb-4 sm:mb-6">
                   A Limited Time Treasure
                 </h2>
-                <p className="text-white-400 text-lg leading-relaxed">
+                <p className="text-white-400 text-base sm:text-lg leading-relaxed">
                   Released in 2021 for a limited time, Dew USA quickly became a
                   fan favorite. It was one of the most memorable and best
                   limited edition flavors to ever release, and we can only hope
@@ -177,11 +177,11 @@ export default function DewUSAPage() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.5 }}
-            className="mt-16 text-center"
+            className="mt-12 sm:mt-16 text-center"
           >
             <Link
               href="/flavors"
-              className="inline-block px-10 py-4 text-fuchsia-700 font-bold text-lg rounded-full transition-all duration-500 bg-gradient-to-r from-red-500 via-white to-blue-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(248,113,113,0.5)]"
+              className="inline-block px-6 sm:px-10 py-3 sm:py-4 text-fuchsia-700 font-bold text-base sm:text-lg rounded-full transition-all duration-500 bg-gradient-to-r from-red-500 via-white to-blue-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(248,113,113,0.5)]"
             >
               Return to Flavors
             </Link>

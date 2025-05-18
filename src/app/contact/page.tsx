@@ -20,33 +20,36 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-black via-black to-lime-700 pt-24">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div className="min-h-screen bg-gradient-to-b from-black via-black to-lime-700 pt-16 sm:pt-24">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <h1 className="text-4xl sm:text-5xl font-bold mb-8 text-center">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 text-center">
             <span className="text-lime-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
               Get in Touch
             </span>
           </h1>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div className="space-y-6 sm:space-y-8">
             {/* Contact Form */}
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-lime-400/20"
+              className="bg-black/60 backdrop-blur-sm rounded-2xl p-4 sm:p-8 shadow-xl border border-lime-400/20"
             >
-              <h2 className="text-2xl font-bold mb-6 text-lime-400">
+              <h2 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-lime-400">
                 Send a Message
               </h2>
-              <form onSubmit={handleSubmit} className="space-y-6">
+              <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-6">
                 <div>
-                  <label htmlFor="name" className="block text-gray-300 mb-2">
+                  <label
+                    htmlFor="name"
+                    className="block text-gray-300 mb-1 sm:mb-2 text-sm sm:text-base"
+                  >
                     Name
                   </label>
                   <input
@@ -56,12 +59,15 @@ export default function ContactPage() {
                     onChange={(e) =>
                       setFormData({ ...formData, name: e.target.value })
                     }
-                    className="w-full px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-lime-400 focus:outline-none"
+                    className="w-full px-3 sm:px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-lime-400 focus:outline-none text-sm sm:text-base"
                     required
                   />
                 </div>
                 <div>
-                  <label htmlFor="email" className="block text-gray-300 mb-2">
+                  <label
+                    htmlFor="email"
+                    className="block text-gray-300 mb-1 sm:mb-2 text-sm sm:text-base"
+                  >
                     Email
                   </label>
                   <input
@@ -71,12 +77,15 @@ export default function ContactPage() {
                     onChange={(e) =>
                       setFormData({ ...formData, email: e.target.value })
                     }
-                    className="w-full px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-lime-400 focus:outline-none"
+                    className="w-full px-3 sm:px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-lime-400 focus:outline-none text-sm sm:text-base"
                     required
                   />
                 </div>
                 <div>
-                  <label htmlFor="message" className="block text-gray-300 mb-2">
+                  <label
+                    htmlFor="message"
+                    className="block text-gray-300 mb-1 sm:mb-2 text-sm sm:text-base"
+                  >
                     Message
                   </label>
                   <textarea
@@ -86,16 +95,16 @@ export default function ContactPage() {
                       setFormData({ ...formData, message: e.target.value })
                     }
                     rows={4}
-                    className="w-full px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-lime-400 focus:outline-none"
+                    className="w-full px-3 sm:px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-lime-400 focus:outline-none text-sm sm:text-base"
                     required
                   />
                 </div>
                 <button
                   type="submit"
-                  className="w-full bg-lime-400 text-black font-bold py-3 px-8 rounded-full 
+                  className="w-full bg-lime-400 text-black font-bold py-2 sm:py-3 px-6 sm:px-8 rounded-full 
                            hover:bg-lime-300 transition-all duration-300 
                            shadow-lg shadow-lime-400/20
-                           hover:scale-105 transform"
+                           hover:scale-105 transform text-sm sm:text-base"
                 >
                   Send Message
                 </button>
@@ -107,42 +116,46 @@ export default function ContactPage() {
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="space-y-8"
+              className="space-y-6 sm:space-y-8"
             >
-              <div className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-lime-400/20">
-                <h2 className="text-2xl font-bold mb-6 text-lime-400">
+              <div className="bg-black/60 backdrop-blur-sm rounded-2xl p-4 sm:p-8 shadow-xl border border-lime-400/20">
+                <h2 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-lime-400">
                   Connect With Me
                 </h2>
-                <div className="space-y-6">
-                  <p className="text-gray-300">
+                <div className="space-y-4 sm:space-y-6">
+                  <p className="text-gray-300 text-sm sm:text-base">
                     I&apos;m always excited to connect with fellow developers,
                     Mountain Dew enthusiasts, and anyone interested in
                     AI-assisted development. Feel free to reach out through the
                     contact form or connect with me on social media.
                   </p>
                   <div>
-                    <h3 className="text-lg font-medium text-lime-400">Email</h3>
+                    <h3 className="text-base sm:text-lg font-medium text-lime-400">
+                      Email
+                    </h3>
                     <a
                       href="mailto:snaggysum1@gmail.com"
-                      className="mt-2 text-gray-300 hover:text-lime-400 transition-colors"
+                      className="mt-1 sm:mt-2 text-gray-300 hover:text-lime-400 transition-colors text-sm sm:text-base"
                     >
                       snaggysum1@gmail.com
                     </a>
                   </div>
                   <div>
-                    <h3 className="text-lg font-medium text-lime-400">
+                    <h3 className="text-base sm:text-lg font-medium text-lime-400">
                       Location
                     </h3>
-                    <p className="mt-2 text-gray-300">Minnesota, USA</p>
+                    <p className="mt-1 sm:mt-2 text-gray-300 text-sm sm:text-base">
+                      Minnesota, USA
+                    </p>
                   </div>
                   <div>
-                    <h3 className="text-lg font-medium text-lime-400">
+                    <h3 className="text-base sm:text-lg font-medium text-lime-400">
                       Social Media
                     </h3>
-                    <div className="mt-2 space-y-3">
+                    <div className="mt-1 sm:mt-2 space-y-2 sm:space-y-3">
                       <div className="flex items-center gap-2">
                         <svg
-                          className="w-5 h-5 text-gray-300"
+                          className="w-4 h-4 sm:w-5 sm:h-5 text-gray-300"
                           fill="currentColor"
                           viewBox="0 0 24 24"
                           aria-hidden="true"
@@ -157,14 +170,14 @@ export default function ContactPage() {
                           href="https://www.instagram.com/evan_darling77/"
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-gray-300 hover:text-lime-400 transition-colors"
+                          className="text-gray-300 hover:text-lime-400 transition-colors text-sm sm:text-base"
                         >
                           @evan_darling77
                         </a>
                       </div>
                       <div className="flex items-center gap-2">
                         <svg
-                          className="w-5 h-5 text-gray-300"
+                          className="w-4 h-4 sm:w-5 sm:h-5 text-gray-300"
                           fill="currentColor"
                           viewBox="0 0 24 24"
                           aria-hidden="true"
@@ -179,7 +192,7 @@ export default function ContactPage() {
                           href="https://www.linkedin.com/in/evan-darling-b2a704266/"
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-gray-300 hover:text-lime-400 transition-colors"
+                          className="text-gray-300 hover:text-lime-400 transition-colors text-sm sm:text-base"
                         >
                           Evan Darling
                         </a>

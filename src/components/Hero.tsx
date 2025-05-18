@@ -12,8 +12,8 @@ const Hero = () => {
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-green-500/10 via-transparent to-transparent" />
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-16">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center justify-items-center">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 sm:pt-32 pb-12 sm:pb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center justify-items-center">
           {/* Text Content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
@@ -21,12 +21,12 @@ const Hero = () => {
             transition={{ duration: 0.8 }}
             className="text-center lg:text-left max-w-xl mx-auto lg:mx-0"
           >
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-4 sm:mb-6">
               <span className="text-lime-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
                 Mountain Dew
               </span>
             </h1>
-            <p className="text-lg sm:text-xl text-gray-200 mb-8 max-w-2xl mx-auto lg:mx-0">
+            <p className="text-base sm:text-lg lg:text-xl text-gray-200 mb-6 sm:mb-8 max-w-2xl mx-auto lg:mx-0">
               Experience the electrifying taste of Mountain Dew. A
               citrus-flavored carbonated soft drink that&apos;s been quenching
               thirsts and fueling adventures since 1940. Also, I hid secrets
@@ -37,7 +37,7 @@ const Hero = () => {
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="bg-lime-400 text-black font-bold py-3 px-8 rounded-full 
+                  className="w-full sm:w-auto bg-lime-400 text-black font-bold py-2 sm:py-3 px-6 sm:px-8 rounded-full 
                            hover:bg-lime-300 transition-colors duration-300 
                            shadow-lg shadow-lime-400/20"
                 >
@@ -48,7 +48,7 @@ const Hero = () => {
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="bg-transparent border-2 border-lime-400 text-lime-400 font-bold py-3 px-8 rounded-full 
+                  className="w-full sm:w-auto bg-transparent border-2 border-lime-400 text-lime-400 font-bold py-2 sm:py-3 px-6 sm:px-8 rounded-full 
                            hover:bg-lime-400/10 transition-colors duration-300 
                            shadow-lg shadow-lime-400/20"
                 >
@@ -63,12 +63,12 @@ const Hero = () => {
             initial={{ opacity: 0, scale: 1 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1 }}
-            className="relative h-[1000px] w-full flex items-center justify-center"
+            className="relative h-[500px] sm:h-[700px] lg:h-[1000px] w-full flex items-center justify-center"
           >
             <div className="absolute inset-0 flex items-center justify-center">
               <Link href="/flavors" className="cursor-pointer">
                 <motion.div
-                  className="relative w-64 h-[700px]"
+                  className="relative w-48 sm:w-64 h-[400px] sm:h-[500px] lg:h-[700px]"
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
                   transition={{ duration: 0.2 }}
@@ -80,7 +80,7 @@ const Hero = () => {
                     className="object-contain drop-shadow-[0_0_15px_rgba(34,197,94,0.3)]"
                     priority
                   />
-                  <div className="absolute -inset-8 bg-lime-400/0 hover:bg-lime-400/10 transition-colors duration-300 rounded-full" />
+                  <div className="absolute -inset-4 sm:-inset-8 bg-lime-400/0 hover:bg-lime-400/10 transition-colors duration-300 rounded-full" />
                 </motion.div>
               </Link>
             </div>
