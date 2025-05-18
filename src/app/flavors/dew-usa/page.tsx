@@ -38,8 +38,8 @@ export default function DewUSAPage() {
 
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
-        {/* American Flag Stars */}
-        {[...Array(50)].map((_, i) => (
+        {/* American Flag Stars - Reduced from 50 to 15 */}
+        {[...Array(15)].map((_, i) => (
           <motion.div
             key={`star-${i}`}
             className="absolute"
@@ -56,20 +56,17 @@ export default function DewUSAPage() {
             animate={{
               opacity: [0.4, 1, 0.4],
               scale: [1, 1.2, 1],
-              x: [0, Math.random() * 20 - 10],
-              y: [0, Math.random() * 20 - 10],
-              rotate: [0, 360],
             }}
             transition={{
-              duration: Math.random() * 5 + 4,
+              duration: 4,
               repeat: Infinity,
               ease: "easeInOut",
-              delay: Math.random() * 3,
+              delay: i * 0.2,
             }}
           />
         ))}
-        {/* Smaller stars for depth */}
-        {[...Array(50)].map((_, i) => (
+        {/* Smaller stars - Reduced from 50 to 15 and simplified animation */}
+        {[...Array(15)].map((_, i) => (
           <motion.div
             key={`small-star-${i}`}
             className="absolute"
@@ -85,16 +82,12 @@ export default function DewUSAPage() {
             }}
             animate={{
               opacity: [0.3, 0.8, 0.3],
-              scale: [1, 1.1, 1],
-              x: [0, Math.random() * 15 - 7.5],
-              y: [0, Math.random() * 15 - 7.5],
-              rotate: [0, 360],
             }}
             transition={{
-              duration: Math.random() * 4 + 3,
+              duration: 3,
               repeat: Infinity,
               ease: "easeInOut",
-              delay: Math.random() * 2,
+              delay: i * 0.15,
             }}
           />
         ))}
@@ -103,19 +96,19 @@ export default function DewUSAPage() {
       {/* Content */}
       <div className="relative min-h-screen flex items-center justify-center p-4">
         <motion.div
-          initial={{ opacity: 0, y: 50 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1 }}
+          transition={{ duration: 0.5 }}
           className="max-w-6xl w-full bg-black/50 backdrop-blur-lg rounded-2xl p-12 border border-red-500/30"
         >
           <div className="text-center mb-16">
             <motion.h1
-              className="text-6xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-red-600 via-white to-blue-600 drop-shadow-[0_0_15px_rgba(248,113,113,0.8)] drop-shadow-[0_0_30px_rgba(248,113,113,0.6)]"
+              className="text-6xl font-bold mb-6 drop-shadow-[0_0_15px_rgba(248,113,113,0.8)] drop-shadow-[0_0_30px_rgba(248,113,113,0.6)]"
               variants={floatingAnimation}
               initial="initial"
               animate="animate"
             >
-              Dew{" "}
+              <span className="text-red-600">Dew</span>{" "}
               <span
                 className="inline-block w-8 h-8 mx-2 align-middle"
                 style={{
@@ -124,7 +117,7 @@ export default function DewUSAPage() {
                     "polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)",
                 }}
               ></span>{" "}
-              USA
+              <span className="text-blue-600">USA</span>
             </motion.h1>
             <p className="text-2xl text-fuchsia-700 font-semibold">
               The Patriotic Blend of Voltage, Code Red, and White Out
@@ -134,7 +127,7 @@ export default function DewUSAPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             <div className="relative h-[600px]">
               <Image
-                src="./dewusa.png"
+                src="/dewusa.png"
                 alt="Dew USA"
                 fill
                 className="object-contain"
@@ -144,9 +137,9 @@ export default function DewUSAPage() {
 
             <div className="space-y-8">
               <motion.div
-                initial={{ opacity: 0, x: 50 }}
+                initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 0.5 }}
+                transition={{ delay: 0.3 }}
                 className="bg-red-900/40 p-8 rounded-xl backdrop-blur-sm"
               >
                 <h2 className="text-3xl font-bold text-red-400 mb-6">
@@ -161,9 +154,9 @@ export default function DewUSAPage() {
               </motion.div>
 
               <motion.div
-                initial={{ opacity: 0, x: 50 }}
+                initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 0.7 }}
+                transition={{ delay: 0.4 }}
                 className="bg-sky-900/40 p-8 rounded-xl backdrop-blur-sm"
               >
                 <h2 className="text-3xl font-bold text-sky-400 mb-6">
@@ -183,7 +176,7 @@ export default function DewUSAPage() {
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ delay: 1 }}
+            transition={{ delay: 0.5 }}
             className="mt-16 text-center"
           >
             <Link
