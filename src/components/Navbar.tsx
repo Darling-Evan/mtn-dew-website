@@ -22,6 +22,7 @@ const Navbar = () => {
     { name: "Home", href: "/" },
     { name: "Flavors", href: "/flavors" },
     { name: "Promotions", href: "/promotions" },
+    { name: "Calendar", href: "/calendar" },
     { name: "About", href: "/about" },
     { name: "Contact", href: "/contact" },
   ];
@@ -40,7 +41,7 @@ const Navbar = () => {
           <div className="flex-shrink-0">
             <Link
               href="/"
-              className="text-xl sm:text-2xl font-bold text-lime-400"
+              className="text-xl sm:text-2xl font-bold text-[#56BC47]"
             >
               Mountain Dew
             </Link>
@@ -53,7 +54,7 @@ const Navbar = () => {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className="text-gray-300 hover:text-lime-400 px-3 py-2 rounded-md text-sm font-medium transition-colors"
+                  className="text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-sm font-medium transition-colors"
                 >
                   {item.name}
                 </Link>
@@ -65,7 +66,7 @@ const Navbar = () => {
           <div className="md:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-lime-400 hover:bg-gray-700 focus:outline-none"
+              className="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-[#56BC47] hover:bg-gray-700 focus:outline-none"
             >
               <span className="sr-only">Open main menu</span>
               <svg
@@ -116,7 +117,7 @@ const Navbar = () => {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-lime-400 hover:bg-gray-700/50 transition-colors"
+                  className="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-[#56BC47] hover:bg-gray-700/50 transition-colors"
                   onClick={() => setIsOpen(false)}
                 >
                   {item.name}
