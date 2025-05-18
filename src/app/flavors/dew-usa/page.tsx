@@ -134,7 +134,7 @@ export default function DewUSAPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             <div className="relative h-[600px]">
               <Image
-                src="/images/flavors/dewusa.png"
+                src="/dewusa.png"
                 alt="Dew USA"
                 fill
                 className="object-contain"
