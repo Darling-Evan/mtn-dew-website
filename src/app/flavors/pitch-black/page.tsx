@@ -219,7 +219,7 @@ export default function PitchBlackPage() {
           >
             <Link
               href="/flavors"
-              className="inline-block px-6 sm:px-10 py-3 sm:py-4 text-purple-400 font-bold text-base sm:text-lg rounded-full transition-all duration-500 bg-gradient-to-r from-purple-500 via-purple-400 to-purple-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(192,132,252,0.5)]"
+              className="inline-block px-6 sm:px-10 py-3 sm:py-4 text-white font-bold text-base sm:text-lg rounded-full transition-all duration-500 bg-purple-600 hover:bg-purple-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(147,51,234,0.5)]"
             >
               Return to Flavors
             </Link>

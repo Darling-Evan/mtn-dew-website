@@ -176,7 +176,7 @@ export default function BajaBlastPage() {
           >
             <Link
               href="/flavors"
-              className="inline-block px-6 sm:px-10 py-3 sm:py-4 text-teal-400 font-bold text-base sm:text-lg rounded-full transition-all duration-500 bg-gradient-to-r from-teal-500 via-teal-400 to-teal-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(45,212,191,0.5)]"
+              className="inline-block px-6 sm:px-10 py-3 sm:py-4 text-white font-bold text-base sm:text-lg rounded-full transition-all duration-500 bg-teal-600 hover:bg-blue-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(37,99,235,0.5)]"
             >
               Return to Flavors
             </Link>
