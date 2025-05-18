@@ -29,7 +29,7 @@ export default function ContactPage() {
         >
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 text-center">
             <span className="text-lime-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
-              Get in Touch
+              Get in Touch (COMING SOON)
             </span>
           </h1>
 
