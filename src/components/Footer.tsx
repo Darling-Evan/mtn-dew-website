@@ -49,6 +49,14 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
+                    href="/calendar"
+                    className="text-base text-gray-300 hover:text-lime-400"
+                  >
+                    Calendar
+                  </Link>
+                </li>
+                <li>
+                  <Link
                     href="/about"
                     className="text-base text-gray-300 hover:text-lime-400"
                   >
