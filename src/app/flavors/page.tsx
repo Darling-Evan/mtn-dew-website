@@ -42,7 +42,7 @@ const flavors = [
     image: "./FullSize_Baja.png",
     textColor: "text-teal-400",
     didYouKnow:
-      "Baja Blast was first introduced in 2004 as a tropical citrus-flavored soda through a Taco Bell promotion. It features a unique blend of citrus flavors, including lime, orange, and tangerine, and is known for its refreshing and invigorating taste. Also known as <strong>'The Best Flavor of All Time'</strong>.",
+      "Baja Blast was first introduced in 2004 as a tropical citrus-flavored soda through a Taco Bell promotion. It features a unique blend of citrus flavors, including lime, orange, and tangerine, and is known for its refreshing and invigorating taste. Also known as The Best Flavor of All Time.",
   },
   {
     name: "Baja Blast - Zero Sugar",
