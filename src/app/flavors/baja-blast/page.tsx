@@ -61,7 +61,7 @@ export default function BajaBlastPage() {
           >
             <div className="relative w-20 h-40">
               <Image
-                src="./FullSize_Baja.png"
+                src="../FullSize_Baja.png"
                 alt="Floating Baja Blast Bottle"
                 fill
                 className="object-contain"
@@ -119,7 +119,7 @@ export default function BajaBlastPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             <div className="relative h-[600px]">
               <Image
-                src="./bajablast.png"
+                src="../bajablast.png"
                 alt="Baja Blast"
                 fill
                 className="object-contain"
