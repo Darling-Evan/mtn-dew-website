@@ -74,7 +74,7 @@ const Hero = () => {
                   transition={{ duration: 0.2 }}
                 >
                   <Image
-                    src="public/mountain-dew-bottle.png"
+                    src="./mountain-dew-bottle.png"
                     alt="Mountain Dew Original Bottle"
                     fill
                     className="object-contain drop-shadow-[0_0_15px_rgba(34,197,94,0.3)]"
