@@ -61,7 +61,7 @@ export default function PitchBlackPage() {
           >
             <div className="relative w-20 h-40">
               <Image
-                src="/pitchblack_bottle.png"
+                src="./pitchblack_bottle.png"
                 alt="Floating Pitch Black Bottle"
                 fill
                 className="object-contain"
@@ -166,7 +166,7 @@ export default function PitchBlackPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             <div className="relative h-[600px]">
               <Image
-                src="/mtndew_pitchblack_goated.png"
+                src="./mtndew_pitchblack_goated.png"
                 alt="Pitch Black Mountain Dew"
                 fill
                 className="object-contain"

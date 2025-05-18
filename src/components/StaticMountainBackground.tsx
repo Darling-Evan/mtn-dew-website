@@ -12,7 +12,7 @@ const StaticMountainBackground = () => {
       <div className="fixed inset-0 opacity-30">
         <div className="absolute inset-0 translate-y-12">
           <Image
-            src="/mountains1.png"
+            src="./mountains1.png"
             alt="Mountain background"
             fill
             className="object-cover scale-100"

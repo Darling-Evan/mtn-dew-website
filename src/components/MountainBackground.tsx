@@ -35,7 +35,7 @@ const MountainBackground = () => {
           }}
         >
           <Image
-            src="/mountains.png"
+            src="./mountains.png"
             alt="Mountain background"
             fill
             className="object-cover"
