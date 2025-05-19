@@ -24,7 +24,7 @@ const liquors = [
       "Available in 12oz and 24oz cans. Single Serve can, Baja Blast 12 Pack, Variety 12 Pack.",
   },
   {
-    name: "Livewire",
+    name: "Hard Livewire",
     description:
       "That ridiculously refreshing orange taste. Now Hard with 5% ABV.",
     image: "./livewire.png",
@@ -164,15 +164,22 @@ export default function LiquorPage() {
       <div className="relative pt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="flex justify-center mb-8">
-            <div className="relative w-96 h-48">
-              <Image
-                src="./harddewlogo.png"
-                alt="Hard Dew Logo"
-                fill
-                className="object-contain"
-                priority
-              />
-            </div>
+            <a
+              href="https://www.hardmountaindew.com/locate"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block hover:opacity-50 transition-opacity"
+            >
+              <div className="relative w-96 h-48">
+                <Image
+                  src="./harddewlogo.png"
+                  alt="Hard Dew Logo"
+                  fill
+                  className="object-contain"
+                  priority
+                />
+              </div>
+            </a>
           </div>
           <h1 className="text-3xl sm:text-4xl font-bold mb-12 text-center">
             <span className="text-lime-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
