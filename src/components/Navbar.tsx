@@ -48,7 +48,7 @@ const Navbar = () => {
             <Link href="/" className="block">
               <div className="relative w-20 h-20">
                 <Image
-                  src="/favicon.ico"
+                  src="./favicon.ico"
                   alt="Mountain Dew"
                   fill
                   className="object-contain"
