@@ -97,7 +97,7 @@ export default function BajaBlastMixPage() {
                 </p>
               </div>
 
-              <Link href="/liquor">
+              <Link href="/liquor" onClick={() => window.location.reload()}>
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
