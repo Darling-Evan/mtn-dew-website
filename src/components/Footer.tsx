@@ -41,6 +41,14 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
+                    href="/liquor"
+                    className="text-base text-gray-300 hover:text-[#56BC47]"
+                  >
+                    Liquor
+                  </Link>
+                </li>
+                <li>
+                  <Link
                     href="/promotions"
                     className="text-base text-gray-300 hover:text-[#56BC47]"
                   >
