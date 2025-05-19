@@ -3,6 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { motion } from "framer-motion";
 
 type Month =
   | "January"
@@ -100,18 +101,61 @@ const CalendarPage = () => {
     ],
   };
 
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.1,
+      },
+    },
+  };
+
+  const monthVariants = {
+    hidden: { opacity: 0, y: 20 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: {
+        duration: 0.5,
+      },
+    },
+  };
+
+  const releaseVariants = {
+    hidden: { opacity: 0, x: -20 },
+    visible: {
+      opacity: 1,
+      x: 0,
+      transition: {
+        duration: 0.4,
+      },
+    },
+  };
+
   return (
     <div className="min-h-screen" style={{ backgroundColor: "#56BC47" }}>
       <div className="pt-20 sm:pt-24">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <h1 className="text-3xl sm:text-5xl font-bold mb-8 text-center text-white">
+          <motion.h1
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="text-3xl sm:text-5xl font-bold mb-8 text-center text-white"
+          >
             Mountain Dew Release Calendar 2025
-          </h1>
+          </motion.h1>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+          <motion.div
+            variants={containerVariants}
+            initial="hidden"
+            animate="visible"
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6"
+          >
             {months.map((month) => (
-              <div
+              <motion.div
                 key={month}
+                variants={monthVariants}
                 className="bg-[#27632a] rounded-lg p-4 sm:p-6 shadow-lg hover:bg-[#19401a] transition-colors"
               >
                 <h2 className="text-xl sm:text-2xl font-semibold mb-4 text-white">
@@ -120,8 +164,9 @@ const CalendarPage = () => {
                 {releases[month] ? (
                   <ul className="space-y-4">
                     {releases[month].map((release: Release, index: number) => (
-                      <li
+                      <motion.li
                         key={index}
+                        variants={releaseVariants}
                         className="bg-green-700/50 rounded-lg overflow-hidden hover:bg-green-700/80 transition-colors"
                       >
                         <Link
@@ -147,15 +192,20 @@ const CalendarPage = () => {
                             <p className="text-green-200">{release.date}</p>
                           </div>
                         </Link>
-                      </li>
+                      </motion.li>
                     ))}
                   </ul>
                 ) : (
-                  <p className="text-green-300/70">No releases scheduled</p>
+                  <motion.p
+                    variants={releaseVariants}
+                    className="text-green-300/70"
+                  >
+                    No releases scheduled
+                  </motion.p>
                 )}
-              </div>
+              </motion.div>
             ))}
-          </div>
+          </motion.div>
         </div>
       </div>
     </div>
