@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -31,34 +32,35 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`${
-        isFlavorsPage || isLiquorPage ? "absolute" : "fixed"
-      } w-full z-50 transition-colors duration-300 ${
-        isFlavorsPage || isLiquorPage
-          ? "bg-transparent"
-          : "bg-black/90 backdrop-blur-sm"
+      className={`absolute w-full z-50 transition-colors duration-300 ${
+        isFlavorsPage ? "bg-transparent" : "bg-black/90 backdrop-blur-sm"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <Link
-              href="/"
-              className="text-xl sm:text-2xl font-bold text-[#56BC47]"
-            >
-              Mountain Dew
+            <Link href="/" className="block">
+              <div className="relative w-20 h-20">
+                <Image
+                  src="/favicon.ico"
+                  alt="Mountain Dew"
+                  fill
+                  className="object-contain"
+                  priority
+                />
+              </div>
             </Link>
           </div>
 
           {/* Desktop Menu */}
           <div className="hidden md:block">
-            <div className="ml-10 flex items-baseline space-x-4">
+            <div className="ml-10 flex items-baseline space-x-6">
               {navItems.map((item) => (
                 <Link
                   key={item.name}
                   href={item.href}
-                  className="text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-sm font-medium transition-colors"
+                  className="text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-base font-medium transition-colors"
                 >
                   {item.name}
                 </Link>
@@ -73,7 +75,7 @@ const Navbar = () => {
               className="inline-flex items-center justify-center p-2 rounded-md text-gray-300 hover:text-[#56BC47] hover:bg-gray-700 focus:outline-none"
             >
               <svg
-                className="h-6 w-6"
+                className="h-7 w-7"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -113,7 +115,7 @@ const Navbar = () => {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className="text-gray-300 hover:text-[#56BC47] block px-3 py-2 rounded-md text-base font-medium transition-colors"
+                  className="text-gray-300 hover:text-[#56BC47] block px-3 py-2 rounded-md text-lg font-medium transition-colors"
                   onClick={() => setIsOpen(false)}
                 >
                   {item.name}

@@ -54,7 +54,7 @@ export default function AgeVerification({ onVerified }: AgeVerificationProps) {
   };
 
   const handleDecline = () => {
-    router.push("/");
+    router.push("/flavors");
   };
 
   return (
