@@ -181,8 +181,11 @@ export default function DewUSAPage() {
           >
             <Link
               href="/flavors"
-              onClick={() => window.location.reload()}
-              className="inline-block px-6 sm:px-10 py-3 sm:py-4 text-fuchsia-700 font-bold text-base sm:text-lg rounded-full transition-all duration-500 bg-gradient-to-r from-red-500 via-white to-blue-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(248,113,113,0.5)]"
+              onClick={(e) => {
+                e.preventDefault();
+                window.location.href = "/flavors";
+              }}
+              className="inline-block px-6 sm:px-10 py-3 sm:py-4 text-white font-bold text-base sm:text-lg rounded-full transition-all duration-500 bg-red-600 hover:bg-red-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(220,38,38,0.5)]"
             >
               Return to Flavors
             </Link>

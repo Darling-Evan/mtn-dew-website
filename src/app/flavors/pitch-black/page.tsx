@@ -220,7 +220,10 @@ export default function PitchBlackPage() {
           >
             <Link
               href="/flavors"
-              onClick={() => window.location.reload()}
+              onClick={(e) => {
+                e.preventDefault();
+                window.location.href = "/flavors";
+              }}
               className="inline-block px-6 sm:px-10 py-3 sm:py-4 text-white font-bold text-base sm:text-lg rounded-full transition-all duration-500 bg-purple-600 hover:bg-purple-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(147,51,234,0.5)]"
             >
               Return to Flavors
