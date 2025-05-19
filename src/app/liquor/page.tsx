@@ -361,9 +361,7 @@ export default function LiquorPage() {
               viewport={{ once: true }}
               transition={{ duration: 0.5 }}
               className="text-lime-400/70 text-center"
-            >
-              mountain dew liquors - more flavors to come!
-            </motion.div>
+            ></motion.div>
           </div>
         </div>
       </div>
