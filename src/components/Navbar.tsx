@@ -13,10 +13,9 @@ const Navbar = () => {
   const isPitchBlackPage = pathname === "/flavors/pitch-black";
   const isBajaBlastPage = pathname === "/flavors/baja-blast";
   const isDewUSAPage = pathname === "/flavors/dew-usa";
-  const isLiquorPage = pathname === "/liquor";
   const isBajaBlastMixPage = pathname === "/liquor/baja-blast-mix";
 
-  // Don't render the navbar on the Pitch Black page
+  // Don't render the navbar on these pages
   if (
     isPitchBlackPage ||
     isBajaBlastPage ||

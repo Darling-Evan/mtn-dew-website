@@ -76,7 +76,7 @@ export default function BajaBlastMixPage() {
 
               <div>
                 <h3 className="text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 via-red-500 to-orange-400 text-xl sm:text-2xl font-bold mb-3">
-                  What's Inside?
+                  What&apos;s Inside?
                 </h3>
                 <ul className="text-white space-y-2">
                   <li>• Classic Baja Blast - The original tropical lime</li>
