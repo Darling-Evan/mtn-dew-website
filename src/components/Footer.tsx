@@ -8,9 +8,15 @@ const Footer = () => {
   const isPitchBlackPage = pathname === "/flavors/pitch-black";
   const isBajaBlastPage = pathname === "/flavors/baja-blast";
   const isDewUSAPage = pathname === "/flavors/dew-usa";
+  const isBajaBlastMixPage = pathname === "/liquor/baja-blast-mix";
 
   // Don't render the footer on the Pitch Black page
-  if (isPitchBlackPage || isBajaBlastPage || isDewUSAPage) {
+  if (
+    isPitchBlackPage ||
+    isBajaBlastPage ||
+    isDewUSAPage ||
+    isBajaBlastMixPage
+  ) {
     return null;
   }
 
