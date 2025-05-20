@@ -32,6 +32,13 @@ const liquors = [
     didYouKnow: "Available in 24oz cans. Single Serve can.",
   },
   {
+    name: "Hard Black Cherry",
+    description: "Unavailable. Was very good tho.",
+    image: "./tallblackcherry.png",
+    textColor: "text-red-400",
+    didYouKnow: "Now unavailable, was replaced by Code Red.",
+  },
+  {
     name: "Hard Code Red",
     description: "Punch of cherry flavor. Now Hard w/ 5% ABV.",
     image: "./hardcodered.png",
@@ -54,6 +61,13 @@ const liquors = [
     textColor: "text-sky-400",
     didYouKnow:
       "Available in 12oz and 24oz cans. Single Serve can, Variety 12 Pack, Baja Blast 12 Pack, Baja Blast Mix 12 Pack.",
+  },
+  {
+    name: "Black Cherry",
+    description: "Unavailable. Was very good tho.",
+    image: "./hardblackcherry.png",
+    textColor: "text-red-400",
+    didYouKnow: "Now unavailable, was replaced by Code Red.",
   },
   {
     name: "Livewire",
@@ -100,6 +114,14 @@ const liquors = [
     textColor: "text-pink-400",
     didYouKnow:
       "Sadly no longer available. The pack is, just without Watermelon.",
+  },
+  {
+    name: "Mix Pack with Black Cherry",
+    description: "Mtn Dew, Livewire, Baja Blast, Black Cherry",
+    image: "./originalmixpack.png",
+    textColor: "text-red-400",
+    didYouKnow:
+      "Sadly no longer available. The pack is, just without Black Cherry.",
   },
   {
     name: "Mix Pack with Code Red",
