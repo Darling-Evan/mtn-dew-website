@@ -15,6 +15,10 @@ const Navbar = () => {
   const isBajaBlastPage = pathname === "/flavors/baja-blast";
   const isDewUSAPage = pathname === "/flavors/dew-usa";
   const isBajaBlastMixPage = pathname === "/liquor/baja-blast-mix";
+  const isAMPPage = pathname === "/amp";
+  const isRiseEnergyPage = pathname === "/rise-energy";
+  const isKickstartPage = pathname === "/kickstart";
+  const isGameFuelPage = pathname === "/game-fuel";
 
   // Don't render the navbar on these pages
   if (
@@ -45,7 +49,13 @@ const Navbar = () => {
   return (
     <nav
       className={`absolute w-full z-50 transition-colors duration-300 ${
-        isFlavorsPage ? "bg-transparent" : "bg-black/90 backdrop-blur-sm"
+        isFlavorsPage ||
+        isAMPPage ||
+        isRiseEnergyPage ||
+        isKickstartPage ||
+        isGameFuelPage
+          ? "bg-transparent"
+          : "bg-black/90 backdrop-blur-sm"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
