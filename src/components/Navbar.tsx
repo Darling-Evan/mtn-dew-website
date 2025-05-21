@@ -8,6 +8,7 @@ import Image from "next/image";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [isFlavorsOpen, setIsFlavorsOpen] = useState(false);
   const pathname = usePathname();
   const isFlavorsPage = pathname === "/flavors";
   const isPitchBlackPage = pathname === "/flavors/pitch-black";
@@ -26,13 +27,19 @@ const Navbar = () => {
   }
 
   const navItems = [
-    { name: "Home", href: "/" },
-    { name: "Flavors", href: "/flavors" },
-    { name: "Liquor", href: "/liquor" },
     { name: "Promotions", href: "/promotions" },
     { name: "Calendar", href: "/calendar" },
     { name: "About", href: "/about" },
     { name: "Contact", href: "/contact" },
+  ];
+
+  const flavorsItems = [
+    { name: "Regular Flavors", href: "/flavors" },
+    { name: "AMP", href: "/amp" },
+    { name: "Game Fuel", href: "/game-fuel" },
+    { name: "Kickstart", href: "/kickstart" },
+    { name: "Rise Energy", href: "/rise-energy" },
+    { name: "Liquor", href: "/liquor" },
   ];
 
   return (
@@ -61,6 +68,63 @@ const Navbar = () => {
           {/* Desktop Menu */}
           <div className="hidden md:block">
             <div className="ml-10 flex items-baseline space-x-6">
+              {/* Home Link */}
+              <Link
+                href="/"
+                className="text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-base font-medium transition-colors"
+              >
+                Home
+              </Link>
+
+              {/* Flavors Dropdown */}
+              <div className="relative">
+                <button
+                  onClick={() => setIsFlavorsOpen(!isFlavorsOpen)}
+                  className="text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-base font-medium transition-colors flex items-center"
+                >
+                  Flavors
+                  <svg
+                    className={`ml-2 h-4 w-4 transition-transform ${
+                      isFlavorsOpen ? "rotate-180" : ""
+                    }`}
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M19 9l-7 7-7-7"
+                    />
+                  </svg>
+                </button>
+                <AnimatePresence>
+                  {isFlavorsOpen && (
+                    <motion.div
+                      initial={{ opacity: 0, y: -10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: -10 }}
+                      className="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-black/95 backdrop-blur-md ring-1 ring-[#56BC47]/30 shadow-[#56BC47]/10"
+                    >
+                      <div className="py-1">
+                        {flavorsItems.map((item) => (
+                          <Link
+                            key={item.name}
+                            href={item.href}
+                            className="block px-4 py-2 text-sm text-gray-300 hover:text-[#56BC47] hover:bg-[#56BC47]/10 transition-colors"
+                            onClick={() => setIsFlavorsOpen(false)}
+                          >
+                            {item.name}
+                          </Link>
+                        ))}
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+
+              {/* Other Nav Items */}
               {navItems.map((item) => (
                 <Link
                   key={item.name}
@@ -116,6 +180,56 @@ const Navbar = () => {
             className="md:hidden bg-black/90 backdrop-blur-sm"
           >
             <div className="px-2 pt-2 pb-3 space-y-1">
+              {/* Flavors Dropdown in Mobile */}
+              <div>
+                <button
+                  onClick={() => setIsFlavorsOpen(!isFlavorsOpen)}
+                  className="w-full text-left text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-lg font-medium transition-colors flex items-center justify-between"
+                >
+                  Flavors
+                  <svg
+                    className={`h-5 w-5 transition-transform ${
+                      isFlavorsOpen ? "rotate-180" : ""
+                    }`}
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M19 9l-7 7-7-7"
+                    />
+                  </svg>
+                </button>
+                <AnimatePresence>
+                  {isFlavorsOpen && (
+                    <motion.div
+                      initial={{ opacity: 0, height: 0 }}
+                      animate={{ opacity: 1, height: "auto" }}
+                      exit={{ opacity: 0, height: 0 }}
+                      className="pl-4"
+                    >
+                      {flavorsItems.map((item) => (
+                        <Link
+                          key={item.name}
+                          href={item.href}
+                          className="block px-3 py-2 text-gray-300 hover:text-[#56BC47] text-base font-medium transition-colors"
+                          onClick={() => {
+                            setIsFlavorsOpen(false);
+                            setIsOpen(false);
+                          }}
+                        >
+                          {item.name}
+                        </Link>
+                      ))}
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+
+              {/* Other Nav Items in Mobile */}
               {navItems.map((item) => (
                 <Link
                   key={item.name}
