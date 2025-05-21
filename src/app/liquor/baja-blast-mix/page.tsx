@@ -101,7 +101,7 @@ export default function BajaBlastMixPage() {
                 href="/liquor"
                 onClick={(e) => {
                   e.preventDefault();
-                  window.location.href = "/liquor";
+                  window.location.href = "/mtn-dew-website/liquor";
                 }}
               >
                 <motion.button

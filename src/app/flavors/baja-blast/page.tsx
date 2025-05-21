@@ -178,7 +178,7 @@ export default function BajaBlastPage() {
               href="/flavors"
               onClick={(e) => {
                 e.preventDefault();
-                window.location.href = "/flavors";
+                window.location.href = "/mtn-dew-website/flavors";
               }}
               className="inline-block px-6 sm:px-10 py-3 sm:py-4 text-white font-bold text-base sm:text-lg rounded-full transition-all duration-500 bg-blue-600 hover:bg-blue-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(37,99,235,0.5)]"
             >
