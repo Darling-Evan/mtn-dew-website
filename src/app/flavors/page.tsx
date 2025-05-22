@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useMemo } from "react";
 import MountainBackground from "@/components/MountainBackground";
 import Link from "next/link";
+import FlipCard from "@/components/FlipCard";
 
 const flavors = [
   {
@@ -43,6 +44,7 @@ const flavors = [
     textColor: "text-teal-400",
     didYouKnow:
       "Baja Blast was first introduced in 2004 as a tropical citrus-flavored soda through a Taco Bell promotion. It features a unique blend of citrus flavors, including lime, orange, and tangerine, and is known for its refreshing and invigorating taste. Also known as The Best Flavor of All Time.",
+    link: "/flavors/baja-blast",
   },
   {
     name: "Baja Blast - Zero Sugar",
@@ -97,6 +99,7 @@ const flavors = [
     textColor: "text-purple-400",
     didYouKnow:
       "Mountain Dew Pitch Black, a fan-favorite flavor, has been released and re-released several times. Its initial release was in October 2004, around Halloween, as a limited-edition offering. It then returned in the summer of 2011 as part of a 'Back by Popular Demand' program. It returned in 2024, but is now no longer available.",
+    link: "/flavors/pitch-black",
   },
   {
     name: "Purple Thunder",
@@ -146,10 +149,10 @@ const flavors = [
     description:
       "The Dew USA flavor. Voltage, Code Red, and White Out combined! (heavenly)",
     image: "./mtndew_dew_usa.png",
-    textColor:
-      "text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-400 hover:from-red-500 hover:via-white hover:to-blue-500 transition-all duration-500",
+    textColor: "text-blue-400",
     didYouKnow:
       "The Mtn Dew flavor 'DEW-S-A' was released in the U.S. for a limited time in 2021, specifically from April 19th to June 14th. It was available in 12-packs, 16.9-ounce, and 20-ounce bottles. In 2025, the Summer Freeze flavor, with its Zero Sugar variant, will return in June, taking the place of 'DEW-S-A'. I hope one day this flavor returns...",
+    link: "/flavors/dew-usa",
   },
   {
     name: "White Out",
@@ -212,137 +215,47 @@ const flavors = [
 ];
 
 export default function FlavorsPage() {
-  const [flippedStates, setFlippedStates] = useState<Record<string, boolean>>(
-    {}
-  );
-
-  const toggleFlip = useMemo(
-    () => (flavorName: string) => {
-      setFlippedStates((prev) => ({
-        ...prev,
-        [flavorName]: !prev[flavorName],
-      }));
-    },
-    []
-  );
-
   return (
     <div className="min-h-screen relative">
       <MountainBackground />
       <div className="relative pt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <h1 className="text-4xl sm:text-5xl font-bold mb-12 text-center">
-            <span className="text-lime-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
-              The flavors of Mountain Dew
+          <div className="flex justify-center mb-8">
+            <div className="relative w-48 h-48">
+              <Image
+                src="./favicon.ico"
+                alt="Mountain Dew"
+                fill
+                className="object-contain"
+                priority
+              />
+            </div>
+          </div>
+          <h1 className="text-3xl sm:text-4xl font-bold mb-12 text-center">
+            <span className="text-[#56BC47] drop-shadow-[0_0_15px_rgba(86,188,71,0.8)] drop-shadow-[0_0_30px_rgba(86,188,71,0.6)]">
+              Mountain Dew Flavors
             </span>
           </h1>
 
           <div className="grid grid-cols-1 gap-12">
             {flavors.map((flavor, index) => (
-              <motion.div
+              <FlipCard
                 key={flavor.name}
-                initial={
-                  index === 0 ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-                }
-                whileInView={index === 0 ? undefined : { opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{
-                  duration: 0.3,
-                  delay: index === 0 ? 0 : index * 0.05,
-                }}
-                className="bg-black/40 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-lime-400/20"
-              >
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 p-4 sm:p-8">
-                  {/* Image Section */}
-                  <div className="relative">
-                    <div
-                      className="relative h-[300px] sm:h-[400px] w-full cursor-pointer perspective-1000"
-                      onClick={() => toggleFlip(flavor.name)}
-                    >
-                      <motion.div
-                        animate={{
-                          rotateY: flippedStates[flavor.name] ? 180 : 0,
-                        }}
-                        transition={{ duration: 0.4, ease: "easeInOut" }}
-                        className="relative w-full h-full preserve-3d"
-                      >
-                        {/* Front of card */}
-                        <motion.div
-                          className="absolute w-full h-full backface-hidden"
-                          style={{ backfaceVisibility: "hidden" }}
-                        >
-                          <Image
-                            src={flavor.image}
-                            alt={flavor.name}
-                            fill
-                            className="object-contain"
-                            priority={index < 2}
-                            loading={index < 2 ? "eager" : "lazy"}
-                            sizes="(max-width: 768px) 100vw, 50vw"
-                            quality={75}
-                          />
-                        </motion.div>
-
-                        {/* Back of card */}
-                        <motion.div
-                          className="absolute w-full h-full backface-hidden bg-black/40 p-6 sm:p-8 rounded-xl"
-                          style={{
-                            backfaceVisibility: "hidden",
-                            transform: "rotateY(180deg)",
-                          }}
-                        >
-                          <h3 className="text-xl sm:text-2xl font-bold text-lime-400 mb-4">
-                            Did You Know?
-                          </h3>
-                          <p className="text-white text-base sm:text-lg">
-                            {flavor.didYouKnow}
-                          </p>
-                        </motion.div>
-                      </motion.div>
-                    </div>
-                  </div>
-
-                  {/* Content Section */}
-                  <div className="flex flex-col justify-center">
-                    <h2
-                      className={`text-2xl sm:text-3xl font-bold mb-3 sm:mb-4 ${flavor.textColor}`}
-                    >
-                      {flavor.name === "Pitch Black" ? (
-                        <Link
-                          href="/flavors/pitch-black"
-                          className="hover:text-fuchsia-400 transition-colors duration-300"
-                        >
-                          {flavor.name}
-                        </Link>
-                      ) : flavor.name === "Baja Blast" ? (
-                        <Link
-                          href="/flavors/baja-blast"
-                          className="hover:text-cyan-400 transition-colors duration-300"
-                        >
-                          {flavor.name}
-                        </Link>
-                      ) : flavor.name === "Dew USA" ? (
-                        <Link
-                          href="/flavors/dew-usa"
-                          className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-400 hover:from-red-500 hover:via-white hover:to-blue-500 transition-all duration-500"
-                        >
-                          {flavor.name}
-                        </Link>
-                      ) : (
-                        flavor.name
-                      )}
-                    </h2>
-                    <p className="text-gray-300 text-base sm:text-lg">
-                      {flavor.description}
-                    </p>
-                  </div>
-                </div>
-              </motion.div>
+                name={flavor.name}
+                image={flavor.image}
+                description={flavor.description}
+                didYouKnow={flavor.didYouKnow}
+                textColor={flavor.textColor}
+                borderColor="border-lime-400/20"
+                index={index}
+                isPriority={index < 2}
+                link={flavor.link}
+              />
             ))}
           </div>
 
           {/* Bottom spacing and hint */}
-          <div className="h-[50vh] flex items-center justify-center">
+          <div className="mt-32">
             <motion.div
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
