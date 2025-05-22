@@ -231,9 +231,20 @@ export default function FlavorsPage() {
       <MountainBackground />
       <div className="relative pt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <h1 className="text-4xl sm:text-5xl font-bold mb-12 text-center">
-            <span className="text-lime-400 drop-shadow-[0_0_15px_rgba(34,197,94,0.8)] drop-shadow-[0_0_30px_rgba(34,197,94,0.6)]">
-              The flavors of Mountain Dew
+          <div className="flex justify-center mb-8">
+            <div className="relative w-48 h-48">
+              <Image
+                src="./favicon.ico"
+                alt="Mountain Dew"
+                fill
+                className="object-contain"
+                priority
+              />
+            </div>
+          </div>
+          <h1 className="text-3xl sm:text-4xl font-bold mb-12 text-center">
+            <span className="text-[#56BC47] drop-shadow-[0_0_15px_rgba(86,188,71,0.8)] drop-shadow-[0_0_30px_rgba(86,188,71,0.6)]">
+              Mountain Dew Flavors
             </span>
           </h1>
 

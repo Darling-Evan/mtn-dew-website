@@ -10,10 +10,11 @@ const gameFuels = [
   {
     name: "Original Game Fuel",
     description:
-      "The ultimate gaming companion with a perfect blend of energy and flavor.",
-    image: "./game-fuel.png",
-    textColor: "text-red-400",
-    didYouKnow: "Available in 16oz cans. Single Serve can.",
+      "The ultimate gaming companion with a perfect blend of energy and flavor. The picture was for the MW3 promotion they did in 2011. So goated, and amazing. The flavors were Citrus Cherry (red) and Tropical (green).",
+    image: "./originalgamefuelflavors.png",
+    textColor: "text-lime-400",
+    didYouKnow:
+      "The original Game Fuel promotion was at first a series partner with 2005s Every10Minutes and 2006s DirecTVs Championship Gaming Series with Xbox 360. It was rebranded in Fall 2007 when there were recurring releases of promotional Game Fuel branded flavors of Mountain Dew to coincide with new video game releases, earn prizes, and promotional material, which continued until 2017 before resuming in 2023.",
   },
 ];
 
@@ -36,11 +37,11 @@ export default function GameFuelPage() {
     <div className="min-h-screen relative">
       <MountainBackground />
       <div className="relative pt-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pb-32">
           <div className="flex justify-center mb-8">
             <div className="relative w-96 h-48">
               <Image
-                src="./game-fuel-logo.png"
+                src="./gamefuellogo.png"
                 alt="Game Fuel Logo"
                 fill
                 className="object-contain"
@@ -131,6 +132,12 @@ export default function GameFuelPage() {
                 </div>
               </motion.div>
             ))}
+          </div>
+
+          <div className="text-center mt-12">
+            <p className="text-lime-400 text-lg italic">
+              More flavors to come!
+            </p>
           </div>
         </div>
       </div>

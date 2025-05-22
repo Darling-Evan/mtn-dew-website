@@ -9,10 +9,20 @@ import MountainBackground from "@/components/MountainBackground";
 const amps = [
   {
     name: "Original AMP",
-    description: "The original energy drink from Mountain Dew.",
-    image: "./amp.png",
-    textColor: "text-blue-400",
-    didYouKnow: "Available in 16oz cans. Single Serve can.",
+    description:
+      "The original energy drink from Mountain Dew, still available. Experience the bold charge and citrus flavor of original MTN DEW AMP.",
+    image: "./mtndew-amporiginal.png",
+    textColor: "text-lime-400",
+    didYouKnow:
+      "Available in 16oz cans. Single Serve can. It tastes ehhh not the greatest.",
+  },
+  {
+    name: "Cherry Blast AMP",
+    description:
+      "The bold charge of original MTN DEW AMP, now with a cherry flavor. I think this flavor was okay, but now discontinued.",
+    image: "./ampcherry.png",
+    textColor: "text-red-400",
+    didYouKnow: "Unavailable. Sad, it was decent.",
   },
 ];
 
@@ -35,11 +45,11 @@ export default function AMPPage() {
     <div className="min-h-screen relative">
       <MountainBackground />
       <div className="relative pt-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pb-32">
           <div className="flex justify-center mb-8">
             <div className="relative w-96 h-48">
               <Image
-                src="./amp-logo.png"
+                src="./amplogo.png"
                 alt="AMP Logo"
                 fill
                 className="object-contain"
@@ -130,6 +140,12 @@ export default function AMPPage() {
                 </div>
               </motion.div>
             ))}
+          </div>
+
+          <div className="text-center mt-12">
+            <p className="text-lime-400 text-lg italic">
+              More flavors to come!
+            </p>
           </div>
         </div>
       </div>

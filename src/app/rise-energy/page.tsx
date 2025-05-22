@@ -10,10 +10,11 @@ const riseEnergies = [
   {
     name: "Berry Blitz",
     description:
-      "A bold blend of mixed berries with a refreshing energy boost.",
-    image: "./rise-energy.png",
+      "Berry Blitz was a Mountain Dew Energy flavor released in March 2021 as a part of the initial lineup of the original six flavors. It was discontinued in December 2021.",
+    image: "./berryblitzrise.png",
     textColor: "text-purple-400",
-    didYouKnow: "Available in 16oz cans. Single Serve can.",
+    didYouKnow:
+      "Was honestly one of the best flavors for this lineup of dews, it was really good. But holy caffeine. Also sad it is now unavailable.",
   },
 ];
 
@@ -36,11 +37,11 @@ export default function RiseEnergyPage() {
     <div className="min-h-screen relative">
       <MountainBackground />
       <div className="relative pt-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pb-32">
           <div className="flex justify-center mb-8">
             <div className="relative w-96 h-48">
               <Image
-                src="./rise-energy-logo.png"
+                src="./mtndewriselogo.png"
                 alt="Rise Energy Logo"
                 fill
                 className="object-contain"
@@ -48,11 +49,15 @@ export default function RiseEnergyPage() {
               />
             </div>
           </div>
-          <h1 className="text-3xl sm:text-4xl font-bold mb-12 text-center">
+          <h1 className="text-3xl sm:text-4xl font-bold mb-4 text-center">
             <span className="text-purple-400 drop-shadow-[0_0_15px_rgba(192,132,252,0.8)] drop-shadow-[0_0_30px_rgba(192,132,252,0.6)]">
               Mountain Dew Rise Energy
             </span>
           </h1>
+          <p className="text-gray-400 text-center max-w-2xl mx-auto mb-12">
+            Note: These flavors are no longer available. A lawsuit prevented the
+            usage of the original Rise Energy logo above.
+          </p>
 
           <div className="space-y-8">
             {riseEnergies.map((riseEnergy, index) => (
@@ -131,6 +136,12 @@ export default function RiseEnergyPage() {
                 </div>
               </motion.div>
             ))}
+          </div>
+
+          <div className="text-center mt-12">
+            <p className="text-lime-400 text-lg italic">
+              More flavors to come!
+            </p>
           </div>
         </div>
       </div>

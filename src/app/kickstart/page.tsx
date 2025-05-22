@@ -10,9 +10,33 @@ const kickstarts = [
   {
     name: "Orange Citrus",
     description:
-      "A refreshing blend of orange and citrus flavors to kickstart your day.",
-    image: "./kickstart.png",
+      "A refreshing blend of orange and citrus flavors to kickstart your day,  with real fruit juice.",
+    image: "./kickstartorangecitrus.png",
     textColor: "text-orange-400",
+    didYouKnow: "Available in 16oz cans. Single Serve can.",
+  },
+  {
+    name: "Fruit Punch",
+    description:
+      "A bold and fruity punch flavor that energizes your morning,  with real fruit juice.",
+    image: "./kickstartfruitpunch.png",
+    textColor: "text-red-400",
+    didYouKnow: "Available in 16oz cans. Single Serve can.",
+  },
+  {
+    name: "Black Cherry",
+    description:
+      "A rich and bold black cherry flavor to power your day,  with real fruit juice.",
+    image: "./kickstartblackcherry.png",
+    textColor: "text-purple-400",
+    didYouKnow: "Available in 16oz cans. Single Serve can.",
+  },
+  {
+    name: "Pineapple Orange Mango",
+    description:
+      "A tropical blend of pineapple, orange, and mango flavors,  with real fruit juice.",
+    image: "./kickstartpineappleorangemango.png",
+    textColor: "text-yellow-400",
     didYouKnow: "Available in 16oz cans. Single Serve can.",
   },
 ];
@@ -36,11 +60,11 @@ export default function KickstartPage() {
     <div className="min-h-screen relative">
       <MountainBackground />
       <div className="relative pt-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pb-32">
           <div className="flex justify-center mb-8">
             <div className="relative w-96 h-48">
               <Image
-                src="./kickstart-logo.png"
+                src="./kickstartlogo.png"
                 alt="Kickstart Logo"
                 fill
                 className="object-contain"
@@ -131,6 +155,12 @@ export default function KickstartPage() {
                 </div>
               </motion.div>
             ))}
+          </div>
+
+          <div className="text-center mt-12">
+            <p className="text-lime-400 text-lg italic">
+              More flavors to come!
+            </p>
           </div>
         </div>
       </div>
