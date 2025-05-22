@@ -5,6 +5,8 @@ import Image from "next/image";
 import { useState, useMemo } from "react";
 import Link from "next/link";
 import AgeVerification from "@/components/AgeVerification";
+import MountainBackground from "@/components/MountainBackground";
+import FlipCard from "@/components/FlipCard";
 
 const liquors = [
   {
@@ -137,6 +139,7 @@ const liquors = [
     image: "./bajablastmixpack.png",
     textColor: "text-sky-400",
     didYouKnow: "Variety Pack of 12 12oz Cans, 3 Cans Per Style",
+    link: "/liquor/baja-blast-mix",
   },
   {
     name: "Baja Blast Mango",
@@ -209,169 +212,20 @@ export default function LiquorPage() {
             </span>
           </h1>
 
-          <div className="space-y-8">
+          <div className="grid grid-cols-1 gap-12">
             {liquors.map((liquor, index) => (
-              <motion.div
+              <FlipCard
                 key={liquor.name}
-                initial={
-                  index === 0 ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-                }
-                whileInView={index === 0 ? undefined : { opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{
-                  duration: 0.3,
-                  delay: index === 0 ? 0 : index * 0.05,
-                }}
-                className="bg-black/40 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-lime-400/20"
-              >
-                {liquor.name === "Baja Blast Mix Pack" ? (
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 p-4 sm:p-8">
-                    {/* Image Section */}
-                    <div
-                      className="relative h-[300px] sm:h-[400px] w-full cursor-pointer perspective-1000"
-                      onClick={() => toggleFlip(liquor.name)}
-                    >
-                      <motion.div
-                        animate={{
-                          rotateY: flippedStates[liquor.name] ? 180 : 0,
-                        }}
-                        transition={{ duration: 0.4, ease: "easeInOut" }}
-                        className="relative w-full h-full preserve-3d"
-                      >
-                        {/* Front of card */}
-                        <motion.div
-                          className="absolute w-full h-full backface-hidden"
-                          style={{ backfaceVisibility: "hidden" }}
-                        >
-                          <Image
-                            src={liquor.image}
-                            alt={liquor.name}
-                            fill
-                            className="object-contain"
-                            priority={index < 2}
-                            loading={index < 2 ? "eager" : "lazy"}
-                            sizes="(max-width: 768px) 100vw, 50vw"
-                            quality={75}
-                          />
-                        </motion.div>
-
-                        {/* Back of card */}
-                        <motion.div
-                          className="absolute w-full h-full backface-hidden bg-black/40 p-6 sm:p-8 rounded-xl"
-                          style={{
-                            backfaceVisibility: "hidden",
-                            transform: "rotateY(180deg)",
-                          }}
-                        >
-                          <h3 className="text-xl sm:text-2xl font-bold text-lime-400 mb-4">
-                            Fun Facts
-                          </h3>
-                          <p className="text-white text-base sm:text-lg">
-                            {liquor.didYouKnow}
-                          </p>
-                        </motion.div>
-                      </motion.div>
-                    </div>
-
-                    {/* Content Section */}
-                    <div>
-                      <Link href="/liquor/baja-blast-mix">
-                        <h2
-                          className={`text-2xl sm:text-3xl font-bold mb-3 sm:mb-4 ${liquor.textColor} text-center hover:opacity-60 transition-opacity cursor-pointer`}
-                        >
-                          {liquor.name}
-                        </h2>
-                      </Link>
-                      <div className="flex justify-center mb-6">
-                        <div className="relative w-30 h-30">
-                          <Image
-                            src="./abv.png"
-                            alt="5% ABV"
-                            fill
-                            className="object-contain"
-                            priority
-                          />
-                        </div>
-                      </div>
-                      <p className="text-gray-300 text-base sm:text-lg text-center">
-                        {liquor.description}
-                      </p>
-                    </div>
-                  </div>
-                ) : (
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 p-4 sm:p-8">
-                    {/* Image Section */}
-                    <div
-                      className="relative h-[300px] sm:h-[400px] w-full cursor-pointer perspective-1000"
-                      onClick={() => toggleFlip(liquor.name)}
-                    >
-                      <motion.div
-                        animate={{
-                          rotateY: flippedStates[liquor.name] ? 180 : 0,
-                        }}
-                        transition={{ duration: 0.4, ease: "easeInOut" }}
-                        className="relative w-full h-full preserve-3d"
-                      >
-                        {/* Front of card */}
-                        <motion.div
-                          className="absolute w-full h-full backface-hidden"
-                          style={{ backfaceVisibility: "hidden" }}
-                        >
-                          <Image
-                            src={liquor.image}
-                            alt={liquor.name}
-                            fill
-                            className="object-contain"
-                            priority={index < 2}
-                            loading={index < 2 ? "eager" : "lazy"}
-                            sizes="(max-width: 768px) 100vw, 50vw"
-                            quality={75}
-                          />
-                        </motion.div>
-
-                        {/* Back of card */}
-                        <motion.div
-                          className="absolute w-full h-full backface-hidden bg-black/40 p-6 sm:p-8 rounded-xl"
-                          style={{
-                            backfaceVisibility: "hidden",
-                            transform: "rotateY(180deg)",
-                          }}
-                        >
-                          <h3 className="text-xl sm:text-2xl font-bold text-lime-400 mb-4">
-                            Fun Facts
-                          </h3>
-                          <p className="text-white text-base sm:text-lg">
-                            {liquor.didYouKnow}
-                          </p>
-                        </motion.div>
-                      </motion.div>
-                    </div>
-
-                    {/* Content Section */}
-                    <div>
-                      <h2
-                        className={`text-2xl sm:text-3xl font-bold mb-3 sm:mb-4 ${liquor.textColor} text-center`}
-                      >
-                        {liquor.name}
-                      </h2>
-                      <div className="flex justify-center mb-6">
-                        <div className="relative w-30 h-30">
-                          <Image
-                            src="./abv.png"
-                            alt="5% ABV"
-                            fill
-                            className="object-contain"
-                            priority
-                          />
-                        </div>
-                      </div>
-                      <p className="text-gray-300 text-base sm:text-lg text-center">
-                        {liquor.description}
-                      </p>
-                    </div>
-                  </div>
-                )}
-              </motion.div>
+                name={liquor.name}
+                image={liquor.image}
+                description={liquor.description}
+                didYouKnow={liquor.didYouKnow}
+                textColor={liquor.textColor}
+                borderColor="border-lime-400/20"
+                index={index}
+                isPriority={index < 2}
+                link={liquor.link}
+              />
             ))}
           </div>
 

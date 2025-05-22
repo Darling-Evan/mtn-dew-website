@@ -91,6 +91,9 @@ const Navbar = () => {
                 <button
                   onClick={() => setIsFlavorsOpen(!isFlavorsOpen)}
                   className="text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-base font-medium transition-colors flex items-center"
+                  aria-expanded={isFlavorsOpen}
+                  aria-controls="desktop-flavors-menu"
+                  aria-haspopup="true"
                 >
                   Flavors
                   <svg
@@ -100,6 +103,7 @@ const Navbar = () => {
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"
+                    aria-hidden="true"
                   >
                     <path
                       strokeLinecap="round"
@@ -116,6 +120,8 @@ const Navbar = () => {
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: -10 }}
                       className="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-black/95 backdrop-blur-md ring-1 ring-[#56BC47]/30 shadow-[#56BC47]/10"
+                      id="desktop-flavors-menu"
+                      role="menu"
                     >
                       <div className="py-1">
                         {flavorsItems.map((item) => (
@@ -195,6 +201,9 @@ const Navbar = () => {
                 <button
                   onClick={() => setIsFlavorsOpen(!isFlavorsOpen)}
                   className="w-full text-left text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-lg font-medium transition-colors flex items-center justify-between"
+                  aria-expanded={isFlavorsOpen}
+                  aria-controls="mobile-flavors-menu"
+                  aria-haspopup="true"
                 >
                   Flavors
                   <svg
@@ -204,6 +213,7 @@ const Navbar = () => {
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"
+                    aria-hidden="true"
                   >
                     <path
                       strokeLinecap="round"
@@ -220,6 +230,8 @@ const Navbar = () => {
                       animate={{ opacity: 1, height: "auto" }}
                       exit={{ opacity: 0, height: 0 }}
                       className="pl-4"
+                      id="mobile-flavors-menu"
+                      role="menu"
                     >
                       {flavorsItems.map((item) => (
                         <Link
