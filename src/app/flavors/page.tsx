@@ -2,9 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { useState, useMemo } from "react";
 import MountainBackground from "@/components/MountainBackground";
-import Link from "next/link";
 import FlipCard from "@/components/FlipCard";
 
 const flavors = [

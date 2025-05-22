@@ -46,7 +46,7 @@ export default function FlipCard({
         duration: 0.3,
         delay: index === 0 ? 0 : index * 0.05,
       }}
-      className="bg-black/40 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-lime-400/20"
+      className={`bg-black/40 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border ${borderColor}`}
     >
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 p-4 sm:p-8">
         {/* Image Section */}
