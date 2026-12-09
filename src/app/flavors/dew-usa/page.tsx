@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import SiteImage from "@/components/SiteImage";
 import Link from "next/link";
+import MountainBackground from "@/components/MountainBackground";
 import TwinkleField from "@/components/TwinkleField";
 
 const floatingAnimation = {
@@ -22,7 +23,8 @@ const starClip =
 
 export default function DewUSAPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-red-900 via-white to-blue-900 relative overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-b from-red-900 via-white to-blue-900 relative isolate overflow-hidden">
+      <MountainBackground showGradients={false} />
       <div className="absolute top-4 right-4 z-20 text-green-400 text-sm font-mono">
         secret webpage (3/5)
       </div>

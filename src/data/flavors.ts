@@ -5,7 +5,7 @@ export const flavors: CatalogItem[] = [
     name: "Original Flavor",
     description:
       "The classic citrus-flavored carbonated soft drink that started it all. Experience the electrifying taste that's been quenching thirsts since 1940. (the best)",
-    image: "/mountain-dew-bottle.png",
+    image: "/optimized/mountain-dew-bottle.webp",
     textColor: "text-lime-400",
     didYouKnow:
       "Mountain Dew was first created in 1940 by Barney and Ally Hartman in Tennessee. The name 'Mountain Dew' was originally a slang term for moonshine! It was actually intended to be a mixer for moonshine as well, but it was so good that it became a popular drink on its own.",
@@ -13,7 +13,7 @@ export const flavors: CatalogItem[] = [
   {
     name: "Original - Diet",
     description: "The zero-calorie diet alternative to the original. (mid)",
-    image: "/mtndew-original-diet.png",
+    image: "/optimized/mtndew-original-diet.webp",
     textColor: "text-lime-400",
     didYouKnow:
       "Diet Mountain Dew was introduced in 1984 as a zero-calorie alternative to the original. It maintains the same bold citrus flavor but uses aspartame and acesulfame potassium as sweeteners instead of high fructose corn syrup. It quickly became one of the most popular diet sodas on the market!",
@@ -21,7 +21,7 @@ export const flavors: CatalogItem[] = [
   {
     name: "Original - Zero Sugar",
     description: "The zero sugar original flavor. (actually pretty good)",
-    image: "/mtndew-original-zero-sugar.png",
+    image: "/optimized/mtndew-original-zero-sugar.webp",
     textColor: "text-lime-400",
     didYouKnow:
       "Zero Sugar Mountain Dew was introduced in 2020 as a zero-calorie alternative to the original. It still features the same bold citrus flavor but without the sugar, instead using aspartame and sucralose as sweeteners.",
@@ -30,7 +30,7 @@ export const flavors: CatalogItem[] = [
     name: "Baja Blast",
     description:
       "The tropical citrus-flavored soda. (You know, the one we all love.)",
-    image: "/FullSize_Baja.png",
+    image: "/optimized/FullSize_Baja.webp",
     textColor: "text-teal-400",
     didYouKnow:
       "Baja Blast was first introduced in 2004 as a tropical citrus-flavored soda through a Taco Bell promotion. It features a unique blend of citrus flavors, including lime, orange, and tangerine, and is known for its refreshing and invigorating taste. Also known as The Best Flavor of All Time.",
@@ -40,7 +40,7 @@ export const flavors: CatalogItem[] = [
     name: "Baja Blast - Zero Sugar",
     description:
       "The zero sugar Baja Blast. (not as good but still pretty decent)",
-    image: "/FullSize_Baja_Zero.png",
+    image: "/optimized/FullSize_Baja_Zero.webp",
     textColor: "text-teal-400",
     didYouKnow:
       "Baja Blast Zero Sugar was introduced in 2019 as a zero-calorie alternative to the original Baja Blast. It still features the same bold flavor but without the sugar, instead using aspartame and sucralose as sweeteners. Still fire lit no cap.",
@@ -49,7 +49,7 @@ export const flavors: CatalogItem[] = [
     name: "Voltage",
     description:
       "The blue raspberry/citrus ginseng soda with a kick. (heavenly)",
-    image: "/mtndew-voltage.png",
+    image: "/optimized/mtndew-voltage.webp",
     textColor: "text-blue-400",
     didYouKnow:
       "Mountain Dew Voltage, a blue raspberry/citrus flavor with ginseng, was introduced as a permanent flavor in December 2008. It was the winner of Mountain Dew's 'DEWmocracy' voting promotion in 2008, which allowed fans to choose a new flavor to be added to the Mountain Dew lineup.",
@@ -58,7 +58,7 @@ export const flavors: CatalogItem[] = [
     name: "Code Red",
     description:
       "Mountain Dew Code Red, the cherry-flavored variant. (decent choice)",
-    image: "/mtndew-code-red.png",
+    image: "/optimized/mtndew-code-red.webp",
     textColor: "text-red-400",
     didYouKnow:
       "Mountain Dew Code Red, the cherry-flavored variant, was officially introduced in May 2001. It was the first flavor expansion of the original citrus-flavored Mountain Dew. A promotional online game on Mountain Dew's website in March 2001, 'Mission: Code Red,' further teased the upcoming release.",
@@ -67,7 +67,7 @@ export const flavors: CatalogItem[] = [
     name: "Code Red - Zero Sugar",
     description:
       "The zero sugar Code Red flavor. (one of da best zero sugar flavors ever)",
-    image: "/MtDew_CodeRedZero.png",
+    image: "/optimized/MtDew_CodeRedZero.webp",
     textColor: "text-red-400",
     didYouKnow:
       "Code Red Zero Sugar was introduced in 2022 as a zero-sugar alternative to the original Code Red. It still features the same bold flavor but without the sugar, instead using aspartame and sucralose as sweeteners. Still fire lit no cap.",
@@ -76,7 +76,7 @@ export const flavors: CatalogItem[] = [
     name: "Livewire",
     description:
       "The Orange flavored Mountain Dew. Can also glow in the dark with how much orange dye is in it. (rare)",
-    image: "/mtndew-livewire.png",
+    image: "/optimized/mtndew-livewire.webp",
     textColor: "text-orange-400",
     didYouKnow:
       "2003 Mountain Dew LiveWire was first introduced as a limited-edition flavor for the summer of 2003. Broadly targeted to teenagers and young adults, it was available in the United States from Memorial Day to Labor Day. According to PepsiCo, LiveWire boosted overall sales of Mountain Dew by 10 percent in 2003. It became a permanent flavor in 2005.",
@@ -85,7 +85,7 @@ export const flavors: CatalogItem[] = [
     name: "Pitch Black",
     description:
       "The Dark Citrus Punch Mountain Dew flavor (grape). (heavenly - best flavor of all time)",
-    image: "/mtndew_pitch_black.png",
+    image: "/optimized/mtndew_pitch_black.webp",
     textColor: "text-purple-400",
     didYouKnow:
       "Mountain Dew Pitch Black, a fan-favorite flavor, has been released and re-released several times. Its initial release was in October 2004, around Halloween, as a limited-edition offering. It then returned in the summer of 2011 as part of a 'Back by Popular Demand' program. It returned in 2024, but is now no longer available.",
@@ -94,7 +94,7 @@ export const flavors: CatalogItem[] = [
   {
     name: "Purple Thunder",
     description: "The Berry Plum flavored Mountain Dew. (good)",
-    image: "/mtndew_purple_thunder.png",
+    image: "/optimized/mtndew_purple_thunder.webp",
     textColor: "text-fuchsia-400",
     didYouKnow:
       "Mountain Dew Purple Thunder was first released at Circle K/Holiday gas stations in the United States on May 2nd, 2022. It was made available in 20-ounce bottles, their Polar Pop soda fountain format, and as a limited-time Froster Freeze format for the summers of 2023 and 2024. It was later released in 2024 as a permanent flavor, with a zero sugar variant.",
@@ -120,7 +120,7 @@ export const flavors: CatalogItem[] = [
     name: "Maui Burst",
     description:
       "The Hawaiian Pineapple flavored Mountain Dew. (good, can be hard to find doe)",
-    image: "/mtndew_maui_burst.png",
+    image: "/optimized/mtndew_maui_burst.webp",
     textColor: "text-yellow-400",
     didYouKnow:
       "Mountain Dew Maui Burst was first released as a limited-time flavor at Dollar General stores in the US on October 16, 2019. Due to popular demand, it was made a permanent offering by Dollar General on February 1, 2020.",
@@ -129,7 +129,7 @@ export const flavors: CatalogItem[] = [
     name: "Summer Freeze & Summer Freeze Zero Sugar",
     description:
       "The Bomb Pop flavored Mountain Dew. Really great for a summer beverage. (pretty good)",
-    image: "/mtndew_summer_freeze_2.png",
+    image: "/optimized/mtndew_summer_freeze_2.webp",
     textColor: "text-sky-400",
     didYouKnow:
       "Mountain Dew's Summer Freeze flavor, including the zero sugar version, is scheduled to return to shelves in June 2025. This marks a return after its previous release in the United States in 2023. It was a limited time release date for the summer of 2023, and is best when near frozen. Tastes like a bomb pop.",
@@ -138,7 +138,7 @@ export const flavors: CatalogItem[] = [
     name: "Dew USA",
     description:
       "The Dew USA flavor. Voltage, Code Red, and White Out combined! (heavenly)",
-    image: "/mtndew_dew_usa.png",
+    image: "/optimized/mtndew_dew_usa.webp",
     textColor: "text-blue-400",
     didYouKnow:
       "The Mtn Dew flavor 'DEW-S-A' was released in the U.S. for a limited time in 2021, specifically from April 19th to June 14th. It was available in 12-packs, 16.9-ounce, and 20-ounce bottles. In 2025, the Summer Freeze flavor, with its Zero Sugar variant, will return in June, taking the place of 'DEW-S-A'. I hope one day this flavor returns...",
@@ -148,7 +148,7 @@ export const flavors: CatalogItem[] = [
     name: "White Out",
     description:
       "The White Out flavored Mountain Dew, described as a Smooth Citrus Flavor. (ok)",
-    image: "/mtndew_white_out.png",
+    image: "/optimized/mtndew_white_out.webp",
     textColor: "text-white",
     didYouKnow:
       "Mountain Dew White Out was first released as a finalist in the DEWmocracy II promotion in 2010. It was officially re-released in stores on October 4, 2010. A limited production White Out Slurpee (Mtn Dew White Out Freeze) was also available at 7-Eleven stores beginning in January 2011. This flavor is still somehow out there, but incredibly rare to find. Will prob never return.",
@@ -164,7 +164,7 @@ export const flavors: CatalogItem[] = [
   {
     name: "Spark & Spark - Zero Sugar",
     description: "The Raspberry Lemonade flavored Mountain Dew. (was ok)",
-    image: "/spark.png",
+    image: "/optimized/spark.webp",
     textColor: "text-pink-400",
     didYouKnow:
       "Due to high demand from its second limited-time release, Spark, alongside a new Zero Sugar variant, was released as a permanent nonexclusive flavor nationwide in January 2022 in the United States. It was available in various sizes, such as 20-ounce bottles, 16-ounce/16.9-ounce 6-packs, and fountain form. It has been discontinued in 2025. Sadge.",
@@ -172,7 +172,7 @@ export const flavors: CatalogItem[] = [
   {
     name: "Major Melon & Major Melon - Zero Sugar",
     description: "The Watermelon flavored Mountain Dew. (good)",
-    image: "/mtndew_major_melon.png",
+    image: "/optimized/mtndew_major_melon.webp",
     textColor: "text-pink-400",
     didYouKnow:
       "Major Melon (also known in Honduras as 'Pink Drip') was a Mountain Dew flavor released as a permanent flavor in the United States on January 4th, 2021. In February 2024, Major Melon and Spark, with their Zero Sugar variants, became regional permanent flavors until January 2025, when it went out of market and was discontinued. It is still available as a permanent flavor internationally.",
@@ -181,7 +181,7 @@ export const flavors: CatalogItem[] = [
     name: "Frostbite",
     description:
       "The Cool Melon flavored Mountain Dew. (ok like a light blue gatorade)",
-    image: "/frostbite.png",
+    image: "/optimized/frostbite.webp",
     textColor: "text-sky-400",
     didYouKnow:
       "Frost Bite was a Franchise Exclusive Mountain Dew flavor available from March 2020 to May 2025 only at Walmart stores. Frost Bite was described as 'a burst of icy refreshment and cool melon' flavor of Mountain Dew. It was cobalt blue in color, with a flavor profile comparable to the Fall 2017 flavor Game Fuel (Arctic Burst).",
@@ -189,7 +189,7 @@ export const flavors: CatalogItem[] = [
   {
     name: "Infinite Swirl",
     description: "The Pineapple Strawberry flavored Mountain Dew. (good)",
-    image: "/infiniteswirl.png",
+    image: "/optimized/infiniteswirl.webp",
     textColor: "text-sky-400",
     didYouKnow:
       "Infinite Swirl is a Pineapple Berry (Pineapple Strawberry) flavor of Mountain Dew. It is blue in color, with a flavor profile comparable to the pinkish-orange Strawberry Pineapple flavored Typhoon. It was released in 2024 as a limited-time flavor, and is still available as a permanent flavor at Speedway and 7/11 Gas Stations. Fire.",
@@ -205,7 +205,7 @@ export const flavors: CatalogItem[] = [
   {
     name: "Baja Cabo Citrus",
     description: "A tropical citrus punch twist on Baja Blast.",
-    image: "/cabocitrus.png",
+    image: "/optimized/cabocitrus.webp",
     textColor: "text-orange-400",
     didYouKnow:
       "Baja Cabo Citrus debuted in April 2025 alongside a Zero Sugar version.",

@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import SiteImage from "@/components/SiteImage";
 import Link from "next/link";
 import DriftField from "@/components/DriftField";
+import MountainBackground from "@/components/MountainBackground";
 import TwinkleField from "@/components/TwinkleField";
 
 const floatingAnimation = {
@@ -20,7 +21,8 @@ const floatingAnimation = {
 
 export default function BajaBlastPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-teal-900 to-fuchsia-900 relative overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-b from-teal-900 to-fuchsia-900 relative isolate overflow-hidden">
+      <MountainBackground showGradients={false} />
       <div className="absolute top-4 right-4 z-20 text-green-400 text-sm font-mono">
         secret webpage (2/5)
       </div>
