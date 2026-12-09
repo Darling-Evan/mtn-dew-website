@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
+import SiteImage from "@/components/SiteImage";
 import Link from "next/link";
 
 export default function BajaBlastMixPage() {
@@ -47,8 +47,8 @@ export default function BajaBlastMixPage() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="relative h-[500px] w-full"
             >
-              <Image
-                src="../fun.png"
+              <SiteImage
+                src="/fun.png"
                 alt="Baja Blast Mix Pack"
                 fill
                 className="object-contain"
@@ -97,13 +97,7 @@ export default function BajaBlastMixPage() {
                 </p>
               </div>
 
-              <Link
-                href="/liquor"
-                onClick={(e) => {
-                  e.preventDefault();
-                  window.location.href = "/mtn-dew-website/liquor";
-                }}
-              >
+              <Link href="/liquor">
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}

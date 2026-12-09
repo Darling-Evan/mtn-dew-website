@@ -1,17 +1,16 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-
-const inter = Inter({ subsets: ["latin"] });
+import Providers from "@/components/Providers";
 
 export const metadata: Metadata = {
-  title: "The Mtn Dew Experience",
-  description: "Explore the world of Mountain Dew flavors",
-  icons: {
-    icon: "./icon.png",
+  title: {
+    default: "The Mtn Dew Experience",
+    template: "%s | The Mtn Dew Experience",
   },
+  description:
+    "A fan-made Mountain Dew flavor archive with promotions, a release calendar, and a few secrets.",
 };
 
 export default function RootLayout({
@@ -21,10 +20,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${inter.className} flex flex-col min-h-screen`}>
-        <Navbar />
-        <main className="flex-grow">{children}</main>
-        <Footer />
+      <body className="flex flex-col min-h-screen bg-black text-gray-100">
+        <Providers>
+          <Navbar />
+          <main className="flex-grow">{children}</main>
+          <Footer />
+        </Providers>
       </body>
     </html>
   );

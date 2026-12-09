@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
+import SiteImage from "@/components/SiteImage";
 import Link from "next/link";
 
 const Hero = () => {
@@ -63,20 +63,21 @@ const Hero = () => {
             initial={{ opacity: 0, scale: 1 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1 }}
-            className="relative h-[500px] sm:h-[700px] lg:h-[1000px] w-full flex items-center justify-center"
+            className="relative h-[420px] sm:h-[520px] lg:h-[640px] w-full flex items-center justify-center"
           >
             <div className="absolute inset-0 flex items-center justify-center">
               <Link href="/flavors" className="cursor-pointer">
                 <motion.div
-                  className="relative w-48 sm:w-64 h-[400px] sm:h-[500px] lg:h-[700px]"
+                  className="relative w-48 sm:w-64 h-[340px] sm:h-[440px] lg:h-[560px]"
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <Image
-                    src="./mountain-dew-bottle.png"
+                  <SiteImage
+                    src="/mountain-dew-bottle.png"
                     alt="Mountain Dew Original Bottle"
                     fill
+                    sizes="(max-width: 1024px) 256px, 320px"
                     className="object-contain drop-shadow-[0_0_15px_rgba(86,188,71,0.3)]"
                     priority
                   />
