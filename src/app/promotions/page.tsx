@@ -1,42 +1,14 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
-import StaticMountainBackground from "@/components/StaticMountainBackground";
+import SiteImage from "@/components/SiteImage";
+import MountainBackground from "@/components/MountainBackground";
+import { currentPromotions } from "@/data/promotions";
 
 const PromotionsPage = () => {
-  // This data could be moved to a separate file or fetched from an API
-  const currentPromotions = [
-    {
-      id: 1,
-      title: "Did You Catch Kiss From A Lime on Game Day?",
-      description: " ",
-      image: "./mtn-dew-2025-superbowl-hero-news-hero.png",
-      validUntil: "Superbowl",
-      externalUrl:
-        "https://www.mountaindew.com/news/did-you-catch-kiss-lime-game-day",
-    },
-    {
-      id: 2,
-      title: "<strong>New Flavor Alert</strong>",
-      description: "Try the newest flavor: Mountain Dew Cabo Citrus",
-      image: "./cabo_citrus.png",
-      validUntil: "Summer 2025",
-      externalUrl: "https://www.google.com/search?q=mountain+dew+cabo+citrus",
-    },
-    {
-      id: 3,
-      title: "Return of Summer Freeze Flavor",
-      description: "Blast of Summer is back!",
-      image: "./summer_freeze.png",
-      validUntil: "Summer 2025",
-      externalUrl: "https://www.google.com/search?q=summer+freeze",
-    },
-  ];
-
   return (
     <div className="min-h-screen bg-[#56BC47]">
-      <StaticMountainBackground />
+      <MountainBackground parallax={false} />
 
       <div className="relative z-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-32">
@@ -67,7 +39,7 @@ const PromotionsPage = () => {
                 className="bg-black/90 backdrop-blur-sm rounded-xl overflow-hidden border border-[#56BC47]/30 hover:border-[#56BC47]/50 transition-colors duration-300"
               >
                 <div className="relative h-40 sm:h-48 w-full">
-                  <Image
+                  <SiteImage
                     src={promo.image}
                     alt={promo.title}
                     fill
@@ -75,13 +47,14 @@ const PromotionsPage = () => {
                   />
                 </div>
                 <div className="p-4 sm:p-6">
-                  <h3
-                    className="text-lg sm:text-xl font-bold text-[#56BC47] mb-2 drop-shadow-[0_0_8px_rgba(86,188,71,0.3)]"
-                    dangerouslySetInnerHTML={{ __html: promo.title }}
-                  />
-                  <p className="text-sm sm:text-base text-[#56BC47]/90 mb-4">
-                    {promo.description}
-                  </p>
+                  <h3 className="text-lg sm:text-xl font-bold text-[#56BC47] mb-2 drop-shadow-[0_0_8px_rgba(86,188,71,0.3)]">
+                    {promo.title}
+                  </h3>
+                  {promo.description.trim() && (
+                    <p className="text-sm sm:text-base text-[#56BC47]/90 mb-4">
+                      {promo.description}
+                    </p>
+                  )}
                   <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0">
                     {promo.validUntil && (
                       <span className="text-xs sm:text-sm text-[#56BC47]/70">
@@ -94,9 +67,7 @@ const PromotionsPage = () => {
                       rel="noopener noreferrer"
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
-                      className={`bg-[#FF6B00] text-white px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold hover:bg-[#FF6B00]/90 transition-all duration-300 cursor-pointer shadow-lg shadow-[#FF6B00]/20 ${
-                        !promo.validUntil ? "w-full sm:w-auto" : ""
-                      }`}
+                      className="bg-[#FF6B00] text-white px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold hover:bg-[#FF6B00]/90 transition-all duration-300 cursor-pointer shadow-lg shadow-[#FF6B00]/20"
                     >
                       Learn More
                     </motion.a>
@@ -113,26 +84,12 @@ const PromotionsPage = () => {
             className="mt-12 sm:mt-16 text-center"
           >
             <h2 className="text-xl sm:text-2xl font-bold text-white mb-3 sm:mb-4">
-              <strong>(COMING SOON)</strong> Want to stay updated?
+              Newsletter coming soon
             </h2>
-            <p className="text-sm sm:text-base text-white/90 mb-4 sm:mb-6">
-              Subscribe to our newsletter for exclusive offers and new flavor
-              announcements.
+            <p className="text-sm sm:text-base text-white/90 max-w-md mx-auto">
+              Flavor drop emails aren&apos;t wired up yet. Check the calendar
+              page or the official Mountain Dew site in the meantime.
             </p>
-            <div className="max-w-md mx-auto flex flex-col sm:flex-row gap-3 sm:gap-4">
-              <input
-                type="email"
-                placeholder="Enter your email"
-                className="flex-1 px-4 py-2 rounded-full bg-black/80 border border-[#56BC47]/30 text-white placeholder-white/50 focus:outline-none focus:border-[#56BC47] text-sm sm:text-base"
-              />
-              <motion.button
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="bg-white text-[#56BC47] px-6 py-2 rounded-full font-semibold hover:bg-white/90 transition-colors duration-300 text-sm sm:text-base"
-              >
-                Subscribe
-              </motion.button>
-            </div>
           </motion.div>
         </div>
       </div>

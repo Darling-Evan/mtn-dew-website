@@ -1,8 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
+import SiteImage from "@/components/SiteImage";
 import Link from "next/link";
+import TwinkleField from "@/components/TwinkleField";
 
 const floatingAnimation = {
   initial: { y: 0 },
@@ -11,89 +12,42 @@ const floatingAnimation = {
     transition: {
       duration: 6,
       repeat: Infinity,
-      ease: "easeInOut",
+      ease: "easeInOut" as const,
     },
   },
 };
 
-// const rotatingAnimation = {
-//   initial: { rotate: 0 },
-//   animate: {
-//     rotate: 360,
-//     transition: {
-//       duration: 20,
-//       repeat: Infinity,
-//       ease: "linear",
-//     },
-//   },
-// };
+const starClip =
+  "polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)";
 
 export default function DewUSAPage() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-red-900 via-white to-blue-900 relative overflow-hidden">
-      {/* Secret webpage indicator */}
       <div className="absolute top-4 right-4 z-20 text-green-400 text-sm font-mono">
         secret webpage (3/5)
       </div>
 
-      {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
-        {/* American Flag Stars - Reduced from 50 to 15 */}
-        {[...Array(15)].map((_, i) => (
-          <motion.div
-            key={`star-${i}`}
-            className="absolute"
-            style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              width: "20px",
-              height: "20px",
-              background: "white",
-              clipPath:
-                "polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)",
-              boxShadow: "0 0 10px 2px rgba(255, 255, 255, 0.5)",
-            }}
-            animate={{
-              opacity: [0.4, 1, 0.4],
-              scale: [1, 1.2, 1],
-            }}
-            transition={{
-              duration: 4,
-              repeat: Infinity,
-              ease: "easeInOut",
-              delay: i * 0.2,
-            }}
-          />
-        ))}
-        {/* Smaller stars - Reduced from 50 to 15 and simplified animation */}
-        {[...Array(15)].map((_, i) => (
-          <motion.div
-            key={`small-star-${i}`}
-            className="absolute"
-            style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              width: "10px",
-              height: "10px",
-              background: "white",
-              clipPath:
-                "polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)",
-              boxShadow: "0 0 5px 1px rgba(255, 255, 255, 0.3)",
-            }}
-            animate={{
-              opacity: [0.3, 0.8, 0.3],
-            }}
-            transition={{
-              duration: 3,
-              repeat: Infinity,
-              ease: "easeInOut",
-              delay: i * 0.15,
-            }}
-          />
-        ))}
+        <TwinkleField
+          count={15}
+          salt={1}
+          minSize={20}
+          maxSize={20}
+          clipPath={starClip}
+          className="bg-white"
+          glow="0 0 10px 2px rgba(255, 255, 255, 0.5)"
+        />
+        <TwinkleField
+          count={15}
+          salt={3}
+          minSize={10}
+          maxSize={10}
+          clipPath={starClip}
+          className="bg-white"
+          glow="0 0 5px 1px rgba(255, 255, 255, 0.3)"
+        />
       </div>
 
-      {/* Content */}
       <div className="relative min-h-screen flex items-center justify-center p-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -113,10 +67,9 @@ export default function DewUSAPage() {
                 className="inline-block w-6 h-6 sm:w-8 sm:h-8 mx-2 align-middle"
                 style={{
                   background: "white",
-                  clipPath:
-                    "polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)",
+                  clipPath: starClip,
                 }}
-              ></span>{" "}
+              />{" "}
               <span className="text-blue-600">USA</span>
             </motion.h1>
             <p className="text-xl sm:text-2xl text-fuchsia-700 font-semibold px-4">
@@ -126,8 +79,8 @@ export default function DewUSAPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12">
             <div className="relative h-[400px] sm:h-[500px] md:h-[600px]">
-              <Image
-                src="../dewusa.png"
+              <SiteImage
+                src="/dewusa.png"
                 alt="Dew USA"
                 fill
                 className="object-contain"
@@ -145,7 +98,7 @@ export default function DewUSAPage() {
                 <h2 className="text-2xl sm:text-3xl font-bold text-red-400 mb-4 sm:mb-6">
                   The American Classic
                 </h2>
-                <p className="text-white-400 text-base sm:text-lg leading-relaxed">
+                <p className="text-gray-200 text-base sm:text-lg leading-relaxed">
                   Dew USA is a special blend that combines the best of three
                   iconic flavors: Voltage, Code Red, and White Out. This
                   patriotic combination creates a unique taste that celebrates
@@ -162,7 +115,7 @@ export default function DewUSAPage() {
                 <h2 className="text-2xl sm:text-3xl font-bold text-sky-400 mb-4 sm:mb-6">
                   A Limited Time Treasure
                 </h2>
-                <p className="text-white-400 text-base sm:text-lg leading-relaxed">
+                <p className="text-gray-200 text-base sm:text-lg leading-relaxed">
                   Released in 2021 for a limited time, Dew USA quickly became a
                   fan favorite. It was one of the most memorable and best
                   limited edition flavors to ever release, and we can only hope
@@ -181,10 +134,6 @@ export default function DewUSAPage() {
           >
             <Link
               href="/flavors"
-              onClick={(e) => {
-                e.preventDefault();
-                window.location.href = "/mtn-dew-website/flavors";
-              }}
               className="inline-block px-6 sm:px-10 py-3 sm:py-4 text-white font-bold text-base sm:text-lg rounded-full transition-all duration-500 bg-red-600 hover:bg-red-500 hover:scale-110 hover:shadow-[0_0_20px_rgba(220,38,38,0.5)]"
             >
               Return to Flavors

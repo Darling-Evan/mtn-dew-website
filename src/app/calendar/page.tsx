@@ -1,106 +1,11 @@
 "use client";
 
-import React from "react";
-import Image from "next/image";
+import SiteImage from "@/components/SiteImage";
 import Link from "next/link";
 import { motion } from "framer-motion";
-
-type Month =
-  | "January"
-  | "February"
-  | "March"
-  | "April"
-  | "May"
-  | "June"
-  | "July"
-  | "August"
-  | "September"
-  | "October"
-  | "November"
-  | "December";
-
-interface Release {
-  name: string;
-  date: string;
-  image?: string;
-  link?: string;
-}
-
-interface Releases {
-  [key: string]: Release[];
-}
+import { months, releases, type Release } from "@/data/calendar";
 
 const CalendarPage = () => {
-  const months: Month[] = [
-    "January",
-    "February",
-    "March",
-    "April",
-    "May",
-    "June",
-    "July",
-    "August",
-    "September",
-    "October",
-    "November",
-    "December",
-  ];
-
-  const releases: Releases = {
-    April: [
-      {
-        name: "Baja Cabo Citrus & Baja Cabo Citrus Zero Sugar",
-        date: "April 21st",
-        image: "./cabocitrus.png",
-        link: "https://www.mountaindew.com/news/introducing-mountain-dew-baja-cabo-citrus",
-      },
-    ],
-    May: [
-      {
-        name: "Mango Rush - Little Ceasers Exclusive",
-        date: "May 5th",
-        image: "./mangorush.png",
-        link: "https://www.foodandwine.com/mountain-dew-little-caesars-mango-rush-flavor-11717938",
-      },
-    ],
-    June: [
-      {
-        name: "Summer Freeze & Summer Freeze Zero Sugar",
-        date: "June 2025",
-        image: "./mtndew_summer_freeze_2.png",
-        link: "https://mountaindew.fandom.com/wiki/Summer_Freeze#:~:text=2025%20Limited%2DTime%20store%20release,-On%20October%2019th&text=Instead%2C%20Summer%20Freeze%2C%20with%20its,variant%20called%20%22Summer%20Sparkler.%22",
-      },
-      {
-        name: "Dragon Fruit",
-        date: "June 2025",
-        image: "./dragonfruit.png",
-        link: "https://www.reddit.com/r/mountaindew/comments/1i9sqe9/dragonfruit_is_launching_in_walmart_in_june/",
-      },
-    ],
-    July: [
-      {
-        name: "HoneyDEW - available at Maverik and some other chains TBD",
-        date: "July 2025",
-        image: "./honeydew.png",
-        link: "https://mountaindew.fandom.com/wiki/HoneyDEW",
-      },
-    ],
-    September: [
-      {
-        name: "Trolli Cherry Lemon - Replacing VooDew",
-        date: "September-November 2025",
-        image: "./trollicherrylemon.png",
-        link: "https://mountaindew.fandom.com/wiki/Trolli_(Cherry-Lemon)",
-      },
-      {
-        name: "Citrus Cherry & Citrus Cherry (Zero Sugar)",
-        date: "September-November 2025",
-        image: "./citruscherryreturns.png",
-        link: "https://www.reddit.com/r/mountaindew/comments/1er7k58/citrus_cherry_returns_in_2025_with_zero_sugar/",
-      },
-    ],
-  };
-
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
@@ -141,10 +46,13 @@ const CalendarPage = () => {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="text-3xl sm:text-5xl font-bold mb-8 text-center text-white"
+            className="text-3xl sm:text-5xl font-bold mb-4 text-center text-white"
           >
             Mountain Dew Release Calendar 2025
           </motion.h1>
+          <p className="text-center text-white/80 mb-8 max-w-2xl mx-auto">
+            A snapshot of the 2025 limited drops this site was tracking.
+          </p>
 
           <motion.div
             variants={containerVariants}
@@ -163,9 +71,9 @@ const CalendarPage = () => {
                 </h2>
                 {releases[month] ? (
                   <ul className="space-y-4">
-                    {releases[month].map((release: Release, index: number) => (
+                    {releases[month]!.map((release: Release, index: number) => (
                       <motion.li
-                        key={index}
+                        key={`${release.name}-${index}`}
                         variants={releaseVariants}
                         className="bg-green-700/50 rounded-lg overflow-hidden hover:bg-green-700/80 transition-colors"
                       >
@@ -177,7 +85,7 @@ const CalendarPage = () => {
                         >
                           <div className="relative h-48 w-full">
                             {release.image && (
-                              <Image
+                              <SiteImage
                                 src={release.image}
                                 alt={release.name}
                                 fill

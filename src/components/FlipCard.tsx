@@ -1,9 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
+import SiteImage from "@/components/SiteImage";
 import Link from "next/link";
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 
 interface FlipCardProps {
   name: string;
@@ -15,6 +15,7 @@ interface FlipCardProps {
   index: number;
   isPriority?: boolean;
   link?: string;
+  extra?: ReactNode;
 }
 
 export default function FlipCard({
@@ -27,32 +28,32 @@ export default function FlipCard({
   index,
   isPriority = false,
   link,
+  extra,
 }: FlipCardProps) {
   const [isFlipped, setIsFlipped] = useState(false);
 
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === "Enter" || e.key === " ") {
       e.preventDefault();
-      setIsFlipped(!isFlipped);
+      setIsFlipped((prev) => !prev);
     }
   };
 
-  const cardContent = (
+  return (
     <motion.div
       initial={index === 0 ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
       whileInView={index === 0 ? undefined : { opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
       transition={{
         duration: 0.3,
-        delay: index === 0 ? 0 : index * 0.05,
+        delay: index === 0 ? 0 : Math.min(index * 0.05, 0.4),
       }}
       className={`bg-black/40 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border ${borderColor}`}
     >
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 p-4 sm:p-8">
-        {/* Image Section */}
         <div
           className="relative h-[300px] sm:h-[400px] w-full cursor-pointer perspective-1000"
-          onClick={() => setIsFlipped(!isFlipped)}
+          onClick={() => setIsFlipped((prev) => !prev)}
           role="button"
           aria-expanded={isFlipped}
           aria-label={`Flip ${name} card to ${isFlipped ? "front" : "back"}`}
@@ -64,25 +65,21 @@ export default function FlipCard({
             transition={{ duration: 0.4, ease: "easeInOut" }}
             className="relative w-full h-full preserve-3d"
           >
-            {/* Front of card */}
-            <motion.div
+            <div
               className="absolute w-full h-full backface-hidden"
               style={{ backfaceVisibility: "hidden" }}
             >
-              <Image
+              <SiteImage
                 src={image}
                 alt={name}
                 fill
                 className="object-contain"
                 priority={isPriority}
-                loading={isPriority ? "eager" : "lazy"}
                 sizes="(max-width: 768px) 100vw, 50vw"
-                quality={75}
               />
-            </motion.div>
+            </div>
 
-            {/* Back of card */}
-            <motion.div
+            <div
               className="absolute w-full h-full backface-hidden bg-black/40 p-6 sm:p-8 rounded-xl"
               style={{
                 backfaceVisibility: "hidden",
@@ -93,16 +90,15 @@ export default function FlipCard({
                 Fun Facts
               </h3>
               <p className="text-white text-base sm:text-lg">{didYouKnow}</p>
-            </motion.div>
+            </div>
           </motion.div>
         </div>
 
-        {/* Content Section */}
         <div>
           {link ? (
             <Link href={link}>
               <h2
-                className={`text-2xl sm:text-3xl font-bold mb-3 sm:mb-4 ${textColor} text-center hover:opacity-60 transition-opacity cursor-pointer`}
+                className={`text-2xl sm:text-3xl font-bold mb-3 sm:mb-4 ${textColor} text-center hover:opacity-60 transition-opacity`}
               >
                 {name}
               </h2>
@@ -114,6 +110,7 @@ export default function FlipCard({
               {name}
             </h2>
           )}
+          {extra}
           <p className="text-gray-300 text-base sm:text-lg text-center">
             {description}
           </p>
@@ -121,6 +118,4 @@ export default function FlipCard({
       </div>
     </motion.div>
   );
-
-  return cardContent;
 }

@@ -1,72 +1,85 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { usePathname } from "next/navigation";
-import Image from "next/image";
+import SiteImage from "@/components/SiteImage";
+import { HIDE_CHROME_PATHS, TRANSPARENT_NAV_PATHS } from "@/lib/site";
+
+const navItems = [
+  { name: "Home", href: "/" },
+  { name: "Promotions", href: "/promotions" },
+  { name: "Calendar", href: "/calendar" },
+  { name: "About", href: "/about" },
+  { name: "Contact", href: "/contact" },
+];
+
+const flavorsItems = [
+  { name: "Regular Flavors", href: "/flavors" },
+  { name: "AMP", href: "/amp" },
+  { name: "Game Fuel", href: "/game-fuel" },
+  { name: "Kickstart", href: "/kickstart" },
+  { name: "Rise Energy", href: "/rise-energy" },
+  { name: "Liquor", href: "/liquor" },
+];
+
+const linkClass =
+  "text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-base font-medium transition-colors";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isFlavorsOpen, setIsFlavorsOpen] = useState(false);
   const pathname = usePathname();
-  const isFlavorsPage = pathname === "/flavors";
-  const isPitchBlackPage = pathname === "/flavors/pitch-black";
-  const isBajaBlastPage = pathname === "/flavors/baja-blast";
-  const isDewUSAPage = pathname === "/flavors/dew-usa";
-  const isBajaBlastMixPage = pathname === "/liquor/baja-blast-mix";
-  const isAMPPage = pathname === "/amp";
-  const isRiseEnergyPage = pathname === "/rise-energy";
-  const isKickstartPage = pathname === "/kickstart";
-  const isGameFuelPage = pathname === "/game-fuel";
+  const navRef = useRef<HTMLElement>(null);
 
-  // Don't render the navbar on these pages
-  if (
-    isPitchBlackPage ||
-    isBajaBlastPage ||
-    isDewUSAPage ||
-    isBajaBlastMixPage
-  ) {
+  useEffect(() => {
+    setIsOpen(false);
+    setIsFlavorsOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setIsOpen(false);
+        setIsFlavorsOpen(false);
+      }
+    };
+    const onPointer = (event: PointerEvent) => {
+      if (!navRef.current?.contains(event.target as Node)) {
+        setIsFlavorsOpen(false);
+      }
+    };
+
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onPointer);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onPointer);
+    };
+  }, []);
+
+  if (HIDE_CHROME_PATHS.has(pathname)) {
     return null;
   }
 
-  const navItems = [
-    { name: "Promotions", href: "/promotions" },
-    { name: "Calendar", href: "/calendar" },
-    { name: "About", href: "/about" },
-    { name: "Contact", href: "/contact" },
-  ];
-
-  const flavorsItems = [
-    { name: "Regular Flavors", href: "/flavors" },
-    { name: "AMP", href: "/amp" },
-    { name: "Game Fuel", href: "/game-fuel" },
-    { name: "Kickstart", href: "/kickstart" },
-    { name: "Rise Energy", href: "/rise-energy" },
-    { name: "Liquor", href: "/liquor" },
-  ];
+  const transparent = TRANSPARENT_NAV_PATHS.has(pathname);
 
   return (
     <nav
+      ref={navRef}
       className={`absolute w-full z-50 transition-colors duration-300 ${
-        isFlavorsPage ||
-        isAMPPage ||
-        isRiseEnergyPage ||
-        isKickstartPage ||
-        isGameFuelPage
-          ? "bg-transparent"
-          : "bg-black/90 backdrop-blur-sm"
+        transparent ? "bg-transparent" : "bg-black/90 backdrop-blur-sm"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
-          {/* Logo */}
           <div className="flex-shrink-0">
-            <Link href="/" className="block">
+            <Link href="/" className="block" aria-label="Mountain Dew home">
               <div className="relative w-20 h-20">
-                <Image
-                  src="./favicon.ico"
-                  alt="Mountain Dew"
+                <SiteImage
+                  src="/favicon.ico"
+                  alt=""
                   fill
                   className="object-contain"
                   priority
@@ -75,22 +88,18 @@ const Navbar = () => {
             </Link>
           </div>
 
-          {/* Desktop Menu */}
           <div className="hidden md:block">
             <div className="ml-10 flex items-baseline space-x-6">
-              {/* Home Link */}
-              <Link
-                href="/"
-                className="text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-base font-medium transition-colors"
-              >
-                Home
-              </Link>
+              {navItems.slice(0, 1).map((item) => (
+                <Link key={item.name} href={item.href} className={linkClass}>
+                  {item.name}
+                </Link>
+              ))}
 
-              {/* Flavors Dropdown */}
               <div className="relative">
                 <button
-                  onClick={() => setIsFlavorsOpen(!isFlavorsOpen)}
-                  className="text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-base font-medium transition-colors flex items-center"
+                  onClick={() => setIsFlavorsOpen((open) => !open)}
+                  className={`${linkClass} flex items-center`}
                   aria-expanded={isFlavorsOpen}
                   aria-controls="desktop-flavors-menu"
                   aria-haspopup="true"
@@ -140,30 +149,27 @@ const Navbar = () => {
                 </AnimatePresence>
               </div>
 
-              {/* Other Nav Items */}
-              {navItems.map((item) => (
-                <Link
-                  key={item.name}
-                  href={item.href}
-                  className="text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-base font-medium transition-colors"
-                >
+              {navItems.slice(1).map((item) => (
+                <Link key={item.name} href={item.href} className={linkClass}>
                   {item.name}
                 </Link>
               ))}
             </div>
           </div>
 
-          {/* Mobile Menu Button */}
           <div className="md:hidden">
             <button
-              onClick={() => setIsOpen(!isOpen)}
-              className="inline-flex items-center justify-center p-2 rounded-md text-gray-300 hover:text-[#56BC47] hover:bg-gray-700 focus:outline-none"
+              onClick={() => setIsOpen((open) => !open)}
+              className="inline-flex items-center justify-center p-2 rounded-md text-gray-300 hover:text-[#56BC47] hover:bg-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#56BC47]"
+              aria-expanded={isOpen}
+              aria-label={isOpen ? "Close menu" : "Open menu"}
             >
               <svg
                 className="h-7 w-7"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
+                aria-hidden="true"
               >
                 {isOpen ? (
                   <path
@@ -186,7 +192,6 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Mobile Menu */}
       <AnimatePresence>
         {isOpen && (
           <motion.div
@@ -196,10 +201,17 @@ const Navbar = () => {
             className="md:hidden bg-black/90 backdrop-blur-sm"
           >
             <div className="px-2 pt-2 pb-3 space-y-1">
-              {/* Flavors Dropdown in Mobile */}
+              <Link
+                href="/"
+                className="text-gray-300 hover:text-[#56BC47] block px-3 py-2 rounded-md text-lg font-medium transition-colors"
+                onClick={() => setIsOpen(false)}
+              >
+                Home
+              </Link>
+
               <div>
                 <button
-                  onClick={() => setIsFlavorsOpen(!isFlavorsOpen)}
+                  onClick={() => setIsFlavorsOpen((open) => !open)}
                   className="w-full text-left text-gray-300 hover:text-[#56BC47] px-3 py-2 rounded-md text-lg font-medium transition-colors flex items-center justify-between"
                   aria-expanded={isFlavorsOpen}
                   aria-controls="mobile-flavors-menu"
@@ -251,8 +263,7 @@ const Navbar = () => {
                 </AnimatePresence>
               </div>
 
-              {/* Other Nav Items in Mobile */}
-              {navItems.map((item) => (
+              {navItems.slice(1).map((item) => (
                 <Link
                   key={item.name}
                   href={item.href}
