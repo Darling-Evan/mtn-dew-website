@@ -202,4 +202,21 @@ export const flavors: CatalogItem[] = [
     didYouKnow:
       "Typhoon was a Tropical Punch (Strawberry Pineapple) flavor of Mountain Dew. It was pinkish-orange in color, with a flavor profile comparable to the blue-colored 7-Eleven/Speedway/Stripes exclusive Pineapple Strawberry flavored Infinite Swirl. It is currently unavailable. Sadge.",
   },
+  {
+    name: "Baja Cabo Citrus",
+    description: "A tropical citrus punch twist on Baja Blast.",
+    image: "/cabocitrus.png",
+    textColor: "text-orange-400",
+    didYouKnow:
+      "Baja Cabo Citrus debuted in April 2025 alongside a Zero Sugar version.",
+  },
+  {
+    name: "Citrus Cherry",
+    description: "Mountain Dew with a blend of citrus and cherry flavors.",
+    image: "/citruscherryreturns.png",
+    textColor: "text-red-400",
+    didYouKnow:
+      "Citrus Cherry debuted as Game Fuel in 2007 to promote Halo 3.",
+    link: "/game-fuel",
+  },
 ];
