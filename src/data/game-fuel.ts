@@ -10,4 +10,12 @@ export const gameFuels: CatalogItem[] = [
     didYouKnow:
       "The original Game Fuel promotion was at first a series partner with 2005s Every10Minutes and 2006s DirecTVs Championship Gaming Series with Xbox 360. It was rebranded in Fall 2007 when there were recurring releases of promotional Game Fuel branded flavors of Mountain Dew to coincide with new video game releases, earn prizes, and promotional material, which continued until 2017 before resuming in 2023.",
   },
+  {
+    name: "Citrus Cherry",
+    description: "Mountain Dew with a blend of citrus and cherry flavors.",
+    image: "/citruscherryreturns.png",
+    textColor: "text-red-400",
+    didYouKnow:
+      "Citrus Cherry debuted as Game Fuel in 2007 to promote Halo 3.",
+  },
 ];

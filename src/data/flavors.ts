@@ -210,13 +210,4 @@ export const flavors: CatalogItem[] = [
     didYouKnow:
       "Baja Cabo Citrus debuted in April 2025 alongside a Zero Sugar version.",
   },
-  {
-    name: "Citrus Cherry",
-    description: "Mountain Dew with a blend of citrus and cherry flavors.",
-    image: "/citruscherryreturns.png",
-    textColor: "text-red-400",
-    didYouKnow:
-      "Citrus Cherry debuted as Game Fuel in 2007 to promote Halo 3.",
-    link: "/game-fuel",
-  },
 ];
