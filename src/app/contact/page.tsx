@@ -10,7 +10,7 @@ export default function ContactPage() {
     email: "",
     message: "",
   });
-  const [sent, setSent] = useState(false);
+  const [emailRequested, setEmailRequested] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -19,7 +19,7 @@ export default function ContactPage() {
       `${formData.message}\n\n— ${formData.name} (${formData.email})`
     );
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
-    setSent(true);
+    setEmailRequested(true);
   };
 
   return (
@@ -46,9 +46,74 @@ export default function ContactPage() {
               <h2 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-[#56BC47]">
                 Send a Message
               </h2>
-              {sent ? (
-                <p className="text-gray-300">
-                  Your email app should be opening. If it doesn&apos;t, write me
+              <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-6">
+                <div>
+                  <label
+                    htmlFor="name"
+                    className="block text-gray-300 mb-1 sm:mb-2 text-sm sm:text-base"
+                  >
+                    Name
+                  </label>
+                  <input
+                    type="text"
+                    id="name"
+                    value={formData.name}
+                    onChange={(e) =>
+                      setFormData({ ...formData, name: e.target.value })
+                    }
+                    className="w-full px-3 sm:px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-[#56BC47] focus:outline-none text-sm sm:text-base"
+                    required
+                  />
+                </div>
+                <div>
+                  <label
+                    htmlFor="email"
+                    className="block text-gray-300 mb-1 sm:mb-2 text-sm sm:text-base"
+                  >
+                    Email
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    value={formData.email}
+                    onChange={(e) =>
+                      setFormData({ ...formData, email: e.target.value })
+                    }
+                    className="w-full px-3 sm:px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-[#56BC47] focus:outline-none text-sm sm:text-base"
+                    required
+                  />
+                </div>
+                <div>
+                  <label
+                    htmlFor="message"
+                    className="block text-gray-300 mb-1 sm:mb-2 text-sm sm:text-base"
+                  >
+                    Message
+                  </label>
+                  <textarea
+                    id="message"
+                    value={formData.message}
+                    onChange={(e) =>
+                      setFormData({ ...formData, message: e.target.value })
+                    }
+                    rows={4}
+                    className="w-full px-3 sm:px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-[#56BC47] focus:outline-none text-sm sm:text-base"
+                    required
+                  />
+                </div>
+                <button
+                  type="submit"
+                  className="w-full bg-[#56BC47] text-black font-bold py-2 sm:py-3 px-6 sm:px-8 rounded-full
+                           hover:bg-[#56BC47]/90 transition-all duration-300
+                           shadow-lg shadow-[#56BC47]/20
+                           hover:scale-105 transform text-sm sm:text-base"
+                >
+                  Open email
+                </button>
+              </form>
+              {emailRequested && (
+                <p role="status" className="mt-4 text-gray-300">
+                  If your email app doesn&apos;t open, you can copy your message and email me
                   at{" "}
                   <a
                     href={`mailto:${CONTACT_EMAIL}`}
@@ -58,72 +123,6 @@ export default function ContactPage() {
                   </a>
                   .
                 </p>
-              ) : (
-                <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-6">
-                  <div>
-                    <label
-                      htmlFor="name"
-                      className="block text-gray-300 mb-1 sm:mb-2 text-sm sm:text-base"
-                    >
-                      Name
-                    </label>
-                    <input
-                      type="text"
-                      id="name"
-                      value={formData.name}
-                      onChange={(e) =>
-                        setFormData({ ...formData, name: e.target.value })
-                      }
-                      className="w-full px-3 sm:px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-[#56BC47] focus:outline-none text-sm sm:text-base"
-                      required
-                    />
-                  </div>
-                  <div>
-                    <label
-                      htmlFor="email"
-                      className="block text-gray-300 mb-1 sm:mb-2 text-sm sm:text-base"
-                    >
-                      Email
-                    </label>
-                    <input
-                      type="email"
-                      id="email"
-                      value={formData.email}
-                      onChange={(e) =>
-                        setFormData({ ...formData, email: e.target.value })
-                      }
-                      className="w-full px-3 sm:px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-[#56BC47] focus:outline-none text-sm sm:text-base"
-                      required
-                    />
-                  </div>
-                  <div>
-                    <label
-                      htmlFor="message"
-                      className="block text-gray-300 mb-1 sm:mb-2 text-sm sm:text-base"
-                    >
-                      Message
-                    </label>
-                    <textarea
-                      id="message"
-                      value={formData.message}
-                      onChange={(e) =>
-                        setFormData({ ...formData, message: e.target.value })
-                      }
-                      rows={4}
-                      className="w-full px-3 sm:px-4 py-2 rounded-lg bg-gray-800/50 text-white border border-gray-700 focus:border-[#56BC47] focus:outline-none text-sm sm:text-base"
-                      required
-                    />
-                  </div>
-                  <button
-                    type="submit"
-                    className="w-full bg-[#56BC47] text-black font-bold py-2 sm:py-3 px-6 sm:px-8 rounded-full
-                             hover:bg-[#56BC47]/90 transition-all duration-300
-                             shadow-lg shadow-[#56BC47]/20
-                             hover:scale-105 transform text-sm sm:text-base"
-                  >
-                    Open email
-                  </button>
-                </form>
               )}
             </motion.div>
 

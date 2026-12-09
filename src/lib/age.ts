@@ -13,12 +13,16 @@ export function isAgeVerified(): boolean {
 
     localStorage.removeItem(STORAGE_KEY);
   } catch {
-    localStorage.removeItem(STORAGE_KEY);
+    // Storage may be unavailable or contain an invalid record.
   }
 
   return false;
 }
 
 export function rememberAgeVerification() {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify({ timestamp: Date.now() }));
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ timestamp: Date.now() }));
+  } catch {
+    // The confirmation still applies for the current visit.
+  }
 }
