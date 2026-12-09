@@ -19,6 +19,8 @@ This project is for demonstration purposes only. Mountain Dew is a registered tr
 
 ## Development
 
+Use Node.js 24 LTS.
+
 ```bash
 npm install
 npm run dev
@@ -34,7 +36,7 @@ The build exports static files to `out/`. GitHub Pages serves them under `/mtn-d
 
 ## Stack
 
-- Next.js 15 (App Router, static export)
+- Next.js 16 (App Router, static export)
 - TypeScript
 - Tailwind CSS 4
 - Framer Motion

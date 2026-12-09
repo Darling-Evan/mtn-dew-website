@@ -13,6 +13,8 @@ export default function LiquorPage() {
   const [isVerified, setIsVerified] = useState<boolean | null>(null);
 
   useEffect(() => {
+    // Read browser-only storage after hydration so the initial HTML stays consistent.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setIsVerified(isAgeVerified());
   }, []);
 

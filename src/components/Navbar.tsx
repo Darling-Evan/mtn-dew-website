@@ -31,12 +31,14 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isFlavorsOpen, setIsFlavorsOpen] = useState(false);
   const pathname = usePathname();
+  const [previousPathname, setPreviousPathname] = useState(pathname);
   const navRef = useRef<HTMLElement>(null);
 
-  useEffect(() => {
+  if (pathname !== previousPathname) {
+    setPreviousPathname(pathname);
     setIsOpen(false);
     setIsFlavorsOpen(false);
-  }, [pathname]);
+  }
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
