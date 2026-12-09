@@ -12,7 +12,6 @@ interface FlipCardProps {
   didYouKnow: string;
   textColor: string;
   borderColor: string;
-  index: number;
   isPriority?: boolean;
   link?: string;
   extra?: ReactNode;
@@ -25,7 +24,6 @@ export default function FlipCard({
   didYouKnow,
   textColor,
   borderColor,
-  index,
   isPriority = false,
   link,
   extra,
@@ -40,14 +38,7 @@ export default function FlipCard({
   };
 
   return (
-    <motion.div
-      initial={index === 0 ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-      whileInView={index === 0 ? undefined : { opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-100px" }}
-      transition={{
-        duration: 0.3,
-        delay: index === 0 ? 0 : Math.min(index * 0.05, 0.4),
-      }}
+    <div
       className={`bg-black/40 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border ${borderColor}`}
     >
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 p-4 sm:p-8">
@@ -75,6 +66,7 @@ export default function FlipCard({
                 fill
                 className="object-contain"
                 priority={isPriority}
+                loading={isPriority ? undefined : "eager"}
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>
@@ -116,6 +108,6 @@ export default function FlipCard({
           </p>
         </div>
       </div>
-    </motion.div>
+    </div>
   );
 }

@@ -68,6 +68,7 @@ export default function LiquorPage() {
               src="/abv.png"
               alt="5% ABV"
               fill
+              loading="eager"
               sizes="112px"
               className="object-contain"
             />

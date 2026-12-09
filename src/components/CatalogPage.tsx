@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import SiteImage from "@/components/SiteImage";
 import type { ReactNode } from "react";
 import FlipCard from "@/components/FlipCard";
@@ -69,7 +68,6 @@ export default function CatalogPage({
                 didYouKnow={item.didYouKnow}
                 textColor={item.textColor}
                 borderColor={borderColor}
-                index={index}
                 isPriority={index < 2}
                 link={item.link}
                 extra={cardExtra}
@@ -79,15 +77,9 @@ export default function CatalogPage({
 
           {footerHint ? (
             <div className="mt-32">
-              <motion.div
-                initial={{ opacity: 0 }}
-                whileInView={{ opacity: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5 }}
-                className={`text-center ${footerClassName ?? ""}`}
-              >
+              <div className={`text-center ${footerClassName ?? ""}`}>
                 {footerHint}
-              </motion.div>
+              </div>
             </div>
           ) : null}
         </div>
